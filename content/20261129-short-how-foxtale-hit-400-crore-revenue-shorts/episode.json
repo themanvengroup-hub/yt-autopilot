@@ -1,0 +1,107 @@
+{
+  "id": "20261129-short-how-foxtale-hit-400-crore-revenue-shorts",
+  "ref": "S1129",
+  "kind": "short",
+  "status": "scripted",
+  "created_at": "2026-11-29T14:20:19+05:30",
+  "script": {
+    "title": "How Foxtale Hit ₹400 Crore Revenue #shorts",
+    "hook_text": "₹400 CR Skincare Secret",
+    "segments": [
+      {
+        "text": "How did an Indian skincare brand hit ₹400 crore revenue so fast?",
+        "broll": "close up woman applying face cream",
+        "broll_alt": [
+          "close up cosmetic bottle",
+          "woman putting lotion on face"
+        ],
+        "callout": "₹400 CRORE"
+      },
+      {
+        "text": "Foxtale almost doubled its income this year, while cutting down its losses by 10%.",
+        "broll": "wide shot beauty retail store interior",
+        "broll_alt": [
+          "shoppers browsing retail store shelf",
+          "hands picking up cosmetic products"
+        ],
+        "callout": "2X REVENUE"
+      },
+      {
+        "text": "In India's crowded D2C market, most beauty brands lose massive cash getting new customers.",
+        "broll": "aerial view busy indian shopping market",
+        "broll_alt": [
+          "city shopping district wide shot",
+          "crowded street market aerial view"
+        ]
+      },
+      {
+        "text": "Instead of burning cash on endless ads, they focused on repeat buyers and instant quick-commerce sales.",
+        "broll": "courier driver riding delivery scooter fast",
+        "broll_alt": [
+          "delivery motorbike riding city street",
+          "hands receiving delivery package close up"
+        ],
+        "callout": "-10% LOSSES"
+      },
+      {
+        "text": "They turned daily skincare routines into an affordable everyday habit.",
+        "broll": "close up hands counting rupee notes",
+        "broll_alt": [
+          "wallet with indian currency notes",
+          "close up Indian cash payment"
+        ]
+      },
+      {
+        "text": "So next time you buy serum online, ask yourself:",
+        "broll": "close up woman scrolling smartphone screen",
+        "broll_alt": [
+          "hand holding smartphone browsing shopping app",
+          "person typing on mobile phone screen"
+        ]
+      }
+    ],
+    "loop_line": "How did an Indian skincare brand hit ₹400 crore revenue so fast?",
+    "description": "Here is how Indian D2C beauty brand Foxtale doubled its revenue to ₹400 crore while reducing its losses! Learn the economics of Indian quick commerce and D2C brands. #paisadecoded #business #d2c",
+    "tags": [
+      "foxtale",
+      "d2c brands india",
+      "startup funding india",
+      "quick commerce economics",
+      "foxtale revenue",
+      "indian startups",
+      "business case study",
+      "paisa decoded"
+    ],
+    "facts_to_verify": [
+      {
+        "claim": "Foxtale income nearly doubled to Rs 400 Cr in FY26",
+        "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNLUpJRGFGbzZaMndwUE1BeVRFV093bHNuOG9idDJNU1hLYlpVWl_oY2hnUUVEaUNwMXZzOHV6TkgySDUzbzJwcVRacjFSMUdhTlZtTVB3a2ljLU9TY0lZSE9Yb0dhdEE0bE9qRGZDVENzemF2TzVtdjVvX0l2UzVNbWc5Y2FLREMyX2hjcmYtMlo1UktOR0dvakpuTmdXTjFGcWNFVVRlVkt5dlJC0gGsAUFVX3lxTE0tSklEYUZvNloyd3BQTUF5VEVXT3dsc244b2J0Mk1TWEtiWlVaX2hjaGdRRURpQ3AxdnM4dXpOSDJINTNvMnBxVFpyMVIxR2FOVm1NUHdraWMtT1NjSVlIT1hvR2F0QTRsT2pEZkNUQ3N6YXZPNW12NW9fSXZLNU1tZzljYUtEQzJfaGNyZi0yWjVSS05HR29qSm5OZ1dOMUZxY0VVVGVWS3l2UkI?oc=5"
+      },
+      {
+        "claim": "Foxtale losses narrowed 10%",
+        "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNLUpJRGFGbzZaMndwUE1BeVRFV093bHNuOG9idDJNU1hLYlpVWl_oY2hnUUVEaUNwMXZzOHV6TkgySDUzbzJwcVRacjFSMUdhTlZtTVB3a2ljLU9TY0lZSE9Yb0dhdEE0bE9qRGZDVENzemF2TzVtdjVvX0l2UzVNbWc5Y2FLREMyX2hjcmYtMlo1UktOR0dvakpuTmdXTjFGcWNFVVRlVkt5dlJC0gGsAUFVX3lxTE0tSklEYUZvNloyd3BQTUF5VEVXT3dsc244b2J0Mk1TWEtiWlVaX2hjaGdRRURpQ3AxdnM4dXpOSDJINTNvMnBxVFpyMVIxR2FOVm1NUHdraWMtT1NjSVlIT1hvR2F0QTRsT2pEZkNUQ3N6YXZPNW12NW9fSXZLNU1tZzljYUtEQzJfaGNyZi0yWjVSS05HR29qSm5OZ1dOMUZxY0VVVGVWS3l2UkI?oc=5"
+      }
+    ],
+    "chosen_candidate": "Foxtale’s income nearly doubles to Rs 400 Cr in FY26; losses narrow 10% - Entrackr",
+    "why_it_will_work": "D2C skincare is a relatable, high-curiosity topic for young Indian consumers who buy these products daily via quick commerce."
+  },
+  "sources": [
+    {
+      "title": "Foxtale’s income nearly doubles to Rs 400 Cr in FY26; losses narrow 10% - Entrackr",
+      "source": "google_news",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNLUpJRGFGbzZaMndwUE1BeVRFV093bHNuOG9idDJNU1hLYlpVWl9oY2hnUUVEaUNwMXZzOHV6TkgySDUzbzJwcVRacjFSMUdhTlZtTVB3a2ljLU9TY0lZSE9Yb0dhdEE0bE9qRGZDVENzemF2TzVtdjVvX0l2SzVNbWc5Y2FLREMyX2hjcmYtMlo1UktOR0dvakpuTmdXTjFGcWNFVVRlVkt5dlJC0gGsAUFVX3lxTE0tSklEYUZvNloyd3BQTUF5VEVXT3dsc244b2J0Mk1TWEtiWlVaX2hjaGdRRURpQ3AxdnM4dXpOSDJINTNvMnBxVFpyMVIxR2FOVm1NUHdraWMtT1NjSVlIT1hvR2F0QTRsT2pEZkNUQ3N6YXZPNW12NW9fSXZLNU1tZzljYUtEQzJfaGNyZi0yWjVSS05HR29qSm5OZ1dOMUZxY0VVVGVWS3l2UkI?oc=5",
+      "signal": "Indian company revenue loss"
+    }
+  ],
+  "telegram_message_ids": [
+    224,
+    225,
+    226
+  ],
+  "voice_file_id": null,
+  "youtube_id": null,
+  "publish_at": null,
+  "error": null,
+  "attempts": 0,
+  "history": []
+}
