@@ -1,0 +1,86 @@
+{
+  "id": "20261203-short-why-dailyobjects-is-winning-tier-2-short",
+  "ref": "S1203",
+  "kind": "short",
+  "status": "scripted",
+  "created_at": "2026-12-03T04:16:57+05:30",
+  "script": {
+    "title": "Why DailyObjects Is Winning Tier 2 #shorts",
+    "hook_text": "Small towns buy your stuff?",
+    "segments": [
+      {
+        "text": "Everyone thinks Mumbai and Delhi buy all lifestyle gadgets. But DailyObjects flipped the script.",
+        "broll": "mumbai traffic street market",
+        "broll_alt": [
+          "delhi metro station crowd",
+          "busy indian commercial street"
+        ]
+      },
+      {
+        "text": "Over fifty percent of their revenue now comes straight from smaller Tier 2 and Tier 3 cities.",
+        "broll": "hands using smartphone shopping",
+        "broll_alt": [
+          "person scrolling phone screen",
+          "online shopping delivery box"
+        ],
+        "callout": "55% REVENUE"
+      },
+      {
+        "text": "While metro buyers chase global luxury brands, smaller towns want affordable design. That is the secret.",
+        "broll": "colorful lifestyle accessories display",
+        "broll_alt": [
+          "minimalist phone cases desk",
+          "modern office workspace aesthetic"
+        ]
+      },
+      {
+        "text": "They stopped relying on just big metros and unlocked real Indian consumer demand.",
+        "broll": "indian street market shop",
+        "broll_alt": [
+          "small town market india",
+          "busy local bazaar india"
+        ]
+      }
+    ],
+    "loop_line": "So tell me, why does everyone think Mumbai and Delhi buy all lifestyle gadgets?",
+    "description": "How DailyObjects tapped into Tier 2 and Tier 3 markets to drive 55% of their revenue. Not financial advice. #DailyObjects #Business #Startup",
+    "tags": [
+      "DailyObjects",
+      "Indian startups",
+      "Tier 2 markets",
+      "business case study",
+      "D2C brands India",
+      "Paisa Decoded",
+      "startup success",
+      "ecommerce India",
+      "Indian business"
+    ],
+    "facts_to_verify": [
+      {
+        "claim": "DailyObjects taps non-metro demand as Tier 2-4 markets drive 55% of revenue",
+        "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWks2cUJXYXNNYzc0UWdvbnlWbTJodkZ1UHllSC1keGlTaldjemFUWGxlekRkUDNXNXkyOTB5OGVrOVFWTzl3YVUyUU5yckpTZHNEWnNNWm52RHFrTGg1NU5iYndzbW5yU1NzdDFqMzBuWUZLQnpyYVlQVGhqaHFCVjdMcDFKa2FqUUNEZU9RTnlNemNfUWgxNW1wVm1fdFVvUGFUQ09Fd1QySl9WWENxMEtQR3hEa2VtT3RzRFk2VGtrTV920gHKAUFVX3lxTE85YnZJOTc5OHNscnR4VEFKWTdHM1lzVDRkU2ltQzI4RndSNzZYbFI5N0tyTkZVVGxxZGlsSXkzMFpiYUJTcVIxd09qa29IdndxV3RvT0hPem4zbHlRQmcybS1zbXJ3UmtFUnVrdUR2b212LXFuVHdFVzJQNDR4TWpSd0ZxWlpITWRvX0ptWmpwZ0ZuYUI1VGdhUHlibF90RDFFZDZ4ZTUxVjQ4aExCWUhkMG05blN4NnBtWUVtY0VZbEdieDFtSWs5b2c"
+      }
+    ],
+    "chosen_candidate": "DailyObjects taps non-metro demand as Tier 2-4 markets drive 55% of revenue - Storyboard18",
+    "why_it_will_work": "It challenges the common metro-centric assumption in Indian D2C brands with hard numbers that surprise the viewer."
+  },
+  "sources": [
+    {
+      "title": "DailyObjects taps non-metro demand as Tier 2-4 markets drive 55% of revenue - Storyboard18",
+      "source": "google_news",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWks2cUJXYXNNYzc0UWdvbnlWbTJodkZ1UHllSC1keGlTaldjemFUWGxlekRkUDNXNXkyOTB5OGVrOVFWTzl3YVUyUU5yckpTZHNEWnNNWm52RHFrTGg1NU5iYndzbW5yU1NzdDFqMzBuWUZLQnpyYVlQVGhqaHFCVjdMcDFKa2FqUUNEZU9RTnlNemNfUWgxNW1wVm1fdFVvUGFUQ09Fd1QySl9WWENxMEtQR3hEa2VtT3RzRFk2VGtrTV920gHKAUFVX3lxTE85YnZJOTc5OHNscnR4VEFKWTdHM1lzVDRkU2ltQzI4RndSNzZYbFI5N0tyTkZVVGxxZGlsSXkzMFpiYUJTcVIxd09qa29IdndxV3RvT0hPem4zbHlRQmcybS1zbXJ3UmtFUnVrdUR2b212LXFuVHdFVzJQNDR4TWpSd0ZxWlpITWRvX0ptWmpwZ0ZuYUI1VGdhUHlibF90RDFFZDZ4ZTUxVjQ4aExCWUhkMG05blN4NnBtWUVtY0VZbEdieDFtSWs5b2c?oc=5",
+      "signal": "Indian brand strategy"
+    }
+  ],
+  "telegram_message_ids": [
+    235,
+    236,
+    237
+  ],
+  "voice_file_id": null,
+  "youtube_id": null,
+  "publish_at": null,
+  "error": null,
+  "attempts": 0,
+  "history": []
+}
