@@ -1,0 +1,110 @@
+{
+  "id": "20261204-short-will-telcos-pay-you-for-internet-outages",
+  "ref": "S1204",
+  "kind": "short",
+  "status": "scripted",
+  "created_at": "2026-12-04T07:32:29+05:30",
+  "script": {
+    "title": "Will Telcos Pay You For Internet Outages? #shorts",
+    "hook_text": "GET PAID FOR INTERNET OUTAGES?",
+    "segments": [
+      {
+        "text": "Your internet outage could soon pay you back real cash.",
+        "broll": "hands holding smartphone scrolling fast",
+        "broll_alt": [
+          "person holding mobile phone night",
+          "hands typing smartphone close up"
+        ]
+      },
+      {
+        "text": "TRAI is launching new outage compensation rules starting April 1st.",
+        "broll": "aerial big city traffic day",
+        "broll_alt": [
+          "city skyline aerial day",
+          "mumbai street traffic daytime"
+        ],
+        "callout": "APRIL 1ST"
+      },
+      {
+        "text": "If your mobile or broadband internet drops for extended hours, telcos must compensate you.",
+        "broll": "close up wifi router lights",
+        "broll_alt": [
+          "wifi modem lights blinking",
+          "cables plugged into network server"
+        ]
+      },
+      {
+        "text": "Network downtime costs Indian remote workers and businesses millions in lost productivity every year.",
+        "broll": "man typing on laptop indoor",
+        "broll_alt": [
+          "office worker typing computer desk",
+          "person working late laptop night"
+        ]
+      },
+      {
+        "text": "This decision forces telecom giants to heavily upgrade their infrastructure and backup systems.",
+        "broll": "telecom cell tower sky aerial",
+        "broll_alt": [
+          "cellular antenna tower sunset",
+          "transmission tower wide shot"
+        ],
+        "callout": "NEW TRAI RULES"
+      },
+      {
+        "text": "Not financial advice, but logging your network downtime might soon save you some real paisa.",
+        "broll": "hand serving hot chai cup",
+        "broll_alt": [
+          "pouring hot indian tea glass",
+          "street chai vendor close up"
+        ]
+      },
+      {
+        "text": "And that is exactly why your internet outage could soon pay you back real cash.",
+        "broll": "hands counting rupee cash notes",
+        "broll_alt": [
+          "counting currency bills close up",
+          "indian rupee money in hands"
+        ]
+      }
+    ],
+    "loop_line": "And that is exactly why your internet outage could soon pay you back real cash.",
+    "description": "Starting April 1st, TRAI is introducing mandatory compensation rules for mobile and broadband outages across India. Here is how telecom economics and consumer rights are shifting. #telecom #business #paisa",
+    "tags": [
+      "TRAI new rules",
+      "internet outage compensation",
+      "telecom business india",
+      "jio airtel news",
+      "broadband downtime rules",
+      "indian economy explained",
+      "paisa decoded",
+      "tech business india"
+    ],
+    "facts_to_verify": [
+      {
+        "claim": "TRAI introducing outage compensation rules starting April 1st for mobile and broadband disruptions",
+        "source_url": "https://www.mathrubhumi.com/technology/news/trai-outage-compensation-rules-2027-mobile-broadband-iiiobgzi"
+      }
+    ],
+    "chosen_candidate": "ടെലികോം റെഗുലേറ്ററി അതോറിറ്റി ഓഫ് ഇന്ത്യ — ഇന്റർനെറ്റ് തടസം ഇനി ടെലികോം കമ്പനികൾക്ക് തലവേദനയാകും; പുതിയ TRAI ചട്ടങ്ങൾ ഏപ്രിൽ 1 മുതൽ | TRAI 2027: മൊബൈൽ-ബ്രോഡ്ബാൻഡ് തടസ്സങ്ങൾക്ക് ഇനി നഷ്ടപരിഹാരം ലഭിക്കും | TRAI Outage Compensation Rules",
+    "why_it_will_work": "Every young Indian smartphone user suffers from sudden Wi-Fi and mobile data outages; giving them a direct financial outcome creates high immediate curiosity and shareability."
+  },
+  "sources": [
+    {
+      "title": "ടെലികോം റെഗുലേറ്ററി അതോറിറ്റി ഓഫ് ഇന്ത്യ — ഇന്റർനെറ്റ് തടസം ഇനി ടെലികോം കമ്പനികൾക്ക് തലവേദനയാകും; പുതിയ TRAI ചട്ടങ്ങൾ ഏപ്രിൽ 1 മുതൽ | TRAI 2027: മൊബൈൽ-ബ്രോഡ്ബാൻഡ് തടസ്സങ്ങൾക്ക് ഇനി നഷ്ടപരിഹാരം ലഭിക്കും | TRAI Outage Compensation Rules",
+      "source": "google_trends",
+      "url": "https://www.mathrubhumi.com/technology/news/trai-outage-compensation-rules-2027-mobile-broadband-iiiobgzi",
+      "signal": "100+ searches"
+    }
+  ],
+  "telegram_message_ids": [
+    242,
+    243,
+    244
+  ],
+  "voice_file_id": null,
+  "youtube_id": null,
+  "publish_at": null,
+  "error": null,
+  "attempts": 0,
+  "history": []
+}
