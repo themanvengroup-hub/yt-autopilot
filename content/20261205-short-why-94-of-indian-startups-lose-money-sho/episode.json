@@ -1,0 +1,105 @@
+{
+  "id": "20261205-short-why-94-of-indian-startups-lose-money-sho",
+  "ref": "S1205",
+  "kind": "short",
+  "status": "scripted",
+  "created_at": "2026-12-05T14:38:18+05:30",
+  "script": {
+    "title": "Why 94% of Indian Startups Lose Money #shorts",
+    "hook_text": "Where Did $88 Billion Go?",
+    "segments": [
+      {
+        "text": "Indian tech startups swallowed eighty-eight billion dollars, yet ninety-four percent still lose money.",
+        "broll": "mumbai skyline aerial sunset",
+        "broll_alt": [
+          "busy city traffic dusk aerial",
+          "corporate glass tower tilt up"
+        ],
+        "callout": "$88 BILLION"
+      },
+      {
+        "text": "A new industry report reveals that only six out of every hundred funded startups generate any real profit.",
+        "broll": "hands counting rupee banknotes closeup",
+        "broll_alt": [
+          "calculator on desk closeup",
+          "young professionals meeting glass board"
+        ],
+        "callout": "ONLY 6%"
+      },
+      {
+        "text": "For years, venture capital subsidized your fifty percent discount coupons, cheap cab rides, and ten-minute grocery deliveries.",
+        "broll": "delivery driver riding scooter night",
+        "broll_alt": [
+          "courier handing parcel package",
+          "person scrolling smartphone coffee shop"
+        ]
+      },
+      {
+        "text": "The playbook was simple: burn insane cash to wipe out rivals, hoping pricing power would come later.",
+        "broll": "empty corporate boardroom night",
+        "broll_alt": [
+          "businessman looking out office window",
+          "modern office floor wide angle"
+        ]
+      },
+      {
+        "text": "But Indian consumers are ruthlessly price-conscious. The moment discounts dry up, loyalty completely disappears.",
+        "broll": "indian street market crowded wide",
+        "broll_alt": [
+          "busy metro train arriving platform",
+          "delhi street crowd daylight"
+        ]
+      },
+      {
+        "text": "With easy capital gone, investors now demand real profits over vanity growth. And that reveals why...",
+        "broll": "financial chart glowing screen closeup",
+        "broll_alt": [
+          "hands typing on laptop keyboard",
+          "stressed worker at office desk"
+        ],
+        "callout": "NO PROFITS"
+      }
+    ],
+    "loop_line": "And that reveals why Indian tech startups swallowed eighty-eight billion dollars, yet ninety-four percent still lose money.",
+    "description": "Over $88 billion was pumped into Indian tech startups, but a recent report shows only 6% are profitable. Here is the real business model breakdown behind startup cash burn and vanishing discounts. Educational breakdown only.\n\n#startups #indianeconomy #businessdecoded",
+    "tags": [
+      "indian startups",
+      "startup funding india",
+      "why startups fail",
+      "startup profitability",
+      "venture capital india",
+      "paisa decoded",
+      "indian business case study",
+      "business news india",
+      "startup losses explained",
+      "tech startups"
+    ],
+    "facts_to_verify": [
+      {
+        "claim": "Only 6% of India's new tech startups are profitable despite $88 billion funding",
+        "source_url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOSVdLSUFEZjgxTHQ1c0hlR1JfOFhLcklsVlQ0UE01VjJQOTBQUjhtSDFGQjBzODViQUJrUjVOQ2kyVFB3UHdnVXJtcF9UdzJJSVc1bXJQSHFyMDA5ZWZiTkdrUG4wMjZ2cVlXeTFiWXpCcjJxdm9CWXR3SEtPN1IzWmNEMW1EM2NwbGswaFRSZFc0UFZoUWlyd0VoeExId3FxXzhvRFkwdlNGYW1WZkJJNXp5Rm96UGwzcm45S0UxdGhqeHJVQlphOHFjMTh1bnRsU2FUMjlJYW45ZF93WHBjTFJDVzNFUXVKT2tVeTRFd3ZoQlBqREo40gH8AUFVX3lxTE5qWC00WHhoVW51RDQtMTBpckFKaGoyZzJ6emZENHoxXy1OVENUamdXQkNuWGZvOHZaVVFWQWUzNVVqTklENkpTeWtydFJGZko1MjdFNUxXWXVLUG9iNS1NSHZZLXI1TEZXNGN4NEhER1YzVmZFblJuVXB3Vm5zSlV4MFpGLVdyV3NaQU1kTXYtM3c1Um4za2RhZDdieDY3Wnl2VHc1ZTh6VHV3LTVqaGNZSHFGN2NfVnRtM2NlcTgwd0hzRDktUm02Mk1CbVlvS3RrWU1BYjNUd1d5cXQxRmpDV1hLU2k2TE5HY1NnQnVBQWZhbnVZYWNxMldGUg?oc=5"
+      }
+    ],
+    "chosen_candidate": "Only 6% of India’s new tech startups are profitable despite $88 bn funding: Report - The Times of India",
+    "why_it_will_work": "It taps into the shocking contrast between massive startup funding headlines and everyday apps struggling to turn a single rupee of real profit."
+  },
+  "sources": [
+    {
+      "title": "Only 6% of India’s new tech startups are profitable despite $88 bn funding: Report - The Times of India",
+      "source": "google_news",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOSVdLSUFEZjgxTHQ1c0hlR1JfOFhLcklsVlQ0UE01VjJQOTBQUjhtSDFGQjBzODViQUJrUjVOQ2kyVFB3UHdnVXJtcF9UdzJJSVc1bXJQSHFyMDA5ZWZiTkdrUG4wMjZ2cVlXeTFiWXpCcjJxdm9CWXR3SEtPN1IzWmNEMW1EM2NwbGswaFRSZFc0UFZoUWlyd0VoeExId3FxXzhvRFkwdlNGYW1WZkJJNXp5Rm96UGwzcm45S0UxdGhqeHJVQlphOHFjMTh1bnRsU2FUMjlJYW45ZF93WHBjTFJDVzNFUXVKT2tVeTRFd3ZoQlBqREo40gH8AUFVX3lxTE5qWC00WHhoVW51RDQtMTBpckFKaGoyZzJ6emZENHoxXy1OVENUamdXQkNuWGZvOHZaVVFWQWUzNVVqTklENkpTeWtydFJGZko1MjdFNUxXWXVLUG9iNS1NSHZZLXI1TEZXNGN4NEhER1YzVmZFblJuVXB3Vm5zSlV4MFpGLVdyV3NaQU1kTXYtM3c1Um4za2RhZDdieDY3Wnl2VHc1ZTh6VHV3LTVqaGNZSHFGN2NfVnRtM2NlcTgwd0hzRDktUm02Mk1CbVlvS3RrWU1BYjNUd1d5cXQxRmpDV1hLU2k2TE5HY1NnQnVBQWZhbnVZYWNxMldGUg?oc=5",
+      "signal": "India startup funding"
+    }
+  ],
+  "telegram_message_ids": [
+    246,
+    247,
+    248
+  ],
+  "voice_file_id": null,
+  "youtube_id": null,
+  "publish_at": null,
+  "error": null,
+  "attempts": 0,
+  "history": []
+}
