@@ -1,0 +1,120 @@
+{
+  "id": "20261206-short-can-spicejet-survive-a-705-cr-loss-short",
+  "ref": "S1206",
+  "kind": "short",
+  "status": "scripted",
+  "created_at": "2026-12-06T14:27:45+05:30",
+  "script": {
+    "title": "Can SpiceJet Survive a ₹705 Cr Loss? #shorts",
+    "hook_text": "CAN SPICEJET SURVIVE THIS LOSS?",
+    "segments": [
+      {
+        "text": "Can SpiceJet actually survive a massive ₹705 crore quarterly loss?",
+        "broll": "airplane landing on runway night",
+        "broll_alt": [
+          "passenger airplane touching down runway",
+          "delhi airport runway aerial"
+        ],
+        "callout": "₹705 CRORE"
+      },
+      {
+        "text": "India's budget airline just reported a brutal quarter, pushing its annual deficit past ₹1,800 crore.",
+        "broll": "empty airport terminal seating close up",
+        "broll_alt": [
+          "row of airplane seats empty",
+          "mumbai airport gate aerial"
+        ]
+      },
+      {
+        "text": "Things look so severe that their own auditors flagged major doubts about the company's survival.",
+        "broll": "hands holding financial audit documents",
+        "broll_alt": [
+          "business person reviewing chart laptop",
+          "office desk stack of papers close up"
+        ],
+        "callout": "RED FLAG"
+      },
+      {
+        "text": "With grounded planes and growing debt, competing with giants like IndiGo is getting harder every single day.",
+        "broll": "crowded airport departure hall wide",
+        "broll_alt": [
+          "passengers walking inside airport terminal",
+          "busy city transit hall wide"
+        ]
+      },
+      {
+        "text": "Rising jet fuel costs and heavy maintenance fees are eating up cash faster than ticket sales can bring it in.",
+        "broll": "jet engine turbine spinning close up",
+        "broll_alt": [
+          "airplane fuel nozzle refueling jet",
+          "commercial airliner flying through clouds"
+        ],
+        "callout": "HIGH COSTS"
+      },
+      {
+        "text": "SpiceJet is now urgently trying to raise fresh capital to keep its fleet flying.",
+        "broll": "business team meeting in boardroom",
+        "broll_alt": [
+          "stack of rupee notes on desk",
+          "hands typing on laptop close up"
+        ]
+      },
+      {
+        "text": "Will fresh funding save the airline, or is it heading toward a complete shutdown?",
+        "broll": "airplane flying into sunset aerial",
+        "broll_alt": [
+          "airplane shadow on tarmac slow motion",
+          "night city lights aerial top down"
+        ]
+      }
+    ],
+    "loop_line": "That's why everyone in Indian business is asking...",
+    "description": "SpiceJet posts a ₹705 crore loss as auditors raise serious concerns over its survival. Can India's budget airline bounce back? #SpiceJet #IndianAviation #PaisaDecoded",
+    "tags": [
+      "SpiceJet loss",
+      "SpiceJet news",
+      "SpiceJet crisis",
+      "Indian aviation news",
+      "IndiGo vs SpiceJet",
+      "SpiceJet audit loss",
+      "Indian business breakdown",
+      "airline business model",
+      "Paisa Decoded"
+    ],
+    "facts_to_verify": [
+      {
+        "claim": "SpiceJet posted a ₹705 crore quarterly loss",
+        "source_url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQWklPRGdXMHNOUUFNUklZRW9tV09vTXpmTnlRbnBfbDBzSWw3aGc3OXVkM3pIakZOM0FibzRaZWIwUm04emlCczVVb2pDSGJLY01mUlZIZzYwTC1ZNGpEdDJXZ3YzcWtEN1pRd2lJRTNKamowdmVMd3drMTR2V2Etb2xBcmwzdFNTYXRBSEZOejQwRElVT2ZqZ0JHQTlYWGpFLUNfRWFRRjlHbngzTFA4aDQyVEQzRjhPU2JYbFBpcFpTUHNLOHJHOFhkaW5GMmpWS0xUNGU3alpQLWdRM1JWRUk1cW93Mld4ZW1mSkhUdVhvcVFQMDY5V1YxY1ZhLVdBX055RTRPT2JNWS14eVlXeGNrVG9XZ9IBmwJBVV95cUxOMkduMGR1TWplUnFzdVJUa2tkYzZUblV5R05hcVFzLVhlVElNVEpTTG5WeExpR05rYjNfeEFzT2RYSmFfT19NcE9odEpLNWdRME0waVVWUVg3SEdxSFFlRjBUc0VSYXYzMTFrcmJvdXVvalJMcHk0YnVwdmJ5UTktbWNpcHN6cHJ4QnZaX0lWbE5hd3J1UHBqTTY1OFRReDdDWkVwcWZaQm9sRVRRengwZ0I3clhQa19fX044TzVWWmg0UGktWWpscG0xVFhKTHI4VF9VYWhEX1JUWGU2VUFLdUNia3p3Y2FlUXBqY0ZRcjhoZHhCb28zYUtUazBOOG5yWkhLUDZlb3lNcENvV3g4N1RHVXhmTUFHNzVj?oc=5"
+      },
+      {
+        "claim": "SpiceJet full year loss hit around $221 million (~₹1,800 crore)",
+        "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBYNGhmRFhvVl9LVTVucHJWb0xxZWVDZzhWWm5taHEwenFwcjJBdnZBaXNCVXdrWlpqQ1VNdTV3NmVKamJXT19zRS1oY0VseFh3SkZkbEp0THpyaG5PQ2JnMnl1clZkUTZ5d0w3bTlpbEVXMXpPdlE?oc=5"
+      },
+      {
+        "claim": "Auditor flagged doubts over SpiceJet's ability to continue as a going concern",
+        "source_url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPOG90SDJ1RnVybXVRT3EzWHhWOHZoS202aDM5RmthRjJRekpzVlBhQXctWUpaVUtyU1NUU3VEYlV4UmJPZ1NLNzJha2tKZmgtQnV0S3hjM1UtQUU5RktUMG5PWjFXS1FnRWYwWHhUWGlXb2t5U2tXbkgwUllXc2s0TWh3UklZNVdxZHV3NXNvSnVHb3ZwUEtqV1F4U19zajVVWTVjOWFZbWExMFdFRVdvOU5STHhoREhmUGo4WVA3VTNxUThXQUdoT2U1cWh4czdXOTYzV051cGhvanFob1FCZXBXNEFCV1BjUlZITnF6LUdMM0VvZXFn0gH3AUFVX3lxTE84b3RIMnVGdXJtdVFPcTNYeFY4dmhLbTZoMzlGa2FGMlF6SnNWUGFBdy1ZSlpVS3JTU1RTdURiVXhSYk9nU0s3MmFra0pmaC1CdXRLeGMzVS1BRTlGS1Qwbk9aMVdLUWdFZjBYeFRYaVdva3lTa1duSDBSWVdzazRNhwSSVTV3cWR1dzVzb0p1R292cFBLaldReFNfc2pNVTVjOWFZbWExMFdFRVdvOU5STHhoREhmUGo4WVA3VTNxUThXQUdoT2U1cWh4czdXOTYzV051cGhvanFob1FCZXBXNEFCV1BjUlZITnF6LUdMM0VvZXFn?oc=5"
+      }
+    ],
+    "chosen_candidate": "Turbulence for SpiceJet: Airline posts Rs 705 crore March quarter loss; auditor flags survival concerns - The Times of India",
+    "why_it_will_work": "Major Indian corporate crisis stories with dramatic rupee numbers and survival stakes consistently drive high audience curiosity and retention."
+  },
+  "sources": [
+    {
+      "title": "Turbulence for SpiceJet: Airline posts Rs 705 crore March quarter loss; auditor flags survival concerns - The Times of India",
+      "source": "google_news",
+      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQWklPRGdXMHNOUUFNUklZRW9tV09vTXpmTnlRbnBfbDBzSWw3aGc3OXVkM3pIakZOM0FibzRaZWIwUm04emlCczVVb2pDSGJLY01mUlZIZzYwTC1ZNGpEdDJXZ3YzcWtEN1pRd2lJRTNKamowdmVMd3drMTR2V2Etb2xBcmwzdFNTYXRBSEZOejQwRElVT2ZqZ0JHQTlYWGpFLUNfRWFRRjlHbngzTFA4aDQyVEQzRjhPU2JYbFBpcFpTUHNLOHJHOFhkaW5GMmpWS0xUNGU3alpQLWdRM1JWRUk1cW93Mld4ZW1mSkhUdVhvcVFQMDY5V1YxY1ZhLVdBX055RTRPT2JNWS14eVlXeGNrVG9XZ9IBmwJBVV95cUxOMkduMGR1TWplUnFzdVJUa2tkYzZUblV5R05hcVFzLVhlVElNVEpTTG5WeExpR05rYjNfeEFzT2RYSmFfT19NcE9odEpLNWdRME0waVVWUVg3SEdxSFFlRjBUc0VSYXYzMTFrcmJvdXVvalJMcHk0YnVwdmJ5UTktbWNpcHN6cHJ4QnZaX0lWbE5hd3J1UHBqTTY1OFRReDdDWkVwcWZaQm9sRVRRengwZ0I3clhQa19fX044TzVWWmg0UGktWWpscG0xVFhKTHI4VF9VYWhEX1JUWGU2VUFLdUNia3p3Y2FlUXBqY0ZRcjhoZHhCb28zYUtUazBOOG5yWkhLUDZlb3lNcENvV3g4N1RHVXhmTUFHNzVj?oc=5",
+      "signal": "Indian company revenue loss"
+    }
+  ],
+  "telegram_message_ids": [
+    250,
+    251,
+    252
+  ],
+  "voice_file_id": null,
+  "youtube_id": null,
+  "publish_at": null,
+  "error": null,
+  "attempts": 0,
+  "history": []
+}
