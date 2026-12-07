@@ -1,0 +1,117 @@
+{
+  "id": "20261207-short-why-oyo-s-valuation-crashed-75-before-ip",
+  "ref": "S1207",
+  "kind": "short",
+  "status": "scripted",
+  "created_at": "2026-12-07T15:24:39+05:30",
+  "script": {
+    "title": "Why OYO's Valuation Crashed 75% Before IPO #shorts",
+    "hook_text": "OYO's 75% Valuation Drop!",
+    "segments": [
+      {
+        "text": "OYO is entering the stock market at a seventy-five percent discount.",
+        "broll": "aerial view of luxury hotel building daytime",
+        "broll_alt": [
+          "hotel reception lobby interior slow motion",
+          "modern glass high rise building daytime"
+        ],
+        "callout": "75% DROP"
+      },
+      {
+        "text": "Back in 2019, Ritesh Agarwal's hotel network was valued at ten billion dollars.",
+        "broll": "close up hands counting hundred dollar bills",
+        "broll_alt": [
+          "fanning rupee notes close up slow motion",
+          "smartphone screen displaying hotel room booking app"
+        ],
+        "callout": "$10 BILLION"
+      },
+      {
+        "text": "Now, reports reveal OYO is seeking an IPO valuation of just two point five billion dollars.",
+        "broll": "financial stock market chart on laptop screen",
+        "broll_alt": [
+          "stock trading floor screen glowing graphs",
+          "corporate executive working on tablet desk"
+        ],
+        "callout": "$2.5 BILLION"
+      },
+      {
+        "text": "Why the crash? Rapid global expansion into the US cost thousands of crores in heavy burn.",
+        "broll": "airplane flying over clouds sunset wide shot",
+        "broll_alt": [
+          "crowded airport terminal interior daytime",
+          "empty hotel hallway lit with warm lamps"
+        ]
+      },
+      {
+        "text": "To turn profitable, OYO trimmed wild subsidies and pivoted back to core Indian budget stays.",
+        "broll": "young indian traveler checking in hotel reception",
+        "broll_alt": [
+          "clean budget hotel bedroom close up",
+          "hand holding hotel key card close up"
+        ]
+      },
+      {
+        "text": "Investors today demand real profit, not vanity numbers. Not financial advice, of course.",
+        "broll": "indian rupee notes counting on machine close up",
+        "broll_alt": [
+          "business partners shaking hands close up",
+          "calculator sitting on financial documents"
+        ]
+      },
+      {
+        "text": "Which brings us back to the biggest question in Indian business:",
+        "broll": "person typing on laptop night time close up",
+        "broll_alt": [
+          "mumbai city street night light timelapse",
+          "hands holding hot chai cup at desk"
+        ]
+      }
+    ],
+    "loop_line": "Which brings us back to the biggest question in Indian business:",
+    "description": "Why is OYO seeking a $2.5 billion IPO valuation after peaking at $10 billion? We decode the international expansion burn and profitability pivot behind OYO's upcoming stock market launch. #OYO #StartupIndia #PaisaDecoded",
+    "tags": [
+      "OYO IPO",
+      "OYO valuation",
+      "Ritesh Agarwal",
+      "Indian startups",
+      "startup funding",
+      "IPO news India",
+      "Paisa Decoded",
+      "Indian stock market",
+      "business story India",
+      "startup economics"
+    ],
+    "facts_to_verify": [
+      {
+        "claim": "OYO peak valuation reached $10 billion in 2019",
+        "source_url": "common knowledge"
+      },
+      {
+        "claim": "OYO parent seeks $2.5 billion valuation for IPO",
+        "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOLTM5Q0hLbWhOLTk2MXNtVld6QmRDeGF5ODRCWkxtVi12TEE0aXdMUGF4bFFOTGRNR0xUTEpzaHhpbHFJVzI5OTJNdEhuRmExdFo2bDdfRlJsYWtHbGItQktvcmR5eHFONE1xMUVlRExzRjJfRlI1TFVJZnFFZUpZRlBTaFlhajVNQlB2TnNLdGFLWDFiOWhnS2hGRkdob0Q0V2ZJUEVRRzJqMTJzc3VkUVNIdlpfQ3RRWHk5TUZUbDNpTnc?oc=5"
+      }
+    ],
+    "chosen_candidate": "Oyo parent PRISM seeks $2.5 billion valuation in India IPO - Reuters",
+    "why_it_will_work": "OYO is a household Indian brand, and explaining why its valuation plummeted from $10B to $2.5B taps directly into viewer curiosity about startup bubbles and upcoming IPOs."
+  },
+  "sources": [
+    {
+      "title": "Oyo parent PRISM seeks $2.5 billion valuation in India IPO - Reuters",
+      "source": "google_news",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOLTM5Q0hLbWhOLTk2MXNtVld6QmRDeGF5ODRCWkxtVi12TEE0aXdMUGF4bFFOTGRNR0xUTEpzaHhpbHFJVzI5OTJNdEhuRmExdFo2bDdfRlJsYWtHbGItQktvcmR5eHFONE1xMUVlRExzRjJfRlI1TFVJZnFFZUpZRlBTaFlhajVNQlB2TnNLdGFLWDFiOWhnS2hGRkdob0Q0V2ZJUEVRRzJqMTJzc3VkUVNIdlpfQ3RRWHk5TUZUbDNpTnc?oc=5",
+      "signal": "India IPO"
+    }
+  ],
+  "telegram_message_ids": [
+    258,
+    259,
+    260
+  ],
+  "voice_file_id": null,
+  "youtube_id": null,
+  "publish_at": null,
+  "error": null,
+  "attempts": 0,
+  "history": []
+}
