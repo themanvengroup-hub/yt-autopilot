@@ -1,0 +1,96 @@
+{
+  "id": "20261209-short-why-carlsberg-values-its-india-unit-at-2",
+  "ref": "S1209",
+  "kind": "short",
+  "status": "scripted",
+  "created_at": "2026-12-09T18:20:05+05:30",
+  "script": {
+    "title": "Why Carlsberg Values Its India Unit at $2.7B #shorts",
+    "hook_text": "Why is Carlsberg worth $2.7B in India?",
+    "segments": [
+      {
+        "text": "Carlsberg just valued its India business at a massive two point seven billion dollars.",
+        "broll": "aerial city skyline sunset",
+        "broll_alt": [
+          "busy mumbai street night",
+          "crowded indian market lane"
+        ]
+      },
+      {
+        "text": "That is over twenty-two thousand crore rupees for just one country unit.",
+        "broll": "close up counting indian rupees",
+        "broll_alt": [
+          "hands holding currency notes",
+          "stacked cash notes slow motion"
+        ],
+        "callout": "₹22,000 CR"
+      },
+      {
+        "text": "Why are global giants betting big on Indian drinkers right now?",
+        "broll": "neon lights city bar night",
+        "broll_alt": [
+          "restaurant interior warm lighting",
+          "busy downtown street evening"
+        ]
+      },
+      {
+        "text": "As urban incomes rise, premium consumption is exploding across India.",
+        "broll": "luxury restaurant glass bar",
+        "broll_alt": [
+          "modern cafe interior wide shot",
+          "people dining upscale restaurant"
+        ],
+        "callout": "Premium Boom"
+      },
+      {
+        "text": "Not financial advice, but watch how foreign brands chase the great Indian middle class.",
+        "broll": "shopping mall atrium escalator",
+        "broll_alt": [
+          "crowded retail store interior",
+          "people walking modern walkway"
+        ]
+      }
+    ],
+    "loop_line": "That explains why Carlsberg valued its India unit at two point seven billion dollars.",
+    "description": "Discover why global beverage giant Carlsberg has slapped a massive $2.7 billion price tag on its Indian operations. We decode the economics of India's premium consumption boom. Not financial advice. #shorts #business #beer",
+    "tags": [
+      "Carlsberg India IPO",
+      "Carlsberg valuation",
+      "Indian beer market",
+      "foreign brands in India",
+      "premium consumption India",
+      "business decoded",
+      "Paisa Decoded",
+      "Indian economy",
+      "brand strategy India",
+      "beer business India"
+    ],
+    "facts_to_verify": [
+      {
+        "claim": "Carlsberg is said to value its India unit at $2.7 billion for IPO",
+        "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOV1JyRVlKdG9PeTNUdkRDN1hXSmNSQk1ESm55ZkpLWmxpTThjMG5INTZsZmV0TVVPa2Q3MkQ0WEVTTEh3QVE1QUxWMzM1dEV3d2RLMVRzUUZIR3d5NzJhalJTenRWaVIwV28wU25HWEptTDNxcUR0RW1CQnJBclRBTUpJeTNNdTVpR0lIOHdueG5QenY5STA2SWRDbXVxdTN4aDQyZ0d5eUhCUzR6dUZTaw"
+      }
+    ],
+    "chosen_candidate": "Carlsberg Is Said to Value India Unit at $2.7 Billion for IPO - Bloomberg.com",
+    "why_it_will_work": "It taps into the massive curiosity around why foreign giants value Indian operations in billions ahead of public listings."
+  },
+  "sources": [
+    {
+      "title": "Carlsberg Is Said to Value India Unit at $2.7 Billion for IPO - Bloomberg.com",
+      "source": "google_news",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOV1JyRVlKdG9PeTNUdkRDN1hXSmNSQk1ESm55ZkpLWmxpTThjMG5INTZsZmV0TVVPa2Q3MkQ0WEVTTEh3QVE1QUxWMzM1dEV3d2RLMVRzUUZIR3d5NzJhalJTenRWaVIwV28wU25HWEptTDNxcUR0RW1CQnJBclRBTUpJeTNNdTVpR0lIOHdueG5QenY5STA2SWRDbXVxdTN4aDQyZ0d5eUhCUzR6dUZTaw?oc=5",
+      "signal": "India IPO"
+    }
+  ],
+  "telegram_message_ids": [
+    267,
+    268,
+    269
+  ],
+  "voice_file_id": null,
+  "youtube_id": null,
+  "publish_at": null,
+  "error": null,
+  "attempts": 0,
+  "history": []
+}
