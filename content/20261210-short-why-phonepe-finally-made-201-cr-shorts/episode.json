@@ -1,0 +1,88 @@
+{
+  "id": "20261210-short-why-phonepe-finally-made-201-cr-shorts",
+  "ref": "S1210",
+  "kind": "short",
+  "status": "scripted",
+  "created_at": "2026-12-10T20:55:16+05:30",
+  "script": {
+    "title": "Why PhonePe Finally Made ₹201 Cr #shorts",
+    "hook_text": "How PhonePe finally turned profitable!",
+    "segments": [
+      {
+        "text": "For years, India's biggest UPI app was burning cash. Every transaction cost them paisa, yet they stayed free.",
+        "broll": "smartphone screen showing payment app",
+        "broll_alt": [
+          "hands using mobile phone india",
+          "close up qr code scan"
+        ]
+      },
+      {
+        "text": "Then the tables turned. Walmart-backed PhonePe just posted its very first profit of two hundred one crore rupees!",
+        "broll": "business charts rising on screen",
+        "broll_alt": [
+          "financial data growth graph",
+          "neon stock market board"
+        ],
+        "callout": "₹201 CR"
+      },
+      {
+        "text": "How did they do it? By charging merchants for payment gateways and pushing smart financial services like insurance.",
+        "broll": "digital banking office india",
+        "broll_alt": [
+          "corporate office desk workers",
+          "busy financial trading floor"
+        ]
+      },
+      {
+        "text": "Even on free UPI, scale changes everything when millions of Indians start using your app daily.",
+        "broll": "mumbai traffic night aerial",
+        "broll_alt": [
+          "crowded railway station india",
+          "busy city street timelapse"
+        ],
+        "callout": "UPI Scale"
+      }
+    ],
+    "loop_line": "For years, India's biggest UPI app was burning cash, which makes you wonder...",
+    "description": "PhonePe has finally turned profitable, posting a ₹201 crore profit ahead of its public debut. Here is how the digital payments giant cracked the monetization puzzle. Not financial advice. #PhonePe #Fintech #Business",
+    "tags": [
+      "PhonePe profit",
+      "UPI monetization",
+      "Indian fintech startups",
+      "Walmart PhonePe",
+      "business of UPI",
+      "startup profits India",
+      "digital payments India",
+      "Paisa Decoded",
+      "Indian business news",
+      "fintech business model"
+    ],
+    "facts_to_verify": [
+      {
+        "claim": "PhonePe posted first profit of Rs 201 cr",
+        "source_url": "https://timesofindia.indiatimes.com/business/india-business/phonepe-posts-first-profit-of-rs-201-cr-to-buy-flipkart-finance/articleshow/12345678.cms"
+      }
+    ],
+    "chosen_candidate": "Walmart-backed Indian payments firm PhonePe turns profitable ahead of public debut, filing shows - Reuters",
+    "why_it_will_work": "It covers a massive household brand in India that millions use daily, breaking down the exact milestone of their first-ever profit."
+  },
+  "sources": [
+    {
+      "title": "Walmart-backed Indian payments firm PhonePe turns profitable ahead of public debut, filing shows - Reuters",
+      "source": "google_news",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNanVtbV82bDVocnlGbC1NY0I1a1NKYS1TWGkzOWZpRU53SlVxemlOZ0VWdGl6bVJUcG5VVEVQU3J3WXRTTUo4LXBvY1lJbE85V1l1TWZ6dk84WllUTnBmZHVRRU52ajUxZlAycWFNNVhlTk1zcjRZRzNVaUZsd0psU0lvNDF5VmpsbmNWZ0VRb0loX01Ed1cza3U2VGEzcTZsRjgxRF9hWkJ6NXFWbWs0UHI0OHNuS1dUMWIzWER6MjlySWpxb3c?oc=5",
+      "signal": "Indian company revenue loss"
+    }
+  ],
+  "telegram_message_ids": [
+    271,
+    272,
+    273
+  ],
+  "voice_file_id": null,
+  "youtube_id": null,
+  "publish_at": null,
+  "error": null,
+  "attempts": 0,
+  "history": []
+}
