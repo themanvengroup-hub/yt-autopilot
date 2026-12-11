@@ -1,0 +1,96 @@
+{
+  "id": "20261211-short-why-iit-hostels-got-1-450-crore-funds-sh",
+  "ref": "S1211",
+  "kind": "short",
+  "status": "scripted",
+  "created_at": "2026-12-11T22:00:33+05:30",
+  "script": {
+    "title": "Why IIT Hostels Got ₹1,450 Crore Funds #shorts",
+    "hook_text": "₹1,450 Cr for IIT Startups!",
+    "segments": [
+      {
+        "text": "IIT hostels are turning into ₹1,450 crore venture funds.",
+        "broll": "university campus aerial daylight",
+        "broll_alt": [
+          "students walking outside college building",
+          "modern library interior wide shot"
+        ],
+        "callout": "₹1,450 CRORE"
+      },
+      {
+        "text": "IIT Bombay, Madras, and Kanpur just launched deep-tech funds for student founders.",
+        "broll": "young student working laptop cafe",
+        "broll_alt": [
+          "hands typing keyboard close up",
+          "student sketching ideas notebook"
+        ]
+      },
+      {
+        "text": "Usually, Indian student founders struggle for early capital and flee overseas.",
+        "broll": "airplane flying sky sunset",
+        "broll_alt": [
+          "crowded airport departure hall aerial",
+          "airplane window view cloud sky"
+        ]
+      },
+      {
+        "text": "Now, these campus funds provide cash, research labs, and patent legal support right inside colleges.",
+        "broll": "science laboratory microscope close up",
+        "broll_alt": [
+          "robotics mechanical arm moving tech",
+          "scientist writing formulas glass board"
+        ],
+        "callout": "CAMPUS FUNDS"
+      },
+      {
+        "text": "Big VCs love this because expensive lab testing costs are already absorbed by universities.",
+        "broll": "circuit board electronic repair",
+        "broll_alt": [
+          "soldering electronic components close up",
+          "engineer inspecting microchip daylight"
+        ]
+      },
+      {
+        "text": "Your college hostel room could literally launch India's next billion-dollar tech company.",
+        "broll": "young team celebrating office success",
+        "broll_alt": [
+          "friends high five smiling indoor",
+          "young business professionals cheering meeting"
+        ],
+        "callout": "NEXT UNICORN"
+      }
+    ],
+    "loop_line": "Which explains why...",
+    "description": "IIT Bombay, Madras, and Kanpur are launching ₹1,450 crore venture funds to back student deep-tech startups on campus. Learn how Indian universities are building the next wave of tech unicorns. #IIT #StartupsIndia #BusinessPaisa",
+    "tags": [
+      "IIT startups",
+      "IIT Bombay venture fund",
+      "Indian startup funding",
+      "deep tech India",
+      "IIT Madras fund",
+      "startup capital India",
+      "business news India",
+      "paisa decoded"
+    ],
+    "facts_to_verify": [
+      {
+        "claim": "IIT Bombay, Madras and Kanpur rolled out ₹1,450-Crore venture funds for campus deep-tech startups.",
+        "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQanRnSTNCZWFpaEFfdlJ3VTdYZm5IZXppcE05WXhmNWV3d2JwTkpYUW9CSkxqZDJEYzZzdGNpYnNzRERaLThoRXA1Y2wzTDczaE9OanFEc1pNZ3BPOFZMc2k3X2w1NnhsZEROYktoRG5scHdUYl9TMjZXSVpBTWd3b2tHMzRfN3ZjaWxtM0dUUkJzdnFrbkZTVGhZQzNMcmJDZE1DUGdRR1ZfMTBnekRFalJ0TGxveDJVcFB0M1V5UFNNRU4tWG5nbFNta2VyVE9RbUlB0gHjAUFVX3lxTE9QcVdnaGdWTjNjT3FVX3cxa1VZTzlLY2RWTGxIOFVseDdfRzd2TFJFcUVfNEowM1ZnM3lPdENfZmF6Ym9QSVFpdkUwNEVDVy1RYjhNdkE0QlFQUVNMWXNqZHdva2k1b1J5eTh0RUNDQTZHR1NUVFZTeHNXSVhxTEo4YTlRMTRDcGJUeS1YQ1pKNURWNXdyQklmZFdLRHpGOEU2QmxXdzVvc3pFVFU1cG9zTFkwaWJVMFJPYXA0TGtiWW1nVTR1amw2LVpoN0JoM1RKaHJhYWR5OTJseDhfOFZPaXMw?oc=5"
+      }
+    ],
+    "chosen_candidate": "IIT Bombay, Madras and Kanpur Roll Out Rs 1,450-Crore Venture Funds For Campus Deep-Tech Startups: Report",
+    "why_it_will_work": "Combining iconic Indian institutions like IIT with massive venture money creates high curiosity among 18-35 young professionals and students."
+  },
+  "sources": [],
+  "telegram_message_ids": [
+    277,
+    278,
+    279
+  ],
+  "voice_file_id": null,
+  "youtube_id": null,
+  "publish_at": null,
+  "error": null,
+  "attempts": 0,
+  "history": []
+}
