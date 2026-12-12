@@ -1,0 +1,100 @@
+{
+  "id": "20261212-short-india-s-first-defence-tech-unicorn-short",
+  "ref": "S1212",
+  "kind": "short",
+  "status": "scripted",
+  "created_at": "2026-12-12T21:08:31+05:30",
+  "script": {
+    "title": "India's First Defence Tech Unicorn #shorts",
+    "hook_text": "India's First Defence Tech Unicorn!",
+    "segments": [
+      {
+        "text": "India just got its very first defence tech unicorn.",
+        "broll": "military drone flying sky wide",
+        "broll_alt": [
+          "drone taking off field aerial",
+          "surveillance drone sky night"
+        ],
+        "callout": "$2.25 BILLION"
+      },
+      {
+        "text": "Noida drone maker Raphe mPhibr raised 200 crore rupees at a 2.25 billion dollar valuation.",
+        "broll": "engineers assembling drone close up",
+        "broll_alt": [
+          "circuit board soldering extreme closeup",
+          "tech laboratory hands working"
+        ],
+        "callout": "₹200 CRORE"
+      },
+      {
+        "text": "Instead of food delivery apps, they build heavy-lift drones for our armed forces.",
+        "broll": "military cargo helicopter airfield",
+        "broll_alt": [
+          "army base tarmac wide",
+          "military equipment transport logistics"
+        ]
+      },
+      {
+        "text": "Supplying high-altitude posts at 18,000 feet used to cost lakhs per helicopter trip.",
+        "broll": "snow mountain peaks aerial view",
+        "broll_alt": [
+          "himalayan valley mountains aerial",
+          "army convoy mountain road"
+        ],
+        "callout": "18,000 FEET"
+      },
+      {
+        "text": "Custom military drones now transport weapons and supplies at a fraction of that cost.",
+        "broll": "cargo drone carrying package flying",
+        "broll_alt": [
+          "drone propellers spinning close up",
+          "robotic transport device motion"
+        ]
+      },
+      {
+        "text": "Defence technology is fast becoming India's newest high-growth startup sector.",
+        "broll": "hands counting indian rupee notes",
+        "broll_alt": [
+          "modern financial office interior wide",
+          "glowing stock chart screen"
+        ]
+      }
+    ],
+    "loop_line": "And it all started when India just got its very first defence tech unicorn.",
+    "description": "Noida-based Raphe mPhibr has officially become India's 144th unicorn and the country's very first defence tech unicorn after raising ₹200 crore. Here is how high-altitude military logistics are opening up massive business opportunities. #DefenceTech #IndianStartups #PaisaDecoded",
+    "tags": [
+      "Raphe mPhibr",
+      "defencetech unicorn",
+      "Indian startups",
+      "defence drones India",
+      "startup funding India",
+      "Noida drone startup",
+      "Indian economy",
+      "business economics"
+    ],
+    "facts_to_verify": [
+      {
+        "claim": "Raphe mPhibr raised ₹200 crore at a $2.25 billion valuation to become India's first defencetech unicorn.",
+        "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9YcC1RYmJ6SDRWcTFCU1M0TXluTnBwVEFRcGNraW9BS1BKTVFmUGRRTkRaUTdFWHEwUUJFZWV4VFlFVTJYSEZGZkVkZjFCUl9YbWc?oc=5"
+      },
+      {
+        "claim": "Indian armed forces operate high-altitude posts reaching 18,000 feet altitude.",
+        "source_url": "common knowledge"
+      }
+    ],
+    "chosen_candidate": "Noida-based drone maker Raphe mPhibr has raised Rs 200 crore (about $21.6 million) in its Series C funding round at a valuation of $2.25 billion, making it India's first defencetech unicorn and the country's 144th unicorn overall.",
+    "why_it_will_work": "India's first defence tech unicorn combines military logistics, high startup valuations, and national defense pride, making it highly shareable for young Indian viewers."
+  },
+  "sources": [],
+  "telegram_message_ids": [
+    281,
+    282,
+    283
+  ],
+  "voice_file_id": null,
+  "youtube_id": null,
+  "publish_at": null,
+  "error": null,
+  "attempts": 0,
+  "history": []
+}
