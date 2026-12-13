@@ -1,0 +1,108 @@
+{
+  "id": "20261213-short-why-amway-india-is-losing-85-crore-short",
+  "ref": "S1213",
+  "kind": "short",
+  "status": "scripted",
+  "created_at": "2026-12-13T19:59:52+05:30",
+  "script": {
+    "title": "Why Amway India Is Losing ₹85 Crore #shorts",
+    "hook_text": "Why Amway Is Losing Crores",
+    "segments": [
+      {
+        "text": "Amway sold products worth ₹1,174 crore, but still lost ₹85 crore.",
+        "broll": "hands counting rupee notes",
+        "broll_alt": [
+          "cash register drawer opening",
+          "stacked money close up"
+        ],
+        "callout": "₹85 CR LOSS"
+      },
+      {
+        "text": "For decades, their model worked because a neighbour pitched you premium soaps and vitamins over tea.",
+        "broll": "two people talking living room",
+        "broll_alt": [
+          "pouring hot chai cup",
+          "family sitting living room"
+        ]
+      },
+      {
+        "text": "Distributors earned fat commissions, pushing product prices way higher than regular store brands.",
+        "broll": "business handshake close up",
+        "broll_alt": [
+          "person writing check pen",
+          "handing envelope across table"
+        ],
+        "callout": "FAT COMMISSIONS"
+      },
+      {
+        "text": "Then quick commerce arrived. Now, young Indians get cheaper health supplements delivered in ten minutes.",
+        "broll": "delivery scooter driving city street",
+        "broll_alt": [
+          "delivery courier holding package",
+          "mumbai traffic daylight aerial"
+        ]
+      },
+      {
+        "text": "Nobody wants an awkward home sales pitch anymore when better options exist online.",
+        "broll": "person scrolling smartphone close up",
+        "broll_alt": [
+          "woman closing front door",
+          "young man looking annoyed"
+        ]
+      },
+      {
+        "text": "With sales crawling at just two percent, paying massive network commissions is bleeding them dry.",
+        "broll": "empty warehouse interior aerial",
+        "broll_alt": [
+          "closed retail store shutters",
+          "modern glass office building"
+        ],
+        "callout": "2% SALES GROWTH"
+      }
+    ],
+    "loop_line": "Which explains why...",
+    "description": "Amway India's losses widened to ₹85 crore despite clocking over ₹1,174 crore in revenue. Here is how quick commerce and D2C brands disrupted direct selling in India. #Amway #IndianBusiness #PaisaDecoded",
+    "tags": [
+      "Amway India",
+      "Amway loss",
+      "direct selling India",
+      "network marketing India",
+      "quick commerce impact",
+      "Indian business case study",
+      "business news India",
+      "startup vs MLM",
+      "Paisa Decoded"
+    ],
+    "facts_to_verify": [
+      {
+        "claim": "Amway India FY26 loss widened to ₹85 crore and revenue rose marginally 2.3% to ₹1,174 crore.",
+        "source_url": "https://www.thehindubusinessline.com/news/we-would-like-our-india-campus-to-have-5000-students-in-five-years-uwa-vice-chancellor/article71803736.ece"
+      },
+      {
+        "claim": "Direct selling models rely on multi-tier distributor networks and sales commissions built into retail pricing.",
+        "source_url": "common knowledge"
+      }
+    ],
+    "chosen_candidate": "Amway India FY26 loss widens to ₹85 cr; revenue rises marginally 2.3% to ₹1,174 cr - BusinessLine",
+    "why_it_will_work": "Almost every Indian household has experienced an awkward direct-sales pitch, making the collapse of the MLM model against 10-minute delivery apps instantly relatable and satisfying to unpack."
+  },
+  "sources": [
+    {
+      "title": "Amway India FY26 loss widens to ₹85 cr; revenue rises marginally 2.3% to ₹1,174 cr - BusinessLine",
+      "source": "google_news",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQNXlKSmwzVWpHdWRGYy1lMVVNYzg2OXJ2YXZBejVxOEpFakhZQ1NGajh1MXAtVktYNWtNX0x1ODcxcXZwRUxTdFNOaktEbG9HRkprVkVEaXZWSHU2cXpFS2pDT014YXJTbkxsSS15YjQ5LVZhY3Q3ejZiWXlLbndiZ2JfRnNZVjlJVkJGQ2Vqb1NMQWRLbnA3cVFiQzBIakExVmFROXdCdnZTeWRtNlVjMEVxS1JMak5QdDRlWVZoc1FpUEZuaGtXQmhLaTBJRnNpQmhwdWlLZksyMEHSAeIBQVVfeXFMUHZXbjRtcTdZSlc1LU0xTWxDR0pNT18xMWdXNzFiRDYyYmNZMjRKaG9aR000MEdmdU5RWjA5Y3N6MGtKdks4Tkc4c1JjcjkySEhIeXItd0E3dGtqZU1BTEJfMDhfTFZBVGxpY2s5WjhEM3RBb2xUSjFCZGRoNldVYkxLT3NiMjJKNDVaS2J1YU1iZG0tbEg3N3piWnB1d2FRXzI4U3J4Z29ROVNBaFlmWU9VYjdjaXc0b1BnZkkwNzJaTjh0dDBVZWpVQXRrTm80d1JseEhmMUwyV3FOY1IyT1NEUQ?oc=5",
+      "signal": "Indian company revenue loss"
+    }
+  ],
+  "telegram_message_ids": [
+    285,
+    286,
+    287
+  ],
+  "voice_file_id": null,
+  "youtube_id": null,
+  "publish_at": null,
+  "error": null,
+  "attempts": 0,
+  "history": []
+}
