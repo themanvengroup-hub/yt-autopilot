@@ -1,0 +1,115 @@
+{
+  "id": "20261216-short-why-indiamart-s-profit-dropped-72-shorts",
+  "ref": "S1216",
+  "kind": "short",
+  "status": "scripted",
+  "created_at": "2026-12-16T01:53:22+05:30",
+  "script": {
+    "title": "Why IndiaMART’s Profit Dropped 72% #shorts",
+    "hook_text": "IndiaMART Profit Crashes 72%!",
+    "segments": [
+      {
+        "text": "IndiaMART made more sales, yet its profit crashed 72%.",
+        "broll": "aerial view modern office glass building",
+        "broll_alt": [
+          "mumbai financial district skyline aerial",
+          "modern corporate building glass reflection"
+        ],
+        "callout": "72% DROP"
+      },
+      {
+        "text": "Their revenue grew 14%, but net profit dropped to ₹50.2 crore.",
+        "broll": "hands typing laptop keyboard close up",
+        "broll_alt": [
+          "close up smartphone scrolling online shop",
+          "finger clicking mouse office desk"
+        ],
+        "callout": "₹50.2 CRORE"
+      },
+      {
+        "text": "How does India’s biggest B2B market lose profit while growing?",
+        "broll": "warehouse worker scanning boxes cardboard",
+        "broll_alt": [
+          "indian street market vendor packing goods",
+          "forklift moving pallets in warehouse"
+        ]
+      },
+      {
+        "text": "Massive hiring costs and high tech spending ate up their cash.",
+        "broll": "software developer coding dual monitors",
+        "broll_alt": [
+          "tech team discussion white board office",
+          "server room blinking blue lights"
+        ]
+      },
+      {
+        "text": "Plus, income from long-term customer subscriptions gets recognized slowly over time.",
+        "broll": "person counting Indian rupee notes close up",
+        "broll_alt": [
+          "cash register counting money store",
+          "hands holding stack of rupee notes"
+        ]
+      },
+      {
+        "text": "So revenue rises, but current profits look wiped out.",
+        "broll": "delhi metro train running elevated track",
+        "broll_alt": [
+          "traffic night timelapse city highway",
+          "busy indian city street aerial view"
+        ],
+        "callout": "B2B REALITY"
+      },
+      {
+        "text": "That’s the crazy reality of tech platforms.",
+        "broll": "man drinking tea outdoor cafe thoughtful",
+        "broll_alt": [
+          "young man using phone street portrait",
+          "close up hot chai pouring glass"
+        ]
+      }
+    ],
+    "loop_line": "That’s the crazy reality of tech platforms.",
+    "description": "Why did IndiaMART's Q4 net profit fall 72% despite revenue growing 14%? We decode the business mechanics behind revenue growth versus actual profit margins in B2B tech platforms. Educational purpose only, not financial advice. #IndiaMART #BusinessDecoded #PaisaDecoded",
+    "tags": [
+      "IndiaMART Q4 results",
+      "IndiaMART profit crash",
+      "Indian B2B business model",
+      "why companies lose money",
+      "Paisa Decoded",
+      "Indian startup economics",
+      "revenue vs profit explained",
+      "stock market news India"
+    ],
+    "facts_to_verify": [
+      {
+        "claim": "IndiaMART Q4 Net Profit fell 72% to ₹502m (₹50.2 crore)",
+        "source_url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQdTE6Zkcxc0lTUjhUcDVDYlR2bU9aTFlDTzRBdDZrVGNOTTV3RnZacmZMaFFxNzJZTkNOdVNrQTItWmt5S1RNRTlnWkNkSF9vY0JrZWpKQmlUUmhUQ1R2UXNiSEprSVVSekZQeFVBN1VNdFlta1V1SmFSVTRMMmxqOHBWNTVmUWRtZzNZNzZVMFVfU25fRU1oN1VIb2VfeVNKdGpDUVl6ZEJMbzVqblpDVzFMSDFBVmFzb2ZmZHM4RW1JSFVIMU5Ha0wwVXVGVDdyOEp6bmdXSGNqVhzSVBSM3Q5Qkp6UGpJLUVISnA1TTdrcVg0Q1pOZXJTdFhELWowLXo4"
+      },
+      {
+        "claim": "IndiaMART revenue grew 14% in Q4",
+        "source_url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQdTE6Zkcxc0lTUjhUcDVDYlR2bU9aTFlDTzRBdDZrVGNOTTV3RnZacmZMaFFxNzJZTkNOdVNrQTItWmt5S1RNRTlnWkNkSF9vY0JrZWpKQmlUUmhUQ1R2UXNiSEprSVVSekZQeFVBN1VNdFlta1V1SmFSVTRMMmxqOHBWNTVmUWRtZzNZNzZVMFVfU25fRU1oN1VIb2VfeVNKdGpDUVl6ZEJMbzVqblpDVzFMSDFBVmFzb2ZmZHM4RW1JSFVIMU5Ha0wwVXVGVDdyOEp6bmdXSGNqVhzSVBSM3Q5Qkp6UGpJLUVISnA1TTdrcVg0Q1pOZXJTdFhELWowLXo4"
+      }
+    ],
+    "chosen_candidate": "IndiaMART Q4 Net Profit Falls 72% to ₹502m Despite 14% Revenue Growth - scanx.trade",
+    "why_it_will_work": "The sharp contrast between rising sales and a 72% profit drop immediately creates a strong curiosity gap for Indian retail investors and business enthusiasts."
+  },
+  "sources": [
+    {
+      "title": "IndiaMART Q4 Net Profit Falls 72% to ₹502m Despite 14% Revenue Growth - scanx.trade",
+      "source": "google_news",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQdTE2Zkcxc0lTUjhUcDVDYlR2bU9aTFlDTzRBdDZrVGNOTTV3RnZacmZMaFFxNzJZTkNOdVNrQTItWmt5S1RNRTlnWkNkSF9vY0JrZWpKQmlUUmhUQ1R2UXNiSEprSVVSekZQeFVBN1VNdFlta1V1SmFSVTRMMmxqOHBWNTVmUWRtZzNZNzZVMFVfU25fRU1oN1VIb2VfeVNKdGpDUVl6ZEJMbzVqblpDVzFMSDFBVmFzb2ZmZHM4RW1JSFVIMU5Ha0wwVXVGVDdyOEp6bmdXSGNqVHZ6SVBSM3Q5Qkp6UGpJLUVISnA1TTdrcVg0Q1pOZXJTdFhELWowLXo4?oc=5",
+      "signal": "Indian company revenue loss"
+    }
+  ],
+  "telegram_message_ids": [
+    299,
+    300,
+    301
+  ],
+  "voice_file_id": null,
+  "youtube_id": null,
+  "publish_at": null,
+  "error": null,
+  "attempts": 0,
+  "history": []
+}
