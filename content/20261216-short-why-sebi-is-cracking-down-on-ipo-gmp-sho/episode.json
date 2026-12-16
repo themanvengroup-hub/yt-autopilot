@@ -1,0 +1,125 @@
+{
+  "id": "20261216-short-why-sebi-is-cracking-down-on-ipo-gmp-sho",
+  "ref": "S1216b",
+  "kind": "short",
+  "status": "scripted",
+  "created_at": "2026-12-16T18:00:06+05:30",
+  "script": {
+    "title": "Why SEBI Is Cracking Down on IPO GMP #shorts",
+    "hook_text": "FAKE IPO PROFITS?",
+    "segments": [
+      {
+        "text": "That eighty percent IPO profit you were promised was probably fake.",
+        "broll": "person scrolling smartphone close up",
+        "broll_alt": [
+          "man staring at phone screen",
+          "fingers tapping mobile display"
+        ],
+        "callout": "80% PROFIT?"
+      },
+      {
+        "text": "Before bidding on any IPO, lakhs of Indians check the Grey Market Premium.",
+        "broll": "stock charts on laptop screen",
+        "broll_alt": [
+          "office desk glowing computer screens",
+          "man analyzing financial chart"
+        ]
+      },
+      {
+        "text": "If unofficial trades claim a hundred rupee listing gain, retail investors jump in.",
+        "broll": "hands counting rupee notes",
+        "broll_alt": [
+          "stack of indian currency notes",
+          "cash payment counter close up"
+        ]
+      },
+      {
+        "text": "The catch? Grey market rates are completely unregulated and easily rigged with pocket change.",
+        "broll": "dark office typing on laptop",
+        "broll_alt": [
+          "shadowy figure working computer night",
+          "keyboard typing dimly lit room"
+        ],
+        "callout": "ZERO REGULATION"
+      },
+      {
+        "text": "Operators use fake buzz on WhatsApp to pump demand for terrible companies.",
+        "broll": "crowded mumbai railway station aerial",
+        "broll_alt": [
+          "busy city pedestrian crossing wide",
+          "delhi metro crowd rush hour"
+        ]
+      },
+      {
+        "text": "Now, India's market regulator is restricting unofficial GMP disclosures to protect your hard-earned paisa.",
+        "broll": "gavel striking wooden sound block",
+        "broll_alt": [
+          "government courthouse pillars exterior",
+          "law library books slow motion"
+        ],
+        "callout": "SEBI CRACKDOWN"
+      },
+      {
+        "text": "Never gamble on shadowy hype when real balance sheets tell the actual truth.",
+        "broll": "business documents reading glasses desk",
+        "broll_alt": [
+          "auditor reviewing financial report pen",
+          "person studying papers desk lamp"
+        ]
+      },
+      {
+        "text": "Remember this next time you see...",
+        "broll": "young man thinking window reflection",
+        "broll_alt": [
+          "city skyline evening aerial",
+          "pensive professional looking outside"
+        ]
+      }
+    ],
+    "loop_line": "Remember this next time you see that eighty percent IPO profit you were promised.",
+    "description": "Ever wondered why retail investors lose money despite high IPO grey market premiums? Here is how unofficial GMP gets manipulated and why regulators are clamping down. Educational breakdown only; not financial advice. #IPO #SEBI #PaisaDecoded",
+    "tags": [
+      "IPO GMP",
+      "SEBI",
+      "Grey Market Premium",
+      "Indian Stock Market",
+      "IPO Listing Gains",
+      "Stock Market India",
+      "Personal Finance India",
+      "Paisa Decoded",
+      "Retail Investors",
+      "IPO GMP Scam"
+    ],
+    "facts_to_verify": [
+      {
+        "claim": "India's market regulator is restricting IPO grey market premium disclosures.",
+        "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOamV4emxvaWtsYU5zOElwdEVsZUN2czZrWDB6aWkzVnhsMTRxODhVRnZpUGFicnlrNS16blQxRzVacUpKNDNBYmtqT29oa3RWQVI4RVB4R1BsaXlKLV9GdFRQR3BzSHVfNFhXS2JfM20yblEzZTJ2WU5UdUh2akNETC0zWGIzd1BnaTlhU19CRm5xMUZEdk1FREppSzV6RWtuc19Fdmw2c2dXUzNSWVRjN3pjR083d0E1NVNXVnM5QQ?oc=5"
+      },
+      {
+        "claim": "IPO Grey Market Premium (GMP) operates as an unofficial, unregulated cash market outside official exchange surveillance.",
+        "source_url": "common knowledge"
+      }
+    ],
+    "chosen_candidate": "India markets regulator restricts IPO grey market premium disclosures - Reuters",
+    "why_it_will_work": "Millions of retail Indian investors blindly rely on GMP to decide IPO bids, making a regulatory crackdown on manipulated premiums an instant curiosity trigger."
+  },
+  "sources": [
+    {
+      "title": "India markets regulator restricts IPO grey market premium disclosures - Reuters",
+      "source": "google_news",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOamV4emxvaWtsYU5zOElwdEVsZUN2czZrWDB6aWkzVnhsMTRxODhVRnZpUGFicnlrNS16blQxRzVacUpKNDNBYmtqT29oa3RWQVI4RVB4R1BsaXlKLV9GdFRQR3BzSHVfNFhXS2JfM20yblEzZTJ2WU5UdUh2akNETC0zWGIzd1BnaTlhU19CRm5xMUZEdk1FREppSzV6RWtuc19Fdmw2c2dXUzNSWVRjN3pjR083d0E1NVNXVnM5QQ?oc=5",
+      "signal": "India IPO"
+    }
+  ],
+  "telegram_message_ids": [
+    306,
+    307,
+    308
+  ],
+  "voice_file_id": null,
+  "youtube_id": null,
+  "publish_at": null,
+  "error": null,
+  "attempts": 0,
+  "history": []
+}
