@@ -1,0 +1,109 @@
+{
+  "id": "20261217-short-why-private-metros-fail-in-india-shorts",
+  "ref": "S1217",
+  "kind": "short",
+  "status": "scripted",
+  "created_at": "2026-12-17T12:53:09+05:30",
+  "script": {
+    "title": "Why Private Metros Fail in India #shorts",
+    "hook_text": "WHY PRIVATE METROS FAIL IN INDIA",
+    "segments": [
+      {
+        "text": "Private companies cannot run Indian metros profitably.",
+        "broll": "delhi metro train moving track aerial",
+        "broll_alt": [
+          "city metro train passing station",
+          "modern train fast motion aerial"
+        ]
+      },
+      {
+        "text": "L&T just handed over its entire stake in Hyderabad Metro to the Telangana government.",
+        "broll": "hyderabad city traffic aerial night",
+        "broll_alt": [
+          "train arriving subway platform",
+          "indian city street traffic wide"
+        ],
+        "callout": "100% STAKE EXIT"
+      },
+      {
+        "text": "Building this massive project with private capital turned into a huge financial trap.",
+        "broll": "hands counting rupee notes close up",
+        "broll_alt": [
+          "calculator financial numbers close up",
+          "bank building exterior cinematic"
+        ],
+        "callout": "₹20,000 CRORE"
+      },
+      {
+        "text": "Ticket sales barely cover daily operations, while heavy loan interest bleeds hundreds of crores.",
+        "broll": "metro ticket barrier turnstile passengers",
+        "broll_alt": [
+          "crowded train platform india",
+          "people scanning metro card gate"
+        ]
+      },
+      {
+        "text": "Plus, commercial real estate monetization near stations lagged far behind expectations.",
+        "broll": "modern office towers glass building",
+        "broll_alt": [
+          "commercial construction site aerial",
+          "city skyline sunset aerial"
+        ]
+      },
+      {
+        "text": "Now the government takes over, proving public transport needs state backing.",
+        "broll": "indian government building flag slow motion",
+        "broll_alt": [
+          "city highway traffic aerial sunset",
+          "train tracks disappearing distance"
+        ],
+        "callout": "GOVT TAKEOVER"
+      }
+    ],
+    "loop_line": "And that is exactly why private companies cannot run Indian metros profitably.",
+    "description": "Why did L&T hand over its complete stake in the Hyderabad Metro to the Telangana government? We decode the economics of private metro rail projects in India and why ticket fares alone aren't enough. Educational content only. #HyderabadMetro #IndianEconomy #BusinessDecoded",
+    "tags": [
+      "hyderabad metro",
+      "l&t hyderabad metro",
+      "indian economy",
+      "telangana government",
+      "metro train india",
+      "paisa decoded",
+      "business case study",
+      "ppp model india",
+      "why metros lose money",
+      "indian infrastructure"
+    ],
+    "facts_to_verify": [
+      {
+        "claim": "L&T era ended in Hyderabad Metro with full stake transferred to Telangana government",
+        "source_url": "https://www.ap7am.com/tn/890409/lt-era-ends-in-hyderabad-metro-as-full-stake-goes-to-telangana-government"
+      },
+      {
+        "claim": "Hyderabad Metro was built under a Public-Private Partnership (PPP) model with an estimated project cost around ₹20,000 crore",
+        "source_url": "common knowledge"
+      }
+    ],
+    "chosen_candidate": "తెలంగాణ ప్రభుత్వం — హైదరాబాద్ మెట్రోలో ఎల్ అండ్ టీ శకం ముగిసింది.. పూర్తి వాటా తెలంగాణ ప్రభుత్వపరం",
+    "why_it_will_work": "It taps into an iconic public infrastructure project that millions of daily commuters use, revealing the hidden financial failure behind private-led public transit."
+  },
+  "sources": [
+    {
+      "title": "తెలంగాణ ప్రభుత్వం — హైదరాబాద్ మెట్రోలో ఎల్ అండ్ టీ శకం ముగిసింది.. పూర్తి వాటా తెలంగాణ ప్రభుత్వపరం",
+      "source": "google_trends",
+      "url": "https://www.ap7am.com/tn/890409/lt-era-ends-in-hyderabad-metro-as-full-stake-goes-to-telangana-government",
+      "signal": "200+ searches"
+    }
+  ],
+  "telegram_message_ids": [
+    310,
+    311,
+    312
+  ],
+  "voice_file_id": null,
+  "youtube_id": null,
+  "publish_at": null,
+  "error": null,
+  "attempts": 0,
+  "history": []
+}
