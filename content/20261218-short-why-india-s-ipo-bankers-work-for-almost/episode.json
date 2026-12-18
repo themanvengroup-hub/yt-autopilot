@@ -1,0 +1,112 @@
+{
+  "id": "20261218-short-why-india-s-ipo-bankers-work-for-almost",
+  "ref": "S1218",
+  "kind": "short",
+  "status": "scripted",
+  "created_at": "2026-12-18T12:10:35+05:30",
+  "script": {
+    "title": "Why India's IPO Bankers Work for Almost Free #shorts",
+    "hook_text": "IPO Bankers Make Zero?",
+    "segments": [
+      {
+        "text": "India's IPO market is booming, but investment bankers are earning almost nothing.",
+        "broll": "mumbai financial district aerial sunset",
+        "broll_alt": [
+          "modern financial district aerial",
+          "stock exchange building exterior"
+        ]
+      },
+      {
+        "text": "On Wall Street, banks routinely pocket up to seven percent on every mega IPO.",
+        "broll": "hands counting dollar bills close up",
+        "broll_alt": [
+          "businessman signing contract close up",
+          "hand typing calculator desk"
+        ],
+        "callout": "UP TO 7%"
+      },
+      {
+        "text": "In India, underwriting fees plunge near one percent, and sometimes drop to token pennies.",
+        "broll": "hands counting rupee notes slow motion",
+        "broll_alt": [
+          "indian currency notes on table",
+          "coins falling slow motion"
+        ],
+        "callout": "NEAR 1%"
+      },
+      {
+        "text": "Why do elite merchant bankers accept razor-thin paisa? Pure competition for league table bragging rights.",
+        "broll": "corporate boardroom meeting silhouettes",
+        "broll_alt": [
+          "businessmen talking office hallway",
+          "busy trading desk screens"
+        ]
+      },
+      {
+        "text": "Firms underwrite multi-crore public listings at zero profit just to impress wealthy promoters for future deals.",
+        "broll": "mumbai skyline night timelapse",
+        "broll_alt": [
+          "modern glass skyscraper night",
+          "empty corporate office night"
+        ],
+        "callout": "ZERO PROFIT"
+      },
+      {
+        "text": "So while startup founders cash out fortunes, top bankers in Mumbai are essentially working for prestige.",
+        "broll": "business professionals walking city street",
+        "broll_alt": [
+          "indian corporate employees walking",
+          "commuters mumbai railway station rush"
+        ]
+      },
+      {
+        "text": "That is why despite shiny headlines shouting about massive corporate wealth...",
+        "broll": "financial newspaper stack close up",
+        "broll_alt": [
+          "stock ticker numbers close up",
+          "laptop displaying stock chart"
+        ]
+      }
+    ],
+    "loop_line": "That is why despite shiny headlines shouting about massive corporate wealth...",
+    "description": "India is experiencing a massive IPO frenzy, but investment bankers are facing a severe fee squeeze. Discover why top financial institutions manage thousands of crores for razor-thin commissions. Not financial advice. #IPO #IndianBusiness #StockMarketIndia",
+    "tags": [
+      "ipo boom india",
+      "investment banking india",
+      "stock market india",
+      "how ipos work",
+      "dalal street",
+      "merchant banking",
+      "indian economy",
+      "paisa decoded",
+      "business case study"
+    ],
+    "facts_to_verify": [
+      {
+        "claim": "Investment banking fees for Indian IPOs average around 1% or lower due to intense competition and league table chasing, compared to much higher rates (up to 7%) on US IPOs.",
+        "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcExMQ3NSWGJIakMzS2ZlcUxaOWtLV0lBVW8wRXc0ZXFXSjJ3NTRHdjQ5WjZ3a1REaFRZaFc5ZW1aWDFMajMxX1FWZ3lPQTVnbnlQS2VrbS1jOVZReUdLZU9GWFNsb1dzdmpJRWZQeVNrUUtMN2lIRkZ4bl9tb0MxaDVjWndpMDNjbllpUng5TF95Wm9XamNpN19xeThtdmwtMFNtMlU1LVdPaDBFbC0zMWMwOA?oc=5"
+      }
+    ],
+    "chosen_candidate": "Fee Squeeze Leaves Bankers With Little to Cheer India IPO Boom - Bloomberg.com",
+    "why_it_will_work": "It exposes a counter-intuitive hidden truth behind India's headline-grabbing IPO boom: the prestigious suits arranging billion-dollar deals are actually working for dirt-cheap margins."
+  },
+  "sources": [
+    {
+      "title": "Fee Squeeze Leaves Bankers With Little to Cheer India IPO Boom - Bloomberg.com",
+      "source": "google_news",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcExMQ3NSWGJIakMzS2ZlcUxaOWtLV0lBVW8wRXc0ZXFXSjJ3NTRHdjQ5WjZ3a1REaFRZaFc5ZW1aWDFMajMxX1FWZ3lPQTVnbnlQS2VrbS1jOVZReUdLZU9GWFNsb1dzdmpJRWZQeVNrUUtMN2lIRkZ4bl9tb0MxaDVjWndpMDNjbllpUng5TF95Wm9XamNpN19xeThtdmwtMFNtMlU1LVdPaDBFbC0zMWMwOA?oc=5",
+      "signal": "India IPO"
+    }
+  ],
+  "telegram_message_ids": [
+    317,
+    318,
+    319
+  ],
+  "voice_file_id": null,
+  "youtube_id": null,
+  "publish_at": null,
+  "error": null,
+  "attempts": 0,
+  "history": []
+}

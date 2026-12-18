@@ -1,0 +1,250 @@
+{
+  "id": "20261218-long-why-amazon-pay-is-bleeding-money-in-indi",
+  "ref": "L1218",
+  "kind": "long",
+  "status": "scripted",
+  "created_at": "2026-12-18T12:10:10+05:30",
+  "script": {
+    "chosen_candidate": "Amazon Pay India CEO Vikas Bansal steps down amid widening FY26 losses - The Week",
+    "why_it_will_work": "Indian viewers are fascinated by why global trillion-dollar giants like Amazon consistently bleed money against local juggernauts like PhonePe and Google Pay in India's cutthroat UPI ecosystem.",
+    "title": "Why Amazon Pay Is Bleeding Money in India",
+    "thumbnail_text": "AMAZON'S UPI TRAP",
+    "sections": [
+      {
+        "heading": "The Zero Rupee Problem",
+        "segments": [
+          {
+            "text": "Amazon conquered online shopping, but their Indian payment app is bleeding crores.",
+            "broll": "smartphone scanning qr code",
+            "broll_alt": [
+              "person using mobile phone screen",
+              "cashier checkout counter"
+            ],
+            "callout": "CEO Steps Down"
+          },
+          {
+            "text": "The chief executive of Amazon Pay India just stepped down as losses widened across the fiscal year. Despite dumping millions of dollars into cashbacks and rewards, Amazon barely controls a sliver of India's UPI volume.",
+            "broll": "glass office tower exterior wide",
+            "broll_alt": [
+              "corporate boardroom empty",
+              "modern office building timelapse"
+            ]
+          },
+          {
+            "text": "Why is the world's most aggressive retail giant failing to make money on transactions that millions of Indians do every single minute?",
+            "broll": "crowded indian street market aerial",
+            "broll_alt": [
+              "delhi street market wide",
+              "busy city sidewalk daytime"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The Zero MDR Trap",
+        "segments": [
+          {
+            "text": "To understand Amazon's pain, look at the ten-rupee chai you bought this morning.",
+            "broll": "street vendor pouring hot tea close up",
+            "broll_alt": [
+              "boiling tea pot close up",
+              "roadside tea stall wide"
+            ]
+          },
+          {
+            "text": "When you swipe a credit card at a supermarket, the bank and network charge the shopkeeper around one to two percent. On a thousand-rupee grocery basket, that is up to twenty rupees split between the payment companies.",
+            "broll": "swiping credit card pos terminal close up",
+            "broll_alt": [
+              "card payment machine counter",
+              "hands holding credit card"
+            ]
+          },
+          {
+            "text": "In India, the government set the Merchant Discount Rate on basic UPI to exactly zero. That means when you scan a QR code at your local kirana store, Amazon earns zero paisa from that transaction.",
+            "broll": "hands counting rupee notes close up",
+            "broll_alt": [
+              "indian currency rupee notes",
+              "wallet with cash close up"
+            ],
+            "callout": "0% MDR"
+          },
+          {
+            "text": "Yet running the servers, managing bank connectivity, and handling customer fraud costs real money. Every single scan burns server bandwidth without generating a direct revenue stream.",
+            "broll": "server rack lights flashing data center",
+            "broll_alt": [
+              "modern computer server room",
+              "digital data lines glowing"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The Cashback Burn",
+        "segments": [
+          {
+            "text": "Amazon tried to solve this by playing the classic Silicon Valley playbook: buy the user.",
+            "broll": "young man smiling at smartphone screen",
+            "broll_alt": [
+              "woman using smart phone outdoors",
+              "hands typing on phone keyboard"
+            ],
+            "callout": "₹50 Cashback"
+          },
+          {
+            "text": "Remember those fifty-rupee cashbacks for paying your electricity bill or recharging your prepaid SIM? Indians took the cashback, smiled, and went straight back to using PhonePe and Google Pay the very next day.",
+            "broll": "delhi metro passengers holding phones",
+            "broll_alt": [
+              "commuters inside subway train",
+              "crowd walking in train station wide"
+            ]
+          },
+          {
+            "text": "Indian consumers have zero brand loyalty to payment rails when switching apps takes three taps. While PhonePe and Google Pay captured over eighty-five percent of UPI volumes by being light, fast, and ubiquitous, Amazon Pay felt like an clunky extension bolted onto a shopping app.",
+            "broll": "finger tapping mobile phone touchscreen close up",
+            "broll_alt": [
+              "person scrolling on smartphone",
+              "holding smartphone in hand outdoors"
+            ]
+          },
+          {
+            "text": "If you love decoding how big tech actually makes or loses money in India, hit that subscribe button right now.",
+            "broll": "youtube subscriber button animation style screen",
+            "broll_alt": [
+              "hand clicking laptop touchpad",
+              "person typing on computer keyboard"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Where the Real Paisa Lives",
+        "segments": [
+          {
+            "text": "If payments make zero rupees, how are Indian fintechs planning to survive at all?",
+            "broll": "mumbai traffic night aerial timelapse",
+            "broll_alt": [
+              "city highway night traffic aerial",
+              "urban street lighting evening"
+            ]
+          },
+          {
+            "text": "The answer is not payments. Payments are merely the bait; the real product is high-margin financial distribution.",
+            "broll": "bank teller counting money glass counter",
+            "broll_alt": [
+              "office worker reviewing papers desk",
+              "business meeting room silhouette"
+            ]
+          },
+          {
+            "text": "Paytm and PhonePe deployed millions of audio soundboxes on roadside stalls, charging merchant subscriptions of around one hundred rupees every month. That hardware footprint opened the door to lending working capital loans to shopkeepers.",
+            "broll": "small fruit vegetable vendor stall wide",
+            "broll_alt": [
+              "indian street shop merchant",
+              "local grocery store exterior"
+            ]
+          },
+          {
+            "text": "Amazon Pay lagged severely on physical merchant ground presence. They focused heavily on digital checkouts inside the Amazon universe, missing out on the daily physical transactions happening at three crore roadside merchants.",
+            "broll": "man delivering package on scooter street",
+            "broll_alt": [
+              "delivery rider in traffic daytime",
+              "courier driving motorcycle road"
+            ],
+            "callout": "Offline Deficit"
+          }
+        ]
+      },
+      {
+        "heading": "The Endgame for Big Tech",
+        "segments": [
+          {
+            "text": "So is Amazon preparing to pack up its payments business in India?",
+            "broll": "amazon cardboard delivery boxes stacked",
+            "broll_alt": [
+              "warehouse worker packing parcel",
+              "shipping packages on conveyor belt"
+            ]
+          },
+          {
+            "text": "Not quite. Amazon Pay remains vital to reduce cart abandonment on Amazon's retail marketplace and power their co-branded credit cards.",
+            "broll": "laptop screen displaying checkout screen",
+            "broll_alt": [
+              "hands typing credit card on laptop",
+              "person buying online laptop"
+            ]
+          },
+          {
+            "text": "Their ICICI Bank co-branded credit card is actually one of the most popular cards in the country, generating valuable user data and customer retention. But outside their walled garden, winning standalone UPI transactions looks like an expensive losing battle.",
+            "broll": "close up of gold credit card on table",
+            "broll_alt": [
+              "holding plastic payment card",
+              "paying at cafe counter terminal"
+            ]
+          },
+          {
+            "text": "This is strictly educational and not financial advice. The brutal lesson of Indian tech remains unchanged: in a market where transaction fees are zero, subsidizing users with cashbacks is a bottomless money pit.",
+            "broll": "aerial view of modern city skyline sunset",
+            "broll_alt": [
+              "skyscrapers financial district drone",
+              "mumbai skyline sunset wide"
+            ]
+          }
+        ]
+      }
+    ],
+    "description": "Amazon is one of the most powerful tech companies on earth, yet its Indian digital payments division, Amazon Pay, continues to report heavy losses while its leadership undergoes major shakeups.\n\nIn this video, we decode the harsh unit economics of India's UPI ecosystem: why the zero-MDR policy makes everyday transactions unprofitable, why cashback schemes fail to retain Indian users, and how PhonePe and Paytm pivoted to soundbox subscriptions and credit while Amazon lagged behind.\n\nSubscribe to Paisa Decoded for honest, data-backed breakdowns of how Indian businesses make and lose money every week.\n\n#AmazonPay #UPI #IndianEconomy #FintechIndia #PaisaDecoded",
+    "tags": [
+      "Amazon Pay India",
+      "Amazon Pay loss",
+      "UPI business model",
+      "how UPI makes money",
+      "PhonePe vs Google Pay vs Amazon Pay",
+      "zero MDR India",
+      "fintech business model India",
+      "Indian startup economics",
+      "Amazon India business",
+      "Paisa Decoded",
+      "Indian fintech losses",
+      "Amazon ICICI credit card"
+    ],
+    "pinned_comment": "Do you ever use Amazon Pay for your daily UPI scans, or do you only use PhonePe and Google Pay? Tell us why in the comments!",
+    "shorts_spinoffs": [
+      "Why your ₹10 chai scan earns UPI apps ₹0",
+      "The secret reason Amazon gave you ₹50 cashbacks",
+      "How soundboxes saved Indian fintech from going bankrupt"
+    ],
+    "facts_to_verify": [
+      {
+        "claim": "Amazon Pay India CEO Vikas Bansal stepped down amid widening FY26 losses.",
+        "source_url": "https://www.theweek.in"
+      },
+      {
+        "claim": "Government of India set Merchant Discount Rate (MDR) on UPI peer-to-merchant transactions to 0%.",
+        "source_url": "common knowledge"
+      },
+      {
+        "claim": "PhonePe and Google Pay account for over 80-85% of total UPI transaction volume in India.",
+        "source_url": "common knowledge"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Amazon Pay India CEO Vikas Bansal steps down amid widening FY26 losses - The Week",
+      "source": "google_news",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdHhQY2phTmxPdnR6UGppX1E2RjVUdmVrNGpUOTlvVHNZWmIzNEk2eVNfOUFSMmx2NzY2LU54VlA1cVdQTzVoRm1hdGx3WXJWdlBmaG9LUUoxZlhXMjE0RUhrMUtsWXFhZVpkQkJiTmJLRTZnc2hIYzhiMTBSbVREektrQWNZOTNYb0xJSld4UkZENlg4VWlDOGktUjZYQjdxUTBsTkNiNTZqSUdXMUFxWDBnb0FpY0twbVAzZHFhc1_SAcYBQVVfeXFMUC0tYzEzTUxpb0pBbWVFbHNjRm9BOTlYNmZYTnJYTVhTU0xjYlJNckZhRG5sXzhDb2FRSnVEN3lNLU1adms5UVE4dEFyN24tc2prY3lvVHRRWmpuVEMtMXh2cU9EZ1MtRVppR3AyUnRyWDNsV25DVmE0dlF6QWREbjd3d1dNNW5YTkJBMXBtVEdNYmM4Qlc5eHdRME1UY0RZc1FzNWY3RjdsTEI1Q2R2Q1NDU2ZkOE9hUVJMYUJfeWE5NlhsQ1V3?oc=5",
+      "signal": "Indian company revenue loss"
+    }
+  ],
+  "telegram_message_ids": [
+    314,
+    315,
+    316
+  ],
+  "voice_file_id": null,
+  "youtube_id": null,
+  "publish_at": null,
+  "error": null,
+  "attempts": 0,
+  "history": []
+}
