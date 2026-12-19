@@ -1,0 +1,117 @@
+{
+  "id": "20261219-short-how-cred-cut-its-losses-by-46-shorts",
+  "ref": "S1219",
+  "kind": "short",
+  "status": "scripted",
+  "created_at": "2026-12-19T11:46:32+05:30",
+  "script": {
+    "title": "How CRED Cut Its Losses by 46% #shorts",
+    "hook_text": "How CRED Cut Losses 46%",
+    "segments": [
+      {
+        "text": "CRED burned thousands of crores giving you free cashback.",
+        "broll": "smartphone glowing screen dark room close up",
+        "broll_alt": [
+          "person tapping smartphone screen",
+          "hands holding mobile phone indoors"
+        ]
+      },
+      {
+        "text": "Now, its operating loss has collapsed forty-six percent to just one hundred fifty-nine crore.",
+        "broll": "hands counting rupee notes close up",
+        "broll_alt": [
+          "stack of indian rupee currency",
+          "person counting cash slow motion"
+        ],
+        "callout": "-46% LOSS"
+      },
+      {
+        "text": "How is India’s most debated fintech suddenly inching toward real profit?",
+        "broll": "bangalore tech park glass building wide",
+        "broll_alt": [
+          "modern glass office exterior daylight",
+          "corporate office building low angle"
+        ]
+      },
+      {
+        "text": "First, they dialed back splashy cricket ads and stopped subsidizing every single bill.",
+        "broll": "stadium floodlights night cricket match wide",
+        "broll_alt": [
+          "huge outdoor billboard city street",
+          "commercial digital screen urban night"
+        ]
+      },
+      {
+        "text": "Second, they monetized India’s top credit card users through personal loans and merchant fees.",
+        "broll": "credit card swiped on terminal close up",
+        "broll_alt": [
+          "man reviewing documents office desk",
+          "young professional typing laptop coffee shop"
+        ],
+        "callout": "CRED CASH"
+      },
+      {
+        "text": "That pushed revenue to two thousand eight hundred forty-six crore rupees.",
+        "broll": "mumbai financial district skyline aerial",
+        "broll_alt": [
+          "corporate towers glass facade tilt up",
+          "city business district timelapse dusk"
+        ],
+        "callout": "₹2,846 CR"
+      },
+      {
+        "text": "Fintechs only survive when lending replaces hype, which explains why...",
+        "broll": "delhi metro train arriving platform wide",
+        "broll_alt": [
+          "crowded city pedestrian crosswalk daytime",
+          "busy urban traffic intersection evening"
+        ]
+      }
+    ],
+    "loop_line": "Fintechs only survive when lending replaces hype, which explains why...",
+    "description": "CRED cut its operating losses by 46% to ₹159 crore in FY26 while revenue touched ₹2,846 crore. Here is how the startup shifted from burning cash on rewards to monetizing India's top credit scorers. Not financial advice. #cred #indianstartups #fintech",
+    "tags": [
+      "cred",
+      "cred profit",
+      "cred revenue",
+      "kunal shah",
+      "indian fintech",
+      "startup losses",
+      "business model",
+      "paisa decoded",
+      "cred cash",
+      "indian startups"
+    ],
+    "facts_to_verify": [
+      {
+        "claim": "CRED FY26 operating loss narrowed by 46% to ₹159 crore",
+        "source_url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPZjFVb2NhR19BdzFOQWx1WUF6WlZLVDdWdC15N2tOZUVCektMUFowSm96d2F6ZGVBYk4tbjd6S3JsTXdsQjBFUl9fckJRbFVvVjdnQzFFUjYxNUR2SldySkxZb0lFTUNiWFY1cjdSTEhxMUoyaWtEZjNKSXJwUERiLXN0YTRQQlJXQVd5ZE0yVG5sc1p4Yi1OQS1HblVTalVkT2JBY3RyaEg1YVl6TE4xTzFqbDF6a0FGNmczUmo5bTVYc1c2ZV9CY0F1ckRNcnVzZHNxdXVFbklac0ZoTnNWWlZuMnktX0nSAewBQVVfeXFMTnJfZ2VIVEh2azV0YkhHeXl0bWRLQnZRWnZxZ2F6RXRmalQ1ck1DRGE1RmhMd01TTmhoOEtONHJZaHVya2JCRTBhMzUwVlZjM2piY2hQWFlSMVFoRFJiNkZyQXNJU2hnUV9UcEE0LTVqVlI3NFNfa2JaczViQnVZMzNqTjN6eW00bmFEVmxPRElJX0MyS0p3UzRqaW5xbDgxdmptYkJjdXJoODNiUGowbjJUTXVhN0l4ck5GWEp3Z09YTk9OUkJBaE1sQ1BFeHhPcTFTbkEweVk0bGt5X01OR3hsQTlYcjFGRDBDa0s?oc=5"
+      },
+      {
+        "claim": "CRED FY26 revenue reached ₹2,846 crore, up 4%",
+        "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9YWnphcnd0dUQ2czV2Q1k5MzR1UE5pZW1DQ21QazJZZVp4cnplaE9KUlJCUHc0dEhhMmpJX2kydHA4NW5qSHE1OFFNNGRzNXdqTXFOWXh3clpDM2hCbWRraUM3X0tpNlF6NkhYVHJOMA?oc=5"
+      }
+    ],
+    "chosen_candidate": "CRED narrows operating loss to ₹159 cr in FY26, revenue up 4% to ₹2,846 cr - Business Standard",
+    "why_it_will_work": "CRED is the poster child of Indian startup cash burn debates, so explaining how it slashed losses by 46% taps right into our core audience's curiosity."
+  },
+  "sources": [
+    {
+      "title": "CRED narrows operating loss to ₹159 cr in FY26, revenue up 4% to ₹2,846 cr - Business Standard",
+      "source": "google_news",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPZjFVb2NhR19BdzFOQWx1WUF6WlZLVDdWdC15N2tOZUVCektMUFowSm96d2F6ZGVBYk4tbjd6S3JsTXdsQjBFUl9fckJRbFVvVjdnQzFFUjYxNUR2SldySkxZb0lFTUNiWFY1cjdSTEhxMUoyaWtEZjNKSXJwUERiLXN0YTRQQlJXQVd5ZE0yVG5sc1p4Yi1OQS1HblVTalVkT2JBY3RyaEg1YVl6TE4xTzFqbDF6a0FGNmczUmo5bTVYc1c2ZV9CY0F1ckRNcnVzZHNxdXVFbklac0ZoTnNWWlZuMnktX0nSAewBQVVfeXFMTnJfZ2VIVEh2azV0YkhHeXl0bWRLQnZRWnZxZ2F6RXRmalQ1ck1DRGE1RmhMd01TTmhoOEtONHJZaHVya2JCRTBhMzUwVlZjM2piY2hQWFlSMVFoRFJiNkZyQXNJU2hnUV9UcEE0LTVqVlI3NFNfa2JaczViQnVZMzNqTjN6eW00bmFEVmxPRElJX0MyS0p3UzRqaW5xbDgxdmptYkJjdXJoODNiUGowbjJUTXVhN0l4ck5GWEp3Z09YTk9OUkJBaE1sQ1BFeHhPcTFTbkEweVk0bGt5X01OR3hsQTlYcjFGRDBDa0s?oc=5",
+      "signal": "Indian company revenue loss"
+    }
+  ],
+  "telegram_message_ids": [
+    321,
+    322,
+    323
+  ],
+  "voice_file_id": null,
+  "youtube_id": null,
+  "publish_at": null,
+  "error": null,
+  "attempts": 0,
+  "history": []
+}
