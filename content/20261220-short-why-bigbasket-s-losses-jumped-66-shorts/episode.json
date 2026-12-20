@@ -1,0 +1,116 @@
+{
+  "id": "20261220-short-why-bigbasket-s-losses-jumped-66-shorts",
+  "ref": "S1220",
+  "kind": "short",
+  "status": "scripted",
+  "created_at": "2026-12-20T11:55:02+05:30",
+  "script": {
+    "title": "Why BigBasket's Losses Jumped 66% #shorts",
+    "hook_text": "BigBasket’s 10-Minute Delivery Trap",
+    "segments": [
+      {
+        "text": "Tata’s BigBasket just saw its yearly losses surge sixty-six percent.",
+        "broll": "grocery warehouse cardboard boxes wide",
+        "broll_alt": [
+          "supermarket aisle shelves wide",
+          "worker moving boxes warehouse"
+        ],
+        "callout": "+66% LOSSES"
+      },
+      {
+        "text": "Why? Because they got dragged into India’s brutal ten-minute quick commerce war.",
+        "broll": "scooter delivery driver speeding night",
+        "broll_alt": [
+          "motorcycle courier heavy traffic",
+          "delivery bag on scooter close up"
+        ]
+      },
+      {
+        "text": "For a decade, BigBasket conquered groceries using massive, low-cost warehouses outside the city.",
+        "broll": "massive industrial logistics park aerial",
+        "broll_alt": [
+          "large distribution logistics hub aerial",
+          "cargo trucks parked warehouse aerial"
+        ]
+      },
+      {
+        "text": "It was efficient and predictable. But urban shoppers suddenly refused to wait until tomorrow morning.",
+        "broll": "finger tapping mobile phone screen",
+        "broll_alt": [
+          "hands holding smartphone indoors close up",
+          "person ordering on smartphone closeup"
+        ]
+      },
+      {
+        "text": "To compete with Zepto and Blinkit, they had to rush into expensive neighborhood dark stores.",
+        "broll": "shuttered commercial storefront city street",
+        "broll_alt": [
+          "urban retail shop street corner",
+          "busy indian market street day"
+        ]
+      },
+      {
+        "text": "Here is the problem: quick commerce still accounts for just four to five percent of their sales.",
+        "broll": "hands counting indian rupee notes",
+        "broll_alt": [
+          "cash drawer opening cash register",
+          "rupee money stack on table"
+        ],
+        "callout": "ONLY 4-5%"
+      },
+      {
+        "text": "Tata is burning immense cash rebuilding their entire model, which is why...",
+        "broll": "mumbai skyline highway traffic aerial",
+        "broll_alt": [
+          "bangalore city traffic aerial evening",
+          "delhi corporate business park aerial"
+        ]
+      }
+    ],
+    "loop_line": "Which is why Tata’s BigBasket just saw its yearly losses surge sixty-six percent.",
+    "description": "Tata's BigBasket saw its losses jump 66% as it races to match 10-minute delivery apps like Blinkit and Zepto. But quick commerce is still a tiny slice of their revenue. Can Tata make instant grocery delivery profitable? #BigBasket #QuickCommerce #BusinessNews",
+    "tags": [
+      "bigbasket",
+      "quick commerce",
+      "blinkit vs zepto",
+      "tata digital",
+      "indian startups",
+      "business case study",
+      "grocery delivery india",
+      "paisa decoded",
+      "startup losses",
+      "indian economy"
+    ],
+    "facts_to_verify": [
+      {
+        "claim": "BigBasket FY26 losses rose 66%",
+        "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1fYk0zbFo5NGhzSEZfYjNqaE0xUkFTM2k2M1BwbWdOV0RsVG96NTdNckdFd19UeDhBOU15endUQVFVNHNnRERuTE5xbVNrcHRpdldqX1B2ZVJucU9UeU9yd1I2MTlNd0RaWkpHRTFnRQ?oc=5"
+      },
+      {
+        "claim": "BigBasket quick commerce share is around 4-5%",
+        "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1fYk0zbFo5NGhzSEZfYjNqaE0xUkFTM2k2M1BwbWdOV0RsVG96NTdNckdFd19UeDhBOU15endUQVFVNHNnRERuTE5xbVNrcHRpdldqX1B2ZVJucU9UeU9yd1I2MTlNd0RaWkpHRTFnRQ?oc=5"
+      }
+    ],
+    "chosen_candidate": "BigBasket FY26 Losses Rise 66%, but Quick-Commerce Share Is Just 4-5%: Tata Faces a Tough Call - NiftyTrader",
+    "why_it_will_work": "Urban Indian consumers use quick commerce daily, making the dilemma of legacy delivery giants bleeding cash to match 10-minute speed intensely relatable and eye-opening."
+  },
+  "sources": [
+    {
+      "title": "BigBasket FY26 Losses Rise 66%, but Quick-Commerce Share Is Just 4-5%: Tata Faces a Tough Call - NiftyTrader",
+      "source": "google_news",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1fYk0zbFo5NGhzSEZfYjNqaE0xUkFTM2k2M1BwbWdOV0RsVG96NTdNckdFd19UeDhBOU15endUQVFVNHNnRERuTE5xbVNrcHRpdldqX1B2ZVJucU9UeU9yd1I2MTlNd0RaWkpHRTFnRQ?oc=5",
+      "signal": "Indian company revenue loss"
+    }
+  ],
+  "telegram_message_ids": [
+    325,
+    326,
+    327
+  ],
+  "voice_file_id": null,
+  "youtube_id": null,
+  "publish_at": null,
+  "error": null,
+  "attempts": 0,
+  "history": []
+}
