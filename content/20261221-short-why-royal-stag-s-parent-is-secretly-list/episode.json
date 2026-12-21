@@ -1,0 +1,120 @@
+{
+  "id": "20261221-short-why-royal-stag-s-parent-is-secretly-list",
+  "ref": "S1221",
+  "kind": "short",
+  "status": "scripted",
+  "created_at": "2026-12-21T12:50:23+05:30",
+  "script": {
+    "title": "Why Royal Stag's Parent Is Secretly Listing #shorts",
+    "hook_text": "India's Secret Liquor IPO",
+    "segments": [
+      {
+        "text": "The makers of Royal Stag are secretly planning an Indian IPO.",
+        "broll": "whiskey glass poured bar slow motion",
+        "broll_alt": [
+          "luxury glass bottle shelf close up",
+          "bartender pouring drink bar counter"
+        ]
+      },
+      {
+        "text": "French giant Pernod Ricard just submitted confidential listing papers to SEBI.",
+        "broll": "hands signing business contract close up",
+        "broll_alt": [
+          "corporate office glass building tilt up",
+          "businessman reviewing papers desk"
+        ],
+        "callout": "CONFIDENTIAL IPO"
+      },
+      {
+        "text": "Surprised? India is already Pernod Ricard's largest market on earth by volume.",
+        "broll": "crowded indian market street evening wide",
+        "broll_alt": [
+          "busy city intersection night aerial",
+          "mumbai local train station platform crowded"
+        ],
+        "callout": "#1 MARKET"
+      },
+      {
+        "text": "From Blenders Pride to Imperial Blue, their mass whiskies dominate our desi parties.",
+        "broll": "friends cheering drinks party slow motion",
+        "broll_alt": [
+          "rooftop dinner party friends laughing night",
+          "celebration party glasses toast close up"
+        ]
+      },
+      {
+        "text": "Yet alcohol in India is messy, with separate state taxes and zero direct advertising.",
+        "broll": "delhi traffic intersection evening timelapse",
+        "broll_alt": [
+          "indian highway toll gate trucks queue",
+          "stacks of rupee notes counting machine"
+        ],
+        "callout": "28 STATES"
+      },
+      {
+        "text": "A confidential filing lets them clear regulatory scrutiny before public eyes can inspect their profit margins.",
+        "broll": "financial analyst typing laptop screen night",
+        "broll_alt": [
+          "stock market screen red green close up",
+          "office worker scrolling financial data desk"
+        ]
+      },
+      {
+        "text": "They want billions from Dalal Street without revealing their playbook too early.",
+        "broll": "bombay stock exchange building mumbai wide",
+        "broll_alt": [
+          "dalal street bull statue aerial mumbai",
+          "corporate boardroom glass window reflection"
+        ]
+      }
+    ],
+    "loop_line": "They want billions from Dalal Street without revealing their playbook too early.",
+    "description": "French liquor giant Pernod Ricard, the company behind Royal Stag and Blenders Pride, has confidentially filed for an Indian IPO. Here is why India is their biggest volume market and why they chose a secretive listing route. #business #investing #pernodricard",
+    "tags": [
+      "Pernod Ricard IPO",
+      "Royal Stag",
+      "Blenders Pride",
+      "Indian stock market",
+      "SEBI confidential filing",
+      "liquor business India",
+      "Paisa Decoded",
+      "Dalal Street",
+      "IPO news India"
+    ],
+    "facts_to_verify": [
+      {
+        "claim": "Pernod Ricard's Indian subsidiary confidentially files for IPO",
+        "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQTZtYWcteEVDN1hQNHB5eXVtd0ZORkNLSWQxZEJCLW5RLW9kbW9ObXlfZEk1dE1Fak9NV2gwUkxNdnhWQVBRUTRMazh6NGNRbVNtS29EZTBVV3J4dHNfS293R0dISjUwc2tCUnBUNnhsTlc3TTlwUHFaa0xwMXVrVmRVR3lwXzdkdUFqYzN0WmM5eXFubldB?oc=5"
+      },
+      {
+        "claim": "India is Pernod Ricard's largest market by volume",
+        "source_url": "common knowledge"
+      },
+      {
+        "claim": "Pernod Ricard owns Royal Stag, Blenders Pride, and Imperial Blue",
+        "source_url": "common knowledge"
+      }
+    ],
+    "chosen_candidate": "Pernod Ricard's Indian subsidiary confidentially files for IPO, ad shows - Reuters",
+    "why_it_will_work": "Combining household liquor brands that young Indians recognize with the intrigue of a secretive regulatory filing creates an irresistible curiosity hook."
+  },
+  "sources": [
+    {
+      "title": "Pernod Ricard's Indian subsidiary confidentially files for IPO, ad shows - Reuters",
+      "source": "google_news",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQTZtYWcteEVDN1hQNHB5eXVtd0ZORkNLSWQxZEJCLW5RLW9kbW9ObXlfZEk1dE1Fak9NV2gwUkxNdnhWQVBRUTRMazh6NGNRbVNtS29EZTBVV3J4dHNfS293R0dISjUwc2tCUnBUNnhsTlc3TTlwUHFaa0xwMXVrVmRVR3lwXzdkdUFqYzN0WmM5eXFubldB?oc=5",
+      "signal": "India IPO"
+    }
+  ],
+  "telegram_message_ids": [
+    333,
+    334,
+    335
+  ],
+  "voice_file_id": null,
+  "youtube_id": null,
+  "publish_at": null,
+  "error": null,
+  "attempts": 0,
+  "history": []
+}
