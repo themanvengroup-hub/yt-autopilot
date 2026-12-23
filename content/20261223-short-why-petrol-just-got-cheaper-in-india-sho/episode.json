@@ -1,0 +1,99 @@
+{
+  "id": "20261223-short-why-petrol-just-got-cheaper-in-india-sho",
+  "ref": "S1223",
+  "kind": "short",
+  "status": "scripted",
+  "created_at": "2026-12-23T12:51:53+05:30",
+  "script": {
+    "title": "Why Petrol Just Got Cheaper in India #shorts",
+    "hook_text": "Petrol prices just dropped!",
+    "segments": [
+      {
+        "text": "Ever wonder why fuel prices never seem to drop together across India?",
+        "boll": "indian petrol pump night",
+        "broll_alt": [
+          "fuel station neon lights",
+          "car refueling night slow motion"
+        ],
+        "callout": "₹5 DROP"
+      },
+      {
+        "text": "Nayara Energy just slashed petrol by five rupees and diesel by three rupees.",
+        "broll": "fuel dispenser meter close up",
+        "broll_alt": [
+          "filling station nozzle close up",
+          "hands holding fuel nozzle"
+        ]
+      },
+      {
+        "text": "They operate over seven thousand fuel pumps across the country, rivaling giant state oil companies.",
+        "broll": "aerial highway traffic india",
+        "broll_alt": [
+          "busy road traffic drone shot",
+          "highway cars moving fast"
+        ]
+      },
+      {
+        "text": "Private fuel stations have lower flexibility because crude oil costs hit their margins directly.",
+        "broll": "oil refinery pipes industrial",
+        "broll_alt": [
+          "factory pipes steam slow motion",
+          "oil refinery night lights"
+        ]
+      },
+      {
+        "text": "When global prices dip, expect heavyweights to fight back hard for your daily commute paisa.",
+        "broll": "traffic jam city street",
+        "broll_alt": [
+          "mumbai traffic night aerial",
+          "scooter riding indian street"
+        ]
+      }
+    ],
+    "loop_line": "Ever wonder why fuel prices never seem to drop together across India?",
+    "description": "Nayara Energy slashed petrol and diesel prices across its 7,200 pumps in India. Here is how private fuel retailers play the pricing game. Not financial advice. #PetrolPrice #BusinessNews #India",
+    "tags": [
+      "nayara energy",
+      "petrol price cut",
+      "diesel price india",
+      "fuel prices today",
+      "indian oil companies",
+      "business news india",
+      "paisa decoded",
+      "petrol pump business",
+      "oil market economics",
+      "finance shorts"
+    ],
+    "facts_to_verify": [
+      {
+        "claim": "Nayara Energy cuts petrol price by ₹5, diesel by ₹3",
+        "source_url": "https://www.thehindubusinessline.com/companies/nayara-energy-cuts-petrol-price-by-5-diesel-by-3/article71847590.ece"
+      },
+      {
+        "claim": "Nayara Energy has around 7,200 petrol pumps across India",
+        "source_url": "https://inshorts.com/hi/news/%E0%A4%A8-%E0%A4%AF%E0%A4%B0--%E0%A4%8F%E0%A4%A8%E0%A4%B0-%E0%A4%9C--%E0%A4%A8--%E0%A4%98%E0%A4%9F-%E0%A4%8F-%E0%A4%AA-%E0%A4%9F-%E0%A4%B0-%E0%A4%B2--%E0%A4%94%E0%A4%B0-%E0%A4%A1-%E0%A4%9C-%E0%A4%B2--%E0%A4%95--%E0%A4%A6-%E0%A4%AE-1797999272970"
+      }
+    ],
+    "chosen_candidate": "nayara petrol price — Nayara Energy cuts petrol price by ₹5, diesel by ₹3",
+    "why_it_will_work": "Petrol and diesel price cuts directly impact every vehicle owner in India, creating instant curiosity about why a private player is dropping rates."
+  },
+  "sources": [
+    {
+      "title": "nayara petrol price — Nayara Energy cuts petrol price by ₹5, diesel by ₹3",
+      "source": "google_trends",
+      "url": "https://www.thehindubusinessline.com/companies/nayara-energy-cuts-petrol-price-by-5-diesel-by-3/article71847590.ece",
+      "signal": "200+ searches"
+    }
+  ],
+  "telegram_message_ids": [
+    340,
+    341,
+    342
+  ],
+  "voice_file_id": null,
+  "youtube_id": null,
+  "publish_at": null,
+  "error": null,
+  "attempts": 0,
+  "history": []
+}
