@@ -1,0 +1,107 @@
+{
+  "id": "20261224-short-why-this-indian-ai-startup-lost-366-cror",
+  "ref": "S1224",
+  "kind": "short",
+  "status": "scripted",
+  "created_at": "2026-12-24T13:00:59+05:30",
+  "script": {
+    "title": "Why This Indian AI Startup Lost ₹366 Crore #shorts",
+    "hook_text": "Spent ₹535Cr To Make ₹45Cr?",
+    "segments": [
+      {
+        "text": "An Indian AI startup just spent ₹535 crore to earn only ₹45 crore.",
+        "broll": "glowing server room rack night",
+        "broll_alt": [
+          "data center servers lights",
+          "man typing laptop code close up"
+        ],
+        "callout": "₹535 CR SPENT"
+      },
+      {
+        "text": "That company is Sarvam AI, building India’s own sovereign artificial intelligence.",
+        "broll": "indian software engineer typing office",
+        "broll_alt": [
+          "tech office workplace wide shot",
+          "computer screen graphics matrix"
+        ]
+      },
+      {
+        "text": "Their revenue actually jumped 30-fold to ₹45 crore, which looks like huge growth.",
+        "broll": "hands counting green rupee notes",
+        "broll_alt": [
+          "financial graph stock chart screen",
+          "calculator typing close up"
+        ],
+        "callout": "30X REVENUE"
+      },
+      {
+        "text": "So where did the paisa go? Training AI models in Indian languages costs a fortune in microchips and server power.",
+        "broll": "circuit board microchip glowing blue",
+        "broll_alt": [
+          "computer motherboard processor close up",
+          "cloud server lights flashing"
+        ]
+      },
+      {
+        "text": "When global tech giants spend billions, Indian startups must burn heavy capital just to compete.",
+        "broll": "stress businessman sitting office night",
+        "broll_alt": [
+          "modern city skyline glass building",
+          "empty office building dusk aerial"
+        ],
+        "callout": "₹366 CR LOSS"
+      },
+      {
+        "text": "Educational breakdown only. Will sovereign Indian AI ever become profitable?",
+        "broll": "mumbai traffic night aerial",
+        "broll_alt": [
+          "delhi street traffic dusk aerial",
+          "city skyscraper sunset shot"
+        ]
+      }
+    ],
+    "loop_line": "Or is this just another case where an Indian AI startup spent ₹535 crore to earn only ₹45 crore?",
+    "description": "Sarvam AI saw its revenue surge 30-fold to ₹45 crore in FY26, but expenses surged past ₹535 crore resulting in a ₹366 crore loss. Here is why training Indian language AI models costs so much cash. Educational content only. #SarvamAI #IndianTech #StartupEconomics",
+    "tags": [
+      "Sarvam AI",
+      "Indian AI startups",
+      "Sarvam AI losses",
+      "Sarvam AI revenue",
+      "Sovereign AI India",
+      "AI economics",
+      "Indian startup funding",
+      "Paisa Decoded"
+    ],
+    "facts_to_verify": [
+      {
+        "claim": "Sarvam AI expenses reached ₹535 crore against ₹45 crore revenue, with losses widening to ₹366 crore in FY26",
+        "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNnlVazEyTFBIUkpsOE1FdS1xSG9ETzZROVk5cTRFMEljQTVTN0NzalVNc0tGSTY5Ym82MVE0bFNzcDg1TTcxRndpY19lUjVrNm5KMGZYUk9PNjJoRGx2bVoyS21oRkVwNXBZNXVTSVVCSjI2VWhWOU42Q0g5NmpBSVUzQ1M5ZUNfcEd0YnB6ZDllQ3EweWJsNnpSbU1FaVZRV2VhR2NwdEhxcmlXUW5HVtIBuAFBVV95cUxPTGM4YmU5YTNFQnNNeXotamRUN19QSzRqaHMxUjBMenpmeG1vVjY5MGhxYWFrbGhFd2pBR1FWSlFCTEhERUUyYVdnQXNNdjNpeFhSbUNZLUZXdGx5dFVrNm5NRnZYSnh3MFJ1ajlDc3JVcmhaUkNkQlpiM0VneWpZdkcyNFo0cnVSNEdDVUZmb1F0TkN3ZGJzRWdBamJHT2NpOWRCZDFONjY3RVpJSzg0d01mTTRUTndS?oc=5"
+      },
+      {
+        "claim": "Sarvam AI revenue jumped 30-fold to ₹45 crore in FY26",
+        "source_url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNY3lBTE5ibDdVUy10Tm1qWGxzTlBscGN5dUFnTmhPZGg4NjdwQ3djTVlBS3B1MjZ2YUxHVVozNTVGVHk5OE5uOWlISjB0VDR6U2pjRFl5Uy1YU2FveDNrRU0xRVhITUtQTGlMS3JJMEFKcmtXbVNoWDhSa0l5cGRCbkQ5eVRjSWVPU2haeWlsWjl5aUlwdHMtaXhEcmgwT25BNDU3ZWNqaHlHMGI5WjhVVnZkRlE1dlVidUJQMkE3OU9TbkEyUnlEaVdzZVNiMUpGY1A1ZEFmT2g2dDI4QmRRV1A3LU9GRVpQR28zVEtUYVU5UEQwc3fSAfsBQVVfeXFMTzV6dzJ2YVprSDhrODU0UENfWk5PRjZuUXlTZldSUXlJbVRiX2NRbWtITGxfWlFJUDBUeS1YcFVZb1NnT0ttUXFwTkplOGNnT0ZQa3dVZlFZR2dsVjVVYTFCREszSXlrbnJGZW9iVDBmRXN1QW81UHVsRl9ycmJraDBJdnZEOXk3R0Z2RjQ1ekJfYjZqV3RvbnNwMTBaMmd4NlQtQ2RTclcwM3IwT2taUUZkdklwSUh6VHdjYmxIS25RX1Y1S1RIcFBNd2x6WTdkWXJ6aHVPbnV0ZjI5MHR2bXQtZ28tV3RJaW1lWHotTGdlRmEzalpRbFhldnc?oc=5"
+      }
+    ],
+    "chosen_candidate": "Rs 535 Crore In Expenses, Rs 45 Crore Revenue: Sarvam AI's Big Problem - NDTV",
+    "why_it_will_work": "The massive disparity between Sarvam AI's ₹535 Cr spend and ₹45 Cr revenue creates an instant curiosity gap about the extreme high costs of building AI in India."
+  },
+  "sources": [
+    {
+      "title": "Rs 535 Crore In Expenses, Rs 45 Crore Revenue: Sarvam AI's Big Problem - NDTV",
+      "source": "google_news",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNnlVazEyTFBIUkpsOE1FdS1xSG9ETzZROVk5cTRFMEljQTVTN0NzalVNc0tGSTY5Ym82MVE0bFNzcDg1TTcxRndpY19lUjVrNm5KMGZYUk9PNjJoRGx2bVoyS21oRkVwNXBZNXVTSVVCSjI2VWhWOU42Q0g5NmpBSVUzQ1M5ZUNfcEd0YnB6ZDllQ3EweWJsNnpSbU1FaVZRV2VhR2NwdEhxcmlXUW5HVtIBuAFBVV95cUxPTGM4YmU5YTNFQnNNeXotamRUN19QSzRqaHMxUjBMenpmeG1vVjY5MGhxYWFrbGhFd2pBR1FWSlFCTEhERUUyYVdnQXNNdjNpeFhSbUNZLUZXdGx5dFVrNm5NRnZYSnh3MFJ1ajlDc3JVcmhaUkNkQlpiM0VneWpZdkcyNFo0cnVSNEdDVUZmb1F0TkN3ZGJzRWdBamJHT2NpOWRCZDFONjY3RVpJSzg0d01mTTRUTndS?oc=5",
+      "signal": "Indian company revenue loss"
+    }
+  ],
+  "telegram_message_ids": [
+    344,
+    345,
+    346
+  ],
+  "voice_file_id": null,
+  "youtube_id": null,
+  "publish_at": null,
+  "error": null,
+  "attempts": 0,
+  "history": []
+}
