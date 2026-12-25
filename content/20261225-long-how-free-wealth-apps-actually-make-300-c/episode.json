@@ -1,0 +1,260 @@
+{
+  "id": "20261225-long-how-free-wealth-apps-actually-make-300-c",
+  "ref": "L1225",
+  "kind": "long",
+  "status": "scripted",
+  "created_at": "2026-12-25T13:13:14+05:30",
+  "script": {
+    "title": "How Free Wealth Apps Actually Make ₹300 Crore",
+    "thumbnail_text": "THE ₹0 TRAP",
+    "sections": [
+      {
+        "heading": "The Zero Rupee Illusion",
+        "segments": [
+          {
+            "text": "Tracking your entire net worth costs you exactly zero rupees. You sync your bank account, your mutual funds, your EPF balance, and even your credit cards without paying a single paisa.",
+            "broll": "man scrolling smartphone screen close up",
+            "broll_alt": [
+              "hands holding smartphone indoors",
+              "young man looking at mobile display"
+            ],
+            "callout": "₹0 user fee"
+          },
+          {
+            "text": "Yet INDmoney just reported a massive 42% jump in yearly revenue, pulling in over ₹302 crore while cutting down its burn. So if you are not paying for the service, who is funding the servers, the engineering salaries, and the shiny dashboard?",
+            "broll": "modern glass corporate building aerial",
+            "broll_alt": [
+              "office building exterior daytime",
+              "busy tech park glass facade"
+            ],
+            "callout": "₹302 Cr revenue"
+          },
+          {
+            "text": "Today, we decode the stealth business model of India's super-apps, how tracking your chai expenses unlocks crores, and the silent trap waiting in your portfolio.",
+            "broll": "indian street vendor pouring hot chai",
+            "broll_alt": [
+              "steaming tea glass on wooden table",
+              "tea stall market scene"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The US Stocks Gold Rush",
+        "segments": [
+          {
+            "text": "Here is the uncomfortable truth: free tracking was never designed to be the actual business. It was just the bait.",
+            "broll": "fisherman casting net lake sunrise wide",
+            "broll_alt": [
+              "fishing net underwater slow motion",
+              "calm lake water surface dawn"
+            ]
+          },
+          {
+            "text": "Back in 2020, every young Indian professional wanted to own a slice of Apple, Tesla, or Google. But opening an overseas investing account through traditional Indian banks felt like doing government paperwork in the nineties, complete with absurd foreign exchange markup fees.",
+            "broll": "stack of paper documents desk close up",
+            "broll_alt": [
+              "hand stamping paper forms office",
+              "dusty office file shelf"
+            ]
+          },
+          {
+            "text": "INDmoney cracked this wide open by partnering with US brokers like DriveWealth, making fractional foreign investing as simple as ordering a pizza. Every time an Indian investor transferred rupees to buy half a share of Nvidia, the platform monetised the currency spread and account facilitation fees.",
+            "broll": "hands typing fast on laptop keyboard",
+            "broll_alt": [
+              "modern office desk laptop night",
+              "person working late on computer"
+            ],
+            "callout": "FX markup spread"
+          },
+          {
+            "text": "For two years, this engine printed cash. But then the government stepped in, hiking Tax Collected at Source up to 20% on remittances above ₹7 lakh under the Liberalised Remittance Scheme.",
+            "broll": "delhi parliament building exterior wide",
+            "broll_alt": [
+              "government administrative office building",
+              "flag waving outside formal building"
+            ]
+          },
+          {
+            "text": "Almost overnight, buying US stocks became drastically more expensive for retail investors. The bread-and-butter moat was under attack, forcing an urgent pivot.",
+            "broll": "mumbai traffic jam evening aerial",
+            "broll_alt": [
+              "busy city road rush hour cars",
+              "urban highway sunset timelapse"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Entering The Broking Bloodbath",
+        "segments": [
+          {
+            "text": "When your primary revenue stream takes a hit, where do you run in Indian fintech? Straight into the brutal world of domestic stock broking.",
+            "broll": "mumbai financial district skyscraper wide",
+            "broll_alt": [
+              "busy city skyline sunset aerial",
+              "corporate towers glass reflections"
+            ]
+          },
+          {
+            "text": "INDmoney launched Indian stock and mutual fund trading to take on giants like Zerodha and Groww. But discount broking is not an easy goldmine anymore; it is a commodity race where customers switch apps over a difference of ten rupees.",
+            "broll": "stock market ticker board blurred background",
+            "broll_alt": [
+              "digital financial chart monitor display",
+              "green and red market numbers screen"
+            ]
+          },
+          {
+            "text": "Customer acquisition costs in India are savage, often running between ₹1,500 and ₹3,000 to get a single active trader through digital ads. That is why most new-age broking startups burn through venture capital just to stay visible.",
+            "broll": "hands counting fifty rupee notes",
+            "broll_alt": [
+              "rupee banknotes falling table close up",
+              "wallet full of paper currency"
+            ],
+            "callout": "₹2,000 avg CAC"
+          },
+          {
+            "text": "If you enjoy understanding the real economics behind the apps on your phone, hit subscribe and join Paisa Decoded. INDmoney had one distinct secret weapon: they never had to pay Facebook or Google to find high-net-worth users because millions had already voluntarily uploaded their private financial statements.",
+            "broll": "young professional smiling coffee shop wide",
+            "broll_alt": [
+              "freelancer working cafe window daytime",
+              "person checking smartphone cafe table"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The Real Cash Machine: Lending",
+        "segments": [
+          {
+            "text": "Here is the golden rule of Indian fintech: tracking brings the eyeballs, broking builds daily habits, but lending pays the bills.",
+            "broll": "atm cash dispenser machine close up",
+            "broll_alt": [
+              "counting machine sorting cash quickly",
+              "bank cash teller counter hands"
+            ]
+          },
+          {
+            "text": "Think about what a wealth tracker knows about you. It knows your exact monthly salary, whether you pay your credit cards on time, how much gold you own, and the size of your emergency fund.",
+            "broll": "man reviewing financial papers living room",
+            "broll_alt": [
+              "couple discussing bills kitchen table",
+              "person looking at tablet couch evening"
+            ]
+          },
+          {
+            "text": "When a traditional bank sells a personal loan, they spend thousands verifying your income and running background checks. But a net worth tracker already has your verified credit profile sitting on their server.",
+            "broll": "server rack blinking led lights close up",
+            "broll_alt": [
+              "datacenter corridor perspective wide",
+              "computer server room blue lights"
+            ],
+            "callout": "Pre-approved data"
+          },
+          {
+            "text": "They can partner with non-banking financial companies to offer you pre-approved personal loans or loan-against-mutual-funds in three clicks, pocketing an origination fee of 1.5% to 3% without taking balance sheet risk. Distributing loans to verified, salaried Indians is the holy grail that turns a money-bleeding tracker into a ₹302 crore revenue machine.",
+            "broll": "delhi metro train moving elevated track",
+            "broll_alt": [
+              "urban commuter train transit aerial",
+              "subway train arriving station platform"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "What You Must Watch Out For",
+        "segments": [
+          {
+            "text": "This leaves everyday investors with a critical question: should you keep all your financial data locked inside a single super-app?",
+            "broll": "padlock locking onto iron chain close up",
+            "broll_alt": [
+              "security key turning deadbolt lock",
+              "digital security concept abstract background"
+            ]
+          },
+          {
+            "text": "First, understand that convenience always comes with aggressive cross-selling. The moment your mutual fund portfolio crosses a few lakhs, your notification tray will buzz with instant loan offers and credit lines.",
+            "broll": "smartphone buzzing wooden table close up",
+            "broll_alt": [
+              "phone screen lighting up nightstand",
+              "hand picking vibrating mobile phone"
+            ]
+          },
+          {
+            "text": "Remember, taking a loan against your investments sounds harmless, but if the market crashes, you face margin calls where your assets can be liquidated automatically. Not financial advice, but convenience should never replace financial discipline.",
+            "broll": "storm clouds rolling over city timelapse",
+            "broll_alt": [
+              "dark rain clouds gloomy urban skyline",
+              "rain falling wet city street pavement"
+            ]
+          },
+          {
+            "text": "Free apps are not charities; they are businesses converting your financial data into distribution muscle. Enjoy the free tracking, but never forget what is funding the show.",
+            "broll": "man walking down busy indian street sunset",
+            "broll_alt": [
+              "crowded city sidewalk pedestrians evening",
+              "young man walking office district wide"
+            ]
+          }
+        ]
+      }
+    ],
+    "description": "Tracking your net worth costs you ₹0, but wealth tracking apps like INDmoney are generating upwards of ₹302 crore in yearly revenue. How does an app that charges nothing for its core feature build a nine-figure business?\n\nIn this video, we unpack the hidden economics behind Indian super-apps. From the US stock trading boom and the RBI's remittance tax crackdown to the brutal customer acquisition costs of domestic stock broking, discover how your financial data powers the ultimate fintech cash cow: lending distribution.\n\nSubscribe to Paisa Decoded for deep dives into Indian business, startup balance sheets, and the real mechanics of everyday money.\n\n#PaisaDecoded #Fintech #StartupsIndia #INDmoney #IndianEconomy",
+    "tags": [
+      "INDmoney business model",
+      "how fintech apps make money",
+      "INDmoney revenue FY26",
+      "stock broking economics India",
+      "US stocks investment India",
+      "startup funding India",
+      "fintech super app India",
+      "Zerodha vs INDmoney",
+      "how wealth trackers make money",
+      "Paisa Decoded",
+      "Indian startup economics",
+      "loan against mutual funds"
+    ],
+    "pinned_comment": "Do you prefer tracking your investments on all-in-one apps like INDmoney and CRED, or do you prefer an old-school Excel sheet? Let's discuss below!",
+    "shorts_spinoffs": [
+      "How Free Net Worth Trackers Secretly Make ₹300 Crore",
+      "Why Buying US Stocks From India Got Drastically Harder",
+      "The Sneaky Reason Fintechs Want to See Your Mutual Funds"
+    ],
+    "facts_to_verify": [
+      {
+        "claim": "INDmoney FY26 revenue rose 42% to Rs 302 crore with operating loss narrowing",
+        "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPeTZOM3RodHRlVDVpWXlua2wzYV81MnpmcE9HWEpXbjd6NHlWZnUycjljd01BdmdiMXRMTm94X0FXZXpVT2JTcnNNR01sZjgwaXhZc19KZXlSWTlZV2RmbDdmS0J1ZjZxa3ZDYmtLT3ZvM0U2aU41TnFobWk2YXBUZ2x5Sk9vU1I0enQwbVN1LUlwNTdRejBwcVB2bm5tVXBwX28xT1NpcHFFYUlSMnBnQ2xnM3k5NnBGWlNlTU5RYlpCcEQ3cU5zRkN3WFk2MmR5VTk3VtIB2gFBVV95cUxPZGdKYTdGOW5TR3o0VHBRV2piMUxNalJhd0tiTjNuLTFIRktaWmQ4THlXNDNUcnNsQVlnOF9MV1JQYWx4bHp5S3A2NGRFbEQ1MENUd2pTYm50TjZMb3c1ZS1oc1J1d0ZtYlBYWm5oMEtOQkR0bGpUM3p1Ym9KX1RiaVlrVnJ4OVpvcFhtVHJRTTJ5SGw3aEttUy1GX0ZkYkQyYkd3ZVk2b3Y4MzgxUWtYaFludDY4U0otNkoyN1lSaE9lbExlT0tiZGo1LVNvV1FoTVI2UDlWcWoyQQ?oc=5"
+      },
+      {
+        "claim": "TCS rate up to 20% applies on outward remittances under LRS above ₹7 lakh (except education/medical)",
+        "source_url": "common knowledge"
+      },
+      {
+        "claim": "Retail broking CAC in India ranges between ₹1,500 and ₹3,000 per funded account",
+        "source_url": "common knowledge"
+      }
+    ],
+    "chosen_candidate": "INDmoney FY26 revenue rises 42% to Rs 302 crore, operating loss narrows - Business Standard",
+    "why_it_will_work": "Every young Indian professional uses free wealth trackers, making the hidden business model behind a ₹302 crore revenue app instantly fascinating."
+  },
+  "sources": [
+    {
+      "title": "INDmoney FY26 revenue rises 42% to Rs 302 crore, operating loss narrows - Business Standard",
+      "source": "google_news",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPeTZOM3RodHRlVDVpWXlua2wzYV81MnpmcE9HWEpXbjd6NHlWZnUycjljd01BdmdiMXRMTm94X0FXZXpVT2JTcnNNR01sZjgwaXhZc19KZXlSWTlZV2RmbDdmS0J1ZjZxa3ZDYmtLT3ZvM0U2aU41TnFobWk2YXBUZ2x5Sk9vU1I0enQwbVN1LUlwNTdRejBwcVB2bm5tVXBwX28xT1NpcHFFYUlSMnBnQ2xnM3k5NnBGWlNlTU5RYlpCcEQ3cU5zRkN3WFk2MmR5VTk3VtIB2gFBVV95cUxPZGdKYTdGOW5TR3o0VHBRV2piMUxNalJhd0tiTjNuLTFIRktaWmQ4THlXNDNUcnNsQVlnOF9MV1JQYWx4bHp5S3A2NGRFbEQ1MENUd2pTYm50TjZMb3c1ZS1oc1J1d0ZtYlBYWm5oMEtOQkR0bGpUM3p1Ym9KX1RiaVlrVnJ4OVpvcFhtVHJRTTJ5SGw3aEttUy1GX0ZkYkQyYkd3ZVk2b3Y4MzgxUWtYaFludDY4U0otNkoyN1lSaE9lbExlT0tiZGo1LVNvV1FoTVI2UDlWcWoyQQ?oc=5",
+      "signal": "Indian company revenue loss"
+    }
+  ],
+  "telegram_message_ids": [
+    348,
+    349,
+    350,
+    351
+  ],
+  "voice_file_id": null,
+  "youtube_id": null,
+  "publish_at": null,
+  "error": null,
+  "attempts": 0,
+  "history": []
+}

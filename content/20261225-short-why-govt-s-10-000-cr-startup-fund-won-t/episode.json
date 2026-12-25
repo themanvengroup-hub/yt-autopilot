@@ -1,0 +1,105 @@
+{
+  "id": "20261225-short-why-govt-s-10-000-cr-startup-fund-won-t",
+  "ref": "S1225",
+  "kind": "short",
+  "status": "scripted",
+  "created_at": "2026-12-25T13:14:44+05:30",
+  "script": {
+    "title": "Why Govt’s ₹10,000 Cr Startup Fund Won't Pay You #shorts",
+    "hook_text": "Govt's ₹10,000 Cr Startup Secret!",
+    "segments": [
+      {
+        "text": "The Indian government just set aside ₹10,000 crore for startups.",
+        "broll": "hands counting rupee notes",
+        "broll_alt": [
+          "aerial view delhi office building",
+          "stack of cash close up"
+        ],
+        "callout": "₹10,000 CRORE"
+      },
+      {
+        "text": "But here is the twist: your startup cannot get a single rupee directly from them.",
+        "broll": "young man working laptop office",
+        "broll_alt": [
+          "woman typing desk computer",
+          "empty corporate hallway wide"
+        ]
+      },
+      {
+        "text": "Instead, through Fund of Funds 2.0, the government hands this paisa to registered VC funds.",
+        "broll": "close up pen signing contract",
+        "broll_alt": [
+          "business meeting conference table",
+          "official financial documents desk"
+        ],
+        "callout": "FUND OF FUNDS 2.0"
+      },
+      {
+        "text": "These VCs then match that investment with private capital, doubling the overall cash pool.",
+        "broll": "aerial shot modern city skyscraper",
+        "broll_alt": [
+          "glass corporate tower day view",
+          "busy financial district street"
+        ]
+      },
+      {
+        "text": "Why? Because government officers cannot evaluate tech business models, but professional investors can.",
+        "broll": "slow motion handshake business suit",
+        "broll_alt": [
+          "colleagues reviewing chart screen",
+          "corporate boardroom meeting wide"
+        ]
+      },
+      {
+        "text": "This protects taxpayer money while fueling ambitious Indian founders. Educational only, not financial advice!",
+        "broll": "delhi street market aerial view",
+        "broll_alt": [
+          "city street traffic drone",
+          "indian tech park exterior night"
+        ],
+        "callout": "NOT FINANCIAL ADVICE"
+      }
+    ],
+    "loop_line": "Which explains the clever startup math behind why...",
+    "description": "The Indian Cabinet approved the ₹10,000 crore Startup India Fund of Funds 2.0. Discover why the government delegates funding decisions to venture capital firms instead of writing direct cheques to founders. #StartupIndia #VentureCapital #PaisaDecoded",
+    "tags": [
+      "Startup India",
+      "Fund of Funds 2.0",
+      "Indian Startups",
+      "Venture Capital India",
+      "Indian Business",
+      "Cabinet Decisions India",
+      "Paisa Decoded",
+      "Startup Funding Explained",
+      "Indian Economy",
+      "VC Funding"
+    ],
+    "facts_to_verify": [
+      {
+        "claim": "Cabinet approved Rs 10,000 crore Startup India Fund of Funds 2.0",
+        "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV_5cUxPenBSWjZQUFNxNy01emxCYXJBVkVWZ2JCbm5QN3NKZ3IxZGtwb2dHaVlJYUFLVFZnV1N2Rlc3bFdlUk1iRkdGZDE0bFd5WkhJQlpKVE16VUhKU1hYeVJOYnlHb1dnWk1YNVRWd1NBZlFTaC1DRy02UVlIUXNHS2RfM2FMVzVzQnk0Tnd0el9jQk5paFRrWThjcjZqX0ZtYWtVYkFRZnF5eGZwcDhUR3IxZmkwcUZWenh0ZmJmanBuRW84QQ?oc=5"
+      }
+    ],
+    "chosen_candidate": "Cabinet approves Rs 10,000 crore Startup India Fund of Funds 2.0 to boost venture capital ecosystem - DD News",
+    "why_it_will_work": "It taps into the curiosity gap of a massive ₹10,000 crore headline by revealing a counterintuitive truth about how government startup funding actually reaches founders."
+  },
+  "sources": [
+    {
+      "title": "Cabinet approves Rs 10,000 crore Startup India Fund of Funds 2.0 to boost venture capital ecosystem - DD News",
+      "source": "google_news",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQenBSWjZQUFNxNy01emxCYXJBVkVWZ2JCbm5QN3NKZ3IxZGtwb2dHaVlJYUFLVFZnV1N2Rlc3bFdlUk1iRkdGZDE0bFd5WkhJQlpKVE16VUhKU1hYeVJOYnlHb1dnWk1YNVRWd1NBZlFTaC1DRy02UVlIUXNHS2RfM2FMVzVzQnk0Tnd0el9jQk5paFRrWThjcjZqX0ZtYWtVYkFRZnF5eGZwcDhUR3IxZmkwcUZWenh0ZmJmanBuRW84QQ?oc=5",
+      "signal": "India startup funding"
+    }
+  ],
+  "telegram_message_ids": [
+    352,
+    353,
+    354
+  ],
+  "voice_file_id": null,
+  "youtube_id": null,
+  "publish_at": null,
+  "error": null,
+  "attempts": 0,
+  "history": []
+}
