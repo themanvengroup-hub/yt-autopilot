@@ -1,0 +1,103 @@
+{
+  "id": "20261226-short-rbi-s-new-rule-to-refund-online-fraud-ca",
+  "ref": "S1226",
+  "kind": "short",
+  "status": "scripted",
+  "created_at": "2026-12-26T12:49:24+05:30",
+  "script": {
+    "title": "RBI's New Rule to Refund Online Fraud Cash? #shorts",
+    "hook_text": "RBI REFUNDING SCAMMED MONEY?",
+    "segments": [
+      {
+        "text": "RBI might soon return half your scammed money.",
+        "broll": "close up hands holding smart phone",
+        "broll_alt": [
+          "person using banking app",
+          "finger touching smartphone screen"
+        ],
+        "callout": "RBI NEW RULE"
+      },
+      {
+        "text": "If you lose ₹50,000 to online fraud, new rules could get you ₹25,000 back.",
+        "broll": "indian rupee notes counting close up",
+        "broll_alt": [
+          "hands counting paper money",
+          "rupee cash on table"
+        ],
+        "callout": "₹25,000 REFUND"
+      },
+      {
+        "text": "Normally, recovering stolen paisa takes months of painful bank follow-ups.",
+        "broll": "frustrated man staring at laptop screen",
+        "broll_alt": [
+          "stressed person holding head office",
+          "worried man holding phone close up"
+        ]
+      },
+      {
+        "text": "Now, RBI wants banks to share the hit when security checks fail.",
+        "broll": "bank building exterior daytime shot",
+        "broll_alt": [
+          "modern glass office building aerial",
+          "bank entrance door close up"
+        ]
+      },
+      {
+        "text": "You just need to report the fraud within three days. Not financial advice.",
+        "broll": "finger tapping phone keyboard close up",
+        "broll_alt": [
+          "hands texting on phone",
+          "person making phone call indoor"
+        ],
+        "callout": "3 DAYS LIMIT"
+      },
+      {
+        "text": "So what happens if you accidentally click a fake link?",
+        "broll": "hand holding smartphone night street",
+        "broll_alt": [
+          "person walking night city lights",
+          "smartphone glowing dark room"
+        ]
+      }
+    ],
+    "loop_line": "So what happens if you accidentally click a fake link?",
+    "description": "RBI is considering new guidelines to help victims of online banking fraud get partial compensation. Learn how bank liability is shifting to protect digital payments in India. #RBI #CyberFraud #PaisaDecoded",
+    "tags": [
+      "RBI new rules",
+      "online fraud refund",
+      "UPI fraud scam",
+      "bank refund rules",
+      "cyber scam India",
+      "RBI fraud guidelines",
+      "Indian banking news",
+      "money safety tips"
+    ],
+    "facts_to_verify": [
+      {
+        "claim": "RBI's proposed rules could allow online fraud victims losing ₹50,000 to get ₹25,000 back",
+        "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcThQbFVuU20tOVZuT1RDWEs3RkMwck0xcmFTUS1sVjdSZG51MVZjRThkRlV2NXdLdFQzVE44NGtHcGthSzJPYWZjaGpQOVJOZm1SdmV6WXNncmVqdXo2U05FQjlFNXk3cE5Lbzc2WG5DU1UyMzhLNGlFOWtPOXdDSDVVbTNpNTQ3R1lGelBOWGxlaUgyME94a1JBT2xKR2QtNzFaSW1zWFBxeWk5azFQcUtzZDJDRjNjSXdZLWQ0YXZBalRBaGlZ?oc=5"
+      }
+    ],
+    "chosen_candidate": "EXPLAINED | Lose ₹50,000 to Online Fraud? From January 1, RBI’s New Rules Could Get You ₹25,000 Back - Open Magazine",
+    "why_it_will_work": "Online banking scams hit millions of young Indians daily, making immediate refund rules an extremely high-curiosity topic."
+  },
+  "sources": [
+    {
+      "title": "EXPLAINED | Lose ₹50,000 to Online Fraud? From January 1, RBI’s New Rules Could Get You ₹25,000 Back - Open Magazine",
+      "source": "google_news",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcThQbFVuU20tOVZuT1RDWEs3RkMwck0xcmFTUS1sVjdSZG51MVZjRThkRlV2NXdLdFQzVE44NGtHcGthSzJPYWZjaGpQOVJOZm1SdmV6WXNncmVqdXo2U05FQjlFNXk3cE5Lbzc2WG5DU1UyMzhLNGlFOWtPOXdDSDVVbTNpNTQ3R1lGelBOWGxlaUgyME94a1JBT2xKR2QtNzFaSW1zWFBxeWk5azFQcUtzZDJDRjNjSXdZLWQ0YXZBalRBaGlZ?oc=5",
+      "signal": "RBI policy"
+    }
+  ],
+  "telegram_message_ids": [
+    356,
+    357,
+    358
+  ],
+  "voice_file_id": null,
+  "youtube_id": null,
+  "publish_at": null,
+  "error": null,
+  "attempts": 0,
+  "history": []
+}
