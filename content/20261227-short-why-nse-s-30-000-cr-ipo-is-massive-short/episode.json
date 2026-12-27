@@ -1,0 +1,95 @@
+{
+  "id": "20261227-short-why-nse-s-30-000-cr-ipo-is-massive-short",
+  "ref": "S1227",
+  "kind": "short",
+  "status": "scripted",
+  "created_at": "2026-12-27T12:48:46+05:30",
+  "script": {
+    "title": "Why NSE's ₹30,000 Cr IPO Is Massive #shorts",
+    "hook_text": "India's biggest IPO is coming!",
+    "segments": [
+      {
+        "text": "The National Stock Exchange just filed draft papers for a massive thirty thousand crore rupee IPO.",
+        "broll": "mumbai stock exchange building exterior",
+        "broll_alt": [
+          "financial district skyscrapers daytime",
+          "busy stock market trading floor"
+        ],
+        "callout": "₹30,000 CR"
+      },
+      {
+        "text": "That makes it the largest public offering in Indian history, beating even LIC.",
+        "broll": "hands counting rupee notes",
+        "broll_alt": [
+          "stacked currency notes close up",
+          "digital stock ticker numbers changing"
+        ]
+      },
+      {
+        "text": "How do they make so much paisa? Every single trade you place on Nifty pays them a tiny fee.",
+        "broll": "smartphone screen trading graph",
+        "broll_alt": [
+          "person typing on laptop keyboard",
+          "fingers tapping mobile phone screen"
+        ]
+      },
+      {
+        "text": "Millions of retail traders buy options daily, printing steady cash for the exchange.",
+        "broll": "young man looking at phone screen",
+        "broll_alt": [
+          "people walking on busy street",
+          "mumbai traffic night aerial"
+        ],
+        "callout": "Pure Monopoly"
+      },
+      {
+        "text": "So when retail trades more, NSE wins big. Not financial advice.",
+        "broll": "aerial drone shot city traffic",
+        "broll_alt": [
+          "modern glass office building exterior",
+          "train moving on tracks timelapse"
+        ]
+      }
+    ],
+    "loop_line": "The National Stock Exchange just filed draft papers for a massive thirty thousand crore rupee IPO.",
+    "description": "Ever wondered how the National Stock Exchange makes billions? We decode the economics behind India's largest ever IPO. #business #finance #nse",
+    "tags": [
+      "NSE IPO",
+      "National Stock Exchange",
+      "Indian Stock Market",
+      "Nifty 50",
+      "IPO India",
+      "Finance News",
+      "Paisa Decoded",
+      "Business Explained",
+      "Stock Market India"
+    ],
+    "facts_to_verify": [
+      {
+        "claim": "NSE files draft papers for India's largest IPO worth over Rs 30,000 crore",
+        "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRGdXQVBQcHZMd010bEJVWUpQdlB2VXJ4MVFaSWU5a2VGNmZycDRxQ1ZVNTBpU2NBLWt5MHhyR2JxWkc4cEtmazJoYjJja1dWYldfWXFrZjVaR3FqQ0VsajRHbnp2UGhQSUhETW9HbDZJX2NZTVRielJZWXZLZmJoRUJBOHlJa2k1YWJ1WGZQY3M2aGs0bVdMb2VFajNDUQ"
+      }
+    ],
+    "chosen_candidate": "NSE files draft papers for India’s largest IPO worth over Rs 30,000 crore - DD News",
+    "why_it_will_work": "It taps into the massive retail trading craze in India by explaining the economics of the monopoly behind it."
+  },
+  "sources": [
+    {
+      "title": "NSE files draft papers for India’s largest IPO worth over Rs 30,000 crore - DD News",
+      "source": "google_news",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRGdXQVBQcHZMd010bEJVWUpQdlB2VXJ4MVFaSWU5a2VGNmZycDRxQ1ZVNTBpU2NBLWt5MHhyR2JxWkc4cEtmazJoYjJja1dWYldfWXFrZjVaR3FqQ0VsajRHbnp2UGhQSUhETW9HbDZJX2NZTVRielJZWXZLZmJoRUJBOHlJa2k1YWJ1WGZQY3M2aGs0bVdMb2VFajNDUQ?oc=5",
+      "signal": "India IPO"
+    }
+  ],
+  "telegram_message_ids": [
+    360,
+    361,
+    362
+  ],
+  "voice_file_id": null,
+  "youtube_id": null,
+  "publish_at": null,
+  "error": null,
+  "attempts": 0,
+  "history": []
+}
