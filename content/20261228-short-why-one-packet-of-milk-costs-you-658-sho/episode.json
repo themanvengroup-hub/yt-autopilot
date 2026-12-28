@@ -1,0 +1,86 @@
+{
+  "id": "20261228-short-why-one-packet-of-milk-costs-you-658-sho",
+  "ref": "S1228",
+  "kind": "short",
+  "status": "scripted",
+  "created_at": "2026-12-28T13:46:07+05:30",
+  "script": {
+    "title": "Why One Packet of Milk Costs You ₹658 #shorts",
+    "hook_text": "₹658 for one milk packet?",
+    "segments": [
+      {
+        "text": "Ever ordered a single packet of milk and ended up paying six hundred rupees in hidden fees?",
+        "broll": "hands holding smartphone screen",
+        "broll_alt": [
+          "close up grocery app",
+          "person tapping phone screen"
+        ],
+        "callout": "₹658 BILL"
+      },
+      {
+        "text": "Quick commerce apps make milk delivery feel free. But handling fees and surge charges add up fast.",
+        "broll": "delivery boy riding scooter",
+        "broll_alt": [
+          "scooter in city traffic",
+          "delivery bag open"
+        ]
+      },
+      {
+        "text": "Users are finally quitting because convenience costs more than a full tank of petrol.",
+        "broll": "person looking at phone sad",
+        "broll_alt": [
+          "frustrated person holding phone",
+          "close up receipt paper"
+        ],
+        "callout": "QUITTING APPS"
+      },
+      {
+        "text": "Not financial advice, but check your cart before you tap pay, yaar.",
+        "broll": "indian street market shop",
+        "broll_alt": [
+          "local grocery store shelf",
+          "shopping cart in store"
+        ]
+      }
+    ],
+    "loop_line": "Ever ordered a single packet of milk and ended up paying six hundred rupees in hidden fees?",
+    "description": "Why are thousands of Indians quitting quick commerce apps over surprise delivery bills? Let's decode the hidden costs of convenience. #QuickCommerce #Money #India",
+    "tags": [
+      "quick commerce india",
+      "blinkit hidden charges",
+      "zepto delivery fees",
+      "swiggy instamart bill",
+      "indian consumer habits",
+      "save money india",
+      "grocery delivery apps",
+      "paisa decoded"
+    ],
+    "facts_to_verify": [
+      {
+        "claim": "One packet of milk resulting in a ₹658 bill led users to quit quick-commerce apps",
+        "source_url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPNlpkdTUxS251bzk4aXN0OE12cS1FZXpXNHUyd0k4WWZ2RkFNLUlzNG1hZGNPUk1ENDJpc0d6Y2ZvN1NiVTdBdlZON1o4eEtDRzM1SVoweHNFU2JJODBlc3RKemgzOWd1S3B6MFVvTjZOd2VDLWxQdkFoUlFlMll6ckZTNExheDhhcVEydEg4UWFtZHRTcXNYVE1BMnlqT3ZCUlo5S1EzVjJNektIZFZ4SS1LUjhmbklhYjQ2NGJQck1PMFJWWjlxZGZhOUxPOXQ2cWU3UHBUa1hZT1BTOE9TN1dIbi1MV2E4d25KM19RTjR6OHN3U2UyaDVwZ1V3b1pvOC1MX2130gGLAkFVX3lxTE50cW9CbzhFRV9CWUsxb281ZWd1UzZuYTRkeW9ualBuVl9HQ0s4Rlk3Y1lBQ1ZPU0pURDlMOGRzV1E3dFR6MjBDTmluVjFMcWFoNkFEUGVNZ015Y2xCYzlWUDUxVzctZFl1QkR6b1FtWGE2MG1zZ0J0UnE5cnl5a2FtaEcxQ1l5WkpyOTRMZGJzM2VvTU8wbC1sN0RNQUxiRmYwMGJXTjgyWGtpV1oxWXROSG16UWtSZ3o5NXJaa2I4cWhIS09CaEhlYUNrODQxay1LUDNqZ3FncmJjaU1leDFrNk43MThjRDlBZFlBM2pxV3V1c3JScUdNOW5YSFZnc0RXSU92dWVDQnhiSQ"
+      }
+    ],
+    "chosen_candidate": "One packet of milk, a Rs 658 bill: Why I quit quick-commerce apps - India Today",
+    "why_it_will_work": "It taps into the massive frustration Indian urban youth feel about hidden fees on quick commerce apps."
+  },
+  "sources": [
+    {
+      "title": "One packet of milk, a Rs 658 bill: Why I quit quick-commerce apps - India Today",
+      "source": "google_news",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPNlpkdTUxS251bzk4aXN0OE12cS1FZXpXNHUyd0k4WWZ2RkFNLUlzNG1hZGNPUk1ENDJpc0d6Y2ZvN1NiVTdBdlZON1o4eEtDRzM1SVoweHNFU2JJODBlc3RKemgzOWd1S3B6MFVvTjZOd2VDLWxQdkFoUlFlMll6ckZTNExheDhhcVEydEg4UWFtZHRTcXNYVE1BMnlqT3ZCUlo5S1EzVjJNektIZFZ4SS1LUjhmbklhYjQ2NGJQck1PMFJWWjlxZGZhOUxPOXQ2cWU3UHBUa1hZT1BTOE9TN1dIbi1MV2E4d25KM19RTjR6OHN3U2UyaDVwZ1V3b1pvOC1MX2130gGLAkFVX3lxTE50cW9CbzhFRV9CWUsxb281ZWd1UzZuYTRkeW9ualBuVl9HQ0s4Rlk3Y1lBQ1ZPU0pURDlMOGRzV1E3dFR6MjBDTmluVjFMcWFoNkFEUGVNZ015Y2xCYzlWUDUxVzctZFl1QkR6b1FtWGE2MG1zZ0J0UnE5cnl5a2FtaEcxQ1l5WkpyOTRMZGJzM2VvTU8wbC1sN0RNQUxiRmYwMGJXTjgyWGtpV1oxWXROSG16UWtSZ3o5NXJaa2I4cWhIS09CaEhlYUNrODQxay1LUDNqZ3FncmJjaU1leDFrNk43MThjRDlBZFlBM2pxV3V1c3JScUdNOW5YSFZnc0RXSU92dWVDQnhiSQ?oc=5",
+      "signal": "quick commerce India"
+    }
+  ],
+  "telegram_message_ids": [
+    368,
+    369,
+    370
+  ],
+  "voice_file_id": null,
+  "youtube_id": null,
+  "publish_at": null,
+  "error": null,
+  "attempts": 0,
+  "history": []
+}
