@@ -1,0 +1,86 @@
+{
+  "id": "20261229-short-why-coca-cola-india-s-fizz-is-fading-sho",
+  "ref": "S1229",
+  "kind": "short",
+  "status": "scripted",
+  "created_at": "2026-12-29T13:55:11+05:30",
+  "script": {
+    "title": "Why Coca-Cola India's Fizz Is Fading #shorts",
+    "hook_text": "Coca-Cola India's profits just crashed hard.",
+    "segments": [
+      {
+        "text": "Coca-Cola India's profits just dropped to ₹524 crore.",
+        "broll": "cold drink bottle pouring ice",
+        "broll_alt": [
+          "red soft drink can close up",
+          "fizzy beverage glass pouring"
+        ],
+        "callout": "₹524 CR"
+      },
+      {
+        "text": "Even worse, total revenue slipped to ₹4,877 crore.",
+        "broll": "empty grocery store shelf",
+        "broll_alt": [
+          "supermarket aisles wide shot",
+          "cash counter digital screen"
+        ],
+        "callout": "₹4,877 CR"
+      },
+      {
+        "text": "Why? Local soda brands and cheap cold drinks are stealing sales.",
+        "broll": "indian street shop cold drinks",
+        "broll_alt": [
+          "small grocery store counter india",
+          "local market beverage stall"
+        ]
+      },
+      {
+        "text": "When buyers switch to cheaper alternatives, even giants bleed cash.",
+        "broll": "coins falling on table",
+        "broll_alt": [
+          "counting paper currency notes",
+          "close up calculator finances"
+        ]
+      }
+    ],
+    "loop_line": "That is exactly why Coca-Cola India's profits just crashed hard.",
+    "description": "Why did Coca-Cola India's profit and revenue slip? We decode the economics behind the slowdown. Not financial advice. #business #cocacola #money",
+    "tags": [
+      "coca cola india",
+      "coca cola revenue",
+      "indian business news",
+      "beverage market india",
+      "paisa decoded",
+      "why brands fail",
+      "indian economy",
+      "business case study"
+    ],
+    "facts_to_verify": [
+      {
+        "claim": "Coca-Cola India profit falls to Rs 524 crore, revenue slips to Rs 4,877 crore",
+        "source_url": "https://economictimes.indiatimes.com/industry/cons-products/liquor/coca-cola-indias-fizz-fades-as-profit-falls-to-rs-524-crore-revenue-slips-to-rs-4877-crore/articleshow/116752341.cms"
+      }
+    ],
+    "chosen_candidate": "Coca-Cola India's fizz fades as profit falls to Rs 524 crore, revenue slips to Rs 4,877 crore - The Economic Times",
+    "why_it_will_work": "It tackles a household consumer brand name everyone knows and explains a surprising drop in profit using concrete numbers."
+  },
+  "sources": [
+    {
+      "title": "Coca-Cola India's fizz fades as profit falls to Rs 524 crore, revenue slips to Rs 4,877 crore - The Economic Times",
+      "source": "google_news",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNRDJqd2U5cmhxMXZUT3RSTmFwZ0N2MHFiQWxwRkpEVTdOdjJnZ0hndFJEbmJiNW0wWUNEYjFBa1g1b3ZJMUk2clZrUWNCbm03Q0U4RnBLZ0d0ekFJTXY0NEpoVDFORGxZTTNrRTVUME0wcnhMOWZfeVdmSEh0OXZJRHBYNEtqcmRLN0VzZGxVakk3amJuN1dmbXJ1ejFENm9tSl9iU3dIRzRMSXR6M3Zjd2tVeUEydXUtcHFOMkFMU28xb2NZWkFwZW9JV3NYMlZLemVQNF9HVl9zd0oxRWdldmZyMVZVSDlpNmk5eWFhVEJ6UlNWRHJhXzhrcFktWjN2TTRLaVV1eWYzMV9LWGfSAYcCQVVfeXFMTURlYTNtSXhmRU43dEMxeFBGaVNLYmxtTUMxTmVzMHdabHpHbzdrVHVraUlqZS1PclBkbXVNUkc1MXZIdDh1dmdoeDNDVzV3aTljdVUweFVvZGV6Sm5kR3BXTXhIVUhodlZjM1NYaXcxeUxOYXV6eVBMRTVWVGdfN1VkS2JhQ0R0UjZyU2w2RUNvZ0NGS3hPb0F4MDNONWJMZ21aN0w4LTg0N1FLemU1cDU3bEpRV0tlclVPaHZBYUF5TVowU3ZxSlBUMW5RVklaTFBaWVR3RGRVamUxRHhVX0xMWXZ6OFNOTHkzbnAtZ0NYSzlUM21qZEQzbWNOLVI1ZkUzUG04dTQ?oc=5",
+      "signal": "Indian company revenue loss"
+    }
+  ],
+  "telegram_message_ids": [
+    372,
+    373,
+    374
+  ],
+  "voice_file_id": null,
+  "youtube_id": null,
+  "publish_at": null,
+  "error": null,
+  "attempts": 0,
+  "history": []
+}
