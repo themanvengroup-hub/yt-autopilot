@@ -1,0 +1,107 @@
+{
+  "id": "20261230-short-why-this-skincare-brand-lost-73-crore-sh",
+  "ref": "S1230",
+  "kind": "short",
+  "status": "scripted",
+  "created_at": "2026-12-30T13:30:36+05:30",
+  "script": {
+    "title": "Why This Skincare Brand Lost ₹73 Crore #shorts",
+    "hook_text": "₹73 Crore Loss Despite 69% Growth",
+    "segments": [
+      {
+        "text": "This viral skincare brand grew sales 69%, yet lost ₹73 crore.",
+        "broll": "woman applying face serum close up",
+        "broll_alt": [
+          "skincare bottles on shelf",
+          "hand holding cosmetic dropper"
+        ],
+        "callout": "+69% SALES"
+      },
+      {
+        "text": "Pilgrim built a huge business selling French and Korean beauty routines across India.",
+        "broll": "young indian woman mirror skin care",
+        "broll_alt": [
+          "beauty products display store",
+          "cosmetic cream container close up"
+        ]
+      },
+      {
+        "text": "So how did their net loss widen to ₹73 crore in FY26?",
+        "broll": "calculator on financial document",
+        "broll_alt": [
+          "hand typing laptop keyboard",
+          "counting indian rupee cash"
+        ],
+        "callout": "₹73 CR LOSS"
+      },
+      {
+        "text": "Because in Indian D2C beauty, reaching online buyers costs a fortune.",
+        "broll": "scrolling smartphone social media app",
+        "broll_alt": [
+          "hand holding smartphone close up",
+          "ring light filming setup studio"
+        ]
+      },
+      {
+        "text": "To sell one ₹500 bottle, brands spend heavily on ads and discounts.",
+        "broll": "hand counting rupee cash notes",
+        "broll_alt": [
+          "shopping cart online checkout screen",
+          "delivery package stack warehouse"
+        ],
+        "callout": "₹500 SERUM"
+      },
+      {
+        "text": "Without high repeat orders, massive growth only leads to bigger cash burn.",
+        "broll": "cardboard delivery boxes warehouse aerial",
+        "broll_alt": [
+          "empty leather wallet close up",
+          "conveyor belt packages factory"
+        ]
+      }
+    ],
+    "loop_line": "Not financial advice, but this explains why...",
+    "description": "Indian D2C beauty brand Pilgrim saw its sales jump 69%, but its losses widened to ₹73 crore in FY26. Here is the economics behind high customer acquisition costs in India's beauty market. #paisadecoded #d2cindia #businesscase-study",
+    "tags": [
+      "Pilgrim skincare",
+      "Pilgrim losses",
+      "Indian D2C brands",
+      "skincare startup India",
+      "startup funding India",
+      "business case study",
+      "D2C economics",
+      "Paisa Decoded"
+    ],
+    "facts_to_verify": [
+      {
+        "claim": "Pilgrim revenue jumped 69 percent in FY26",
+        "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOT0pDUlA4aUlSMVdWczdqNnIyVDRYc1FWSU9zMGY2NjFVVVRST1JkejI1MnJTanRsRm45dG9RbG5XMi0yQUFjZEFuM1plZXZHNWZzVGJnYjNhSWg2Vk9FTS1ZcGFwcGpoMk81dE8yTFZ0dVBoU2hEOXRoOXpUZTNiTlhXanlOd3pHUDQ5SkgwRm8ybUNBSGxxTVRKUDV2SmJ6NnBQaQ?oc=5"
+      },
+      {
+        "claim": "Pilgrim FY26 loss widened to Rs 73 crore",
+        "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOT0pDUlA4aUlSMVdWczdqNnIyVDRYc1FWSU9zMGY2NjFVVVRST1JkejI1MnJTanRsRm45dG9RbG5XMi0yQUFjZEFuM1plZXZHNWZzVGJnYjNhSWg2Vk9FTS1ZcGFwcGpoMk81dE8yTFZ0dVBoU2hEOXRoOXpUZTNiTlhXanlOd3pHUDQ5SkgwRm8ybUNBSGxxTVRKUDV2SmJ6NnBQaQ?oc=5"
+      }
+    ],
+    "chosen_candidate": "Pilgrim revenue jumps 69 per cent as FY26 loss widens to Rs 73 crore - Indian Television Dot Com",
+    "why_it_will_work": "D2C beauty brands are extremely popular among young Indians, and explaining the paradox of rising revenue alongside widening losses always drives strong curiosity and viewer retention."
+  },
+  "sources": [
+    {
+      "title": "Pilgrim revenue jumps 69 per cent as FY26 loss widens to Rs 73 crore - Indian Television Dot Com",
+      "source": "google_news",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOT0pDUlA4aUlSMVdWczdqNnIyVDRYc1FWSU9zMGY2NjFVVVRST1JkejI1MnJTanRsRm45dG9RbG5XMi0yQUFjZEFuM1plZXZHNWZzVGJnYjNhSWg2Vk9FTS1ZcGFwcGpoMk81dE8yTFZ0dVBoU2hEOXRoOXpUZTNiTlhXanlOd3pHUDQ5SkgwRm8ybUNBSGxxTVRKUDV2SmJ6NnBQaQ?oc=5",
+      "signal": "Indian company revenue loss"
+    }
+  ],
+  "telegram_message_ids": [
+    379,
+    380,
+    381
+  ],
+  "voice_file_id": null,
+  "youtube_id": null,
+  "publish_at": null,
+  "error": null,
+  "attempts": 0,
+  "history": []
+}
