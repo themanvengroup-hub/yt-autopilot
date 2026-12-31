@@ -1,0 +1,113 @@
+{
+  "id": "20261231-short-why-this-stock-lost-19-000-cr-in-48-hour",
+  "ref": "S1231",
+  "kind": "short",
+  "status": "scripted",
+  "created_at": "2026-12-31T13:28:55+05:30",
+  "script": {
+    "title": "Why This Stock Lost ₹19,000 Cr in 48 Hours #shorts",
+    "hook_text": "₹19,000 Cr Wiped Out Fast",
+    "segments": [
+      {
+        "text": "A nineteen thousand crore market crash happened in just two days.",
+        "broll": "stock trader looking at screens",
+        "broll_alt": [
+          "financial trading floor bustling",
+          "hands typing on stock keyboard"
+        ],
+        "callout": "₹19,309 CRORE"
+      },
+      {
+        "text": "Cupid, the famous Indian contraceptive brand, saw its stock skyrocket for months on massive retail hype.",
+        "broll": "factory automated packaging machine",
+        "broll_alt": [
+          "pharmacist arranging medicine boxes",
+          "conveyor belt moving products"
+        ]
+      },
+      {
+        "text": "Then came the ultimate milestone: getting listed on the futures and options market.",
+        "broll": "delhi financial district high rise",
+        "broll_alt": [
+          "glass office skyscraper exterior",
+          "modern corporate building wide shot"
+        ]
+      },
+      {
+        "text": "Retail traders expected a moonshot, but F&O unlocks institutional short-selling and extreme leverage.",
+        "broll": "close up stock market graph down",
+        "broll_alt": [
+          "laptop screen showing falling charts",
+          "person rubbing stressed eyes night"
+        ],
+        "callout": "20% CIRCUIT"
+      },
+      {
+        "text": "Instead of rising, heavy panic hit, triggering back-to-back twenty percent lower circuits as leveraged bets collapsed.",
+        "broll": "young man looking shocked at phone",
+        "broll_alt": [
+          "stressed man holding mobile outdoors",
+          "crowd walking busy mumbai street"
+        ]
+      },
+      {
+        "text": "This is educational, not financial advice, but remember: in Indian markets, retail hype creates the bubble, and leverage pops it.",
+        "broll": "hands counting indian rupee notes",
+        "broll_alt": [
+          "wallet opening empty desk",
+          "close up falling dominoes table"
+        ],
+        "callout": "NOT ADVICE"
+      },
+      {
+        "text": "Which explains why...",
+        "broll": "mumbai traffic night aerial",
+        "broll_alt": [
+          "city traffic night aerial",
+          "delhi metro train moving track"
+        ]
+      }
+    ],
+    "loop_line": "Which explains why a nineteen thousand crore market crash happened in just two days.",
+    "description": "How did Cupid stock wipe out over ₹19,000 crore in market cap right after entering the F&O segment? We break down how leverage and short selling can turn retail hype into a market trap. Educational breakdown only, not financial advice. #IndianStockMarket #StockMarketIndia #PaisaDecoded",
+    "tags": [
+      "indian stock market",
+      "cupid share crash",
+      "fno trading india",
+      "lower circuit stock",
+      "stock market crash",
+      "nifty fno",
+      "retail investor india",
+      "paisa decoded",
+      "stock market news india",
+      "how fno works"
+    ],
+    "facts_to_verify": [
+      {
+        "claim": "Cupid shares hit 20% lower circuit after F&O debut and ₹19,309 crore market cap was wiped out in two days.",
+        "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdXFZMUxwR1g2MktNbmFMOXpmMUZINGVCMGNhVHY0bDN2bnZ1WUpfNGpNTnNMV3B6YWlKWnVYdXZmMVZYQmxEUlBxbU9QVWVkYmhDTENzWjN2a2dmdER3LVJOQTVBNXlGcjc0REhIVHFJNDlncnY2VU9vdEZvZks4aG9velFvd1dwdnZxSE0zTTlVd0VFWTI3OThuUU5pQzdfMV82cEVXRm5UZzNERHRqanA2VVVBRGxuNFBCZmI2U3hJWldjYVhYcGN3?oc=5"
+      }
+    ],
+    "chosen_candidate": "Cupid shares extend sharp decline, hit 20% lower circuit; ₹19,309 crore m cap wiped out in two days - IndiaIPO",
+    "why_it_will_work": "A mind-boggling ₹19,000 crore crash in 48 hours right after an F&O launch serves as a powerful cautionary tale for the millions of young Indian retail traders getting burned by leverage."
+  },
+  "sources": [
+    {
+      "title": "Cupid shares extend sharp decline, hit 20% lower circuit; ₹19,309 crore m cap wiped out in two days - IndiaIPO",
+      "source": "google_news",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdXFZMUxwR1g2MktNbmFMOXpmMUZINGVCMGNhVHY0bDN2bnZ1WUpfNGpNTnNMV3B6YWlKWnVYdXZmMVZYQmxEUlBxbU9QVWVkYmhDTENzWjN2a2dmdER3LVJOQTVBNXlGcjc0REhIVHFJNDlncnY2VU9vdEZvZks4aG9velFvd1dwdnZxSE0zTTlVd0VFWTI3OThuUU5pQzdfMV82cEVXRm5UZzNERHRqanA2VVVBRGxuNFBCZmI2U3hJWldjYVhYcGN3?oc=5",
+      "signal": "India IPO"
+    }
+  ],
+  "telegram_message_ids": [
+    383,
+    384,
+    385
+  ],
+  "voice_file_id": null,
+  "youtube_id": null,
+  "publish_at": null,
+  "error": null,
+  "attempts": 0,
+  "history": []
+}
