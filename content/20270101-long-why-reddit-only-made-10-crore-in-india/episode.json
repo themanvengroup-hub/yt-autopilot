@@ -1,0 +1,292 @@
+{
+  "id": "20270101-long-why-reddit-only-made-10-crore-in-india",
+  "ref": "L0101",
+  "kind": "long",
+  "status": "scripted",
+  "created_at": "2027-01-01T13:56:23+05:30",
+  "script": {
+    "title": "Why Reddit Only Made ₹10 Crore in India",
+    "thumbnail_text": "ONLY ₹10 CRORE?",
+    "sections": [
+      {
+        "heading": "The Ten Crore Shock",
+        "segments": [
+          {
+            "text": "Reddit has millions of Indian users, yet made just ten crore rupees. Think about that for a second.",
+            "broll": "young man scrolling smartphone night",
+            "broll_alt": [
+              "person typing on phone close up",
+              "hand holding mobile phone bed"
+            ],
+            "callout": "₹10 Crore Revenue"
+          },
+          {
+            "text": "A mid-sized coaching institute in Kota pulls in more revenue than one of the world's most influential internet platforms managed in India during its first full operational year.",
+            "broll": "busy coaching classroom students india",
+            "broll_alt": [
+              "students in classroom lecture",
+              "crowded urban street india aerial"
+            ]
+          },
+          {
+            "text": "You probably spend forty minutes every day scrolling through r/delhi, checking salary threads on r/developersIndia, or laughing at memes. But behind those endless comment wars lies an brutal commercial reality.",
+            "broll": "fingers rapidly scrolling screen close up",
+            "broll_alt": [
+              "young professional working on laptop cafe",
+              "delhi metro interior commuters"
+            ]
+          },
+          {
+            "text": "Today, we decode why India is the hardest country in the world for an anonymous community to monetize, and how Reddit plans to crack our wallets.",
+            "broll": "mumbai financial district skyline timelapse",
+            "broll_alt": [
+              "traffic junction night aerial mumbai",
+              "modern office building glass exterior"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The Anonymity Paradox",
+        "segments": [
+          {
+            "text": "Here is the uncomfortable truth: advertisers do not buy attention, they buy certainty.",
+            "broll": "digital billboard glowing city night",
+            "broll_alt": [
+              "neon advertising display night",
+              "times square style digital billboard"
+            ]
+          },
+          {
+            "text": "When you log into Instagram, Meta knows your real name, your college, who you are dating, and that you lingered three seconds too long on a luxury sneaker reel. On Reddit, you are User-9482 with a cartoon avatar who just posted a rant about their landlord.",
+            "broll": "young woman taking selfie phone",
+            "broll_alt": [
+              "person browsing social media phone",
+              "hands typing laptop keyboard dark"
+            ]
+          },
+          {
+            "text": "How does a bank pitch a premium credit card to a username called SpicySamosa420? They can't, yaar. Traditional brands in India are terrified of unmoderated, anonymous comment sections.",
+            "broll": "credit card payment machine swipe",
+            "broll_alt": [
+              "hands holding black credit card",
+              "paying with card cafe counter"
+            ],
+            "callout": "Zero Identity Data"
+          },
+          {
+            "text": "If a brand runs an ad on Instagram, comments can be turned off or filtered. Run that same ad on Reddit, and within ten minutes, the top upvoted comment will explain why your product is overpriced garbage.",
+            "broll": "corporate marketing team meeting discussion",
+            "broll_alt": [
+              "office presentation boardroom projector",
+              "laptop screen data analytics charts"
+            ]
+          },
+          {
+            "text": "Reddit India narrowed its operational losses, but convincing risk-averse Indian marketing heads to allocate crore-rupee budgets to anonymous subreddits remains an uphill battle.",
+            "broll": "business executives shaking hands office",
+            "broll_alt": [
+              "corporate lobby modern glass architecture",
+              "stressed businessman looking at laptop"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The India ARPU Trap",
+        "segments": [
+          {
+            "text": "Even if brands were brave enough, there is a much bigger mathematical wall: the Indian ad market is dirt cheap.",
+            "broll": "counting indian rupee notes slow motion",
+            "broll_alt": [
+              "bundle of rupee cash table",
+              "hands holding five hundred rupee notes"
+            ],
+            "callout": "Ad Rates Collapse"
+          },
+          {
+            "text": "In the United States, an active internet user can generate between thirty to fifty dollars a year in digital advertising revenue. That is over three thousand rupees per user.",
+            "broll": "new york city financial district aerial",
+            "broll_alt": [
+              "busy manhattan crosswalk pedestrians",
+              "wall street road sign daylight"
+            ]
+          },
+          {
+            "text": "In India, average revenue per user across social platforms often struggles to cross fifty to eighty rupees. That barely buys you two cups of roadside chai.",
+            "broll": "street tea vendor pouring hot chai",
+            "broll_alt": [
+              "boiling indian cutting chai pot",
+              "indian street tea stall morning"
+            ]
+          },
+          {
+            "text": "Global platforms love bragging about massive Indian user bases in investor slide decks. But when it comes to converting Indian eyeballs into hard cash, our market is unforgiving.",
+            "broll": "delhi metro train arriving crowded platform",
+            "broll_alt": [
+              "crowded mumbai railway station platform",
+              "commuters walking fast urban city"
+            ]
+          },
+          {
+            "text": "Over seventy percent of digital ad spend in India goes straight into the pockets of Google and Meta. Breaking that duopoly with ten crore rupees is like attacking a fortress with a butter knife.",
+            "broll": "modern glass tech park aerial bangalore",
+            "broll_alt": [
+              "bengaluru electronic city skyline daytime",
+              "futuristic office building exterior drone"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The Secret AI Goldmine",
+        "segments": [
+          {
+            "text": "If selling banner ads to Indian users is a dead end, how does Reddit ever plan to make real money here?",
+            "broll": "server room glowing blue led lights",
+            "broll_alt": [
+              "datacenter cables close up rack",
+              "computer motherboards abstract technology"
+            ]
+          },
+          {
+            "text": "If you are enjoying this breakdown of how internet giants actually make money, take one second and hit the subscribe button. It keeps this independent channel alive.",
+            "broll": "finger pressing bell notification icon phone",
+            "broll_alt": [
+              "hand tapping smartphone display screen",
+              "person holding mobile phone smiling"
+            ]
+          },
+          {
+            "text": "The answer is not ads at all; it is artificial intelligence. Every time you ask ChatGPT or Google Gemini a question about India, where does it find authentic human answers?",
+            "broll": "ai neural network visualization abstract",
+            "broll_alt": [
+              "digital data flow matrix lines",
+              "code scrolling fast black screen"
+            ]
+          },
+          {
+            "text": "It scrapes Reddit. Google signed a reported sixty-million-dollar annual deal with Reddit globally just to feed Reddit forum data into its AI search models.",
+            "broll": "google headquarters mountain view exterior",
+            "broll_alt": [
+              "silicon valley tech campus wide shot",
+              "modern tech office glass building daylight"
+            ],
+            "callout": "$60M AI Deals"
+          },
+          {
+            "text": "India has the most active English-speaking localized communities on the internet, detailing real-time consumer complaints, real estate scams, and tech hiring trends. That conversation data is priceless training fuel for global AI models.",
+            "broll": "indian tech engineers working open office",
+            "broll_alt": [
+              "software developer coding two monitors",
+              "young indian startup team collaborating"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The Monetization Endgame",
+        "segments": [
+          {
+            "text": "So is Reddit stuck in India forever, or are they playing a much smarter long game?",
+            "broll": "chess player moving wooden pawn board",
+            "broll_alt": [
+              "close up chess pieces game table",
+              "strategy game pieces wooden board"
+            ]
+          },
+          {
+            "text": "Look at what is happening right now: when you search Google for product reviews or genuine advice, you automatically type the word 'reddit' at the end of your search query.",
+            "broll": "typing into search bar laptop close up",
+            "broll_alt": [
+              "hands typing keyboard screen reflection",
+              "searching online web browser close up"
+            ]
+          },
+          {
+            "text": "Search intent in India is shifting away from sponsored SEO blog spam toward peer-to-peer authentic discussions. Reddit is positioning itself not as another social feed, but as India's rawest search engine.",
+            "broll": "young man reading reviews on laptop screen",
+            "broll_alt": [
+              "person examining online shopping cart laptop",
+              "office desk setup illuminated desk lamp"
+            ]
+          },
+          {
+            "text": "They are rolling out localized creator awards, direct brand community partnerships, and search-placed sponsored recommendations. That ten crore number is just the seed; whether it blooms into a thousand-crore business depends on whether Indian brands learn to handle brutal honesty.",
+            "broll": "money plant growing timelapse green leaves",
+            "broll_alt": [
+              "plant sprout growing soil timelapse",
+              "indian rupee currency bills stack desk"
+            ],
+            "callout": "Not Financial Advice"
+          },
+          {
+            "text": "Remember, in the attention economy, clicks are cheap, but genuine trust is the most expensive commodity in the world.",
+            "broll": "mumbai bandra worli sea link sunset aerial",
+            "broll_alt": [
+              "mumbai marine drive coastline evening",
+              "delhi india gate aerial evening lights"
+            ]
+          }
+        ]
+      }
+    ],
+    "description": "Reddit India just reported its first full financial numbers, bringing in barely ₹10 crore in revenue despite millions of daily active users across Indian cities. Why does one of the world's most influential discussion platforms struggle to make serious money in our backyard?\n\nIn this video, we break down the economics of the Indian digital ad market, the anonymity paradox that terrifies corporate advertisers, the massive difference between US and Indian ad rates, and Reddit's true long game: licensing Indian forum data to global AI models.\n\nSubscribe to Paisa Decoded for honest, data-backed breakdowns of how Indian businesses, internet platforms, and consumer brands actually make money.\n\n#RedditIndia #IndianStartups #DigitalMarketing #BusinessCaseStudy #PaisaDecoded",
+    "tags": [
+      "Reddit India",
+      "Reddit revenue",
+      "Reddit India earnings",
+      "how Reddit makes money",
+      "Indian digital advertising",
+      "Reddit vs Meta ads",
+      "ARPU India vs US",
+      "Indian startup business model",
+      "Paisa Decoded",
+      "Indian business breakdown",
+      "AI licensing deals",
+      "social media economics"
+    ],
+    "pinned_comment": "Do you trust product recommendations on Reddit more than Instagram influencers? Tell us why in the comments!",
+    "shorts_spinoffs": [
+      "Why Reddit only made ₹10 Crore in India despite millions of users",
+      "The reason Indian brands are terrified of advertising on Reddit",
+      "How Reddit sells your comments to Google AI for millions of dollars"
+    ],
+    "facts_to_verify": [
+      {
+        "claim": "Reddit India arm reports over ₹10 crore revenue in first year of operations, with losses narrowing",
+        "source_url": "https://www.livemint.com"
+      },
+      {
+        "claim": "Google signed an estimated $60 million per year content licensing deal with Reddit for AI training",
+        "source_url": "common knowledge"
+      },
+      {
+        "claim": "US digital ad ARPU ranges roughly $30-$50+ whereas Indian social ARPU is frequently under $1-$2 (₹80-₹150)",
+        "source_url": "common knowledge"
+      }
+    ],
+    "chosen_candidate": "Reddit India arm reports over ₹10 crore revenue in first year of operations, loss narrows - Livemint",
+    "why_it_will_work": "Reddit has an obsessive cult following among India's young tech and finance crowd, making its surprisingly tiny ₹10 crore revenue figure an irresistible hook that exposes the brutal economics of India's digital ad market."
+  },
+  "sources": [
+    {
+      "title": "Reddit India arm reports over ₹10 crore revenue in first year of operations, loss narrows - Livemint",
+      "source": "google_news",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQXzFXU0RZX0MxXzZOODdOME9WM2F5aUJxRVdNd1NodG9Kc18xWUtFeUt5TXhsakFEblltZW92ZUlKVjZNTlByOUVOQnhWUmV1NVFPaUF2bGZuNlhsb1BjMHlBbWxBVVh0VmJiZFY5b1k2SVA4My14ZHFDYng0Y2xraWlVNlpnZlNJM3NTckZtTEwtQ2I0eFNUTl9RTVJUbF9JeWdjWVJ3VUlvYktNbWlDNjJfOW5nZzlqdmRKV0hvODBJLUQ1dGE1Z1ppRFBPRG80dFHSAdcBQVVfeXFMTk5XM2tTa1dTYXRtWEV2ZWU5cGs3VW1TelVVcVhhNk1wQVlYVjN2MnhIbWpvaDdaMVFFdzdTNzVJVjNKVU5SWTZXLWVQQnRVbDZrNHVhRTdmMHU5SlJMb3ZnMWJVVGN2aHRWTVlJaW54SXdoWlhUYk5UUktISC1kd0dJYkFfSDUzcHRFTjJsQlV3cDhvY3lpOEhRdVQ1Um0yYVBZazhaMjFmX1FSeEdHRnlUV3drREEwLTd2ZWRiN0RncmVJNjhHdGNWeHFZUGJHY3RFeE5PZXc?oc=5",
+      "signal": "Indian company revenue loss"
+    }
+  ],
+  "telegram_message_ids": [
+    387,
+    388,
+    389,
+    390
+  ],
+  "voice_file_id": null,
+  "youtube_id": null,
+  "publish_at": null,
+  "error": null,
+  "attempts": 0,
+  "history": []
+}

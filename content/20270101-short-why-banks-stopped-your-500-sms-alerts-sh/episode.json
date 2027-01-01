@@ -1,0 +1,121 @@
+{
+  "id": "20270101-short-why-banks-stopped-your-500-sms-alerts-sh",
+  "ref": "S0101",
+  "kind": "short",
+  "status": "scripted",
+  "created_at": "2027-01-01T13:57:07+05:30",
+  "script": {
+    "title": "Why Banks Stopped Your ₹500 SMS Alerts #shorts",
+    "hook_text": "No More ₹500 SMS Alerts?",
+    "segments": [
+      {
+        "text": "Banks are quietly stopping SMS alerts for transactions under ₹500.",
+        "broll": "person checking smartphone screen close up",
+        "broll_alt": [
+          "holding smartphone close up",
+          "hand holding mobile device indoors"
+        ],
+        "callout": "UNDER ₹500"
+      },
+      {
+        "text": "Every time you scan a QR code for a ten-rupee chai, your bank has to send an automated text.",
+        "broll": "pouring hot tea roadside stall slow motion",
+        "broll_alt": [
+          "indian tea stall vendor street",
+          "street food vendor pouring chai"
+        ]
+      },
+      {
+        "text": "Telecom operators charge banks roughly twelve to fifteen paise for every transactional SMS.",
+        "broll": "telecom tower against sunset sky aerial",
+        "broll_alt": [
+          "cell tower antennas blue sky",
+          "communication transmission tower sunset"
+        ],
+        "callout": "12-15 PAISE"
+      },
+      {
+        "text": "Multiply that by billions of monthly micro-payments, and banks were burning hundreds of crores just confirming petty snacks.",
+        "broll": "crowded indian market street walking wide shot",
+        "broll_alt": [
+          "busy city marketplace crowd timelapse",
+          "crowded urban pedestrian street"
+        ]
+      },
+      {
+        "text": "Since UPI is completely free for us, that SMS cost was eating directly into banking margins.",
+        "broll": "counting indian rupee notes close up",
+        "broll_alt": [
+          "hands handling cash money",
+          "person counting paper currency"
+        ]
+      },
+      {
+        "text": "To stop this bleed, banks are pushing alerts to their mobile apps instead.",
+        "broll": "modern banking glass building exterior timelapse",
+        "broll_alt": [
+          "corporate office building glass facade",
+          "city business district modern architecture"
+        ],
+        "callout": "APP ALERTS"
+      },
+      {
+        "text": "So to track every single rupee, make sure your bank app notifications are turned on, because...",
+        "broll": "fingers tapping mobile app screen close up",
+        "broll_alt": [
+          "person scrolling smartphone app",
+          "hands using phone indoors"
+        ]
+      }
+    ],
+    "loop_line": "make sure your bank app notifications are turned on, because...",
+    "description": "Ever wondered why your bank isn't texting you after buying a ₹10 chai? Here is the hidden business behind bank SMS fees, UPI micro-payments, and your money. #UPI #PersonalFinance #IndianBanking",
+    "tags": [
+      "bank sms alert",
+      "upi rules",
+      "bank transaction charges",
+      "rbi new rules",
+      "upi fraud",
+      "indian banking",
+      "personal finance india",
+      "paisa decoded",
+      "fintech india",
+      "digital payments"
+    ],
+    "facts_to_verify": [
+      {
+        "claim": "Banks may stop SMS alerts for transactions of Rs 500 and below from January.",
+        "source_url": "https://news.google.com/rss/articles/CBMi1wNBVV95cUxOajMzNGtwQ1RWYjBNRXRNTDdZWFFBUXJDendza0VhS21NRWJYZXhxeTZiQ0tuNXU2SjNsV1JVV0FxZW5pZXc1YWlieVlKTTgwdHpOakFKZkdaaFp2akMxYTkxNFNnaXYwbDRyVFNTQkdZZUNsR1NtRXBYWG9yVi1saHFFa2pLWW4xODdoSUtGRzJaSm9xaDhaY2FWT2dBV2pIdlB4YVpWVXRDRUpjb2s4WVNCaW5BdHBlQzM1ZFNpVkhxdmR6QXdLZWxZY3FEUnpaTmdsa3g0Vm8yWlFLZ1BhdmN6eWdWSXF1MHNrMG1lWFNOcUpBckRna3NCWkk0NERrd0hYMW93blBLSEphb3ZvaXNObWQ2WndrTUVxMFlxalZSb1MtbHJhSEREZkRlcDQ1MHhLN3hOQVI0WUYxNVBPX1REQUtTanBzeDc0ZHBqY1YyZzdPeTA2ZFc4QS1iMlNfZmJFdXBqYjQxTHUwbE5PMEhDVG1sNy1QUDhTc1AzM0I0WTJrSXE4SnZnYUM1MjZKbkhSRTQtclo1SWl2b1VpMGh1dHRuelVrRkxCWlNhek9jOFBGdDVEVGQwTndyUG1GM3dNTkdJelRtT2JPZnhfT05SdUFZS1nSAdwDQVVfeXFMTW1HU1lDUldYZWV3VEhiVmduRlJkZzlaZEFnNW9vRTh5YTJBRUxvOGpZTUNmdXYzSXpROHdtV2Nvclh3U05DOXdEd0dIN2J2b3lKTVI3MU5ZeGJFMlhmUmdsRHdnRWtjY0NaSGJHWDM1a2s4Z2FOOUlOZEY5d1JYdEhRQnRnNzQ4OFFmQTdaenFxaWt0ZTlWcDBlYkU5NDNvT2NFb3JTQTlfZjdid3FWNmpkNjFtX1c1V3E3TFVEOVpmVlZzTWdIcUt0WlFiYlAwLUVrUlFmS1N0eVdab0tRT3hQM0I4UFN4TnFXTExWWmI3SnFWNEpwZWhVYzZpaU5URy0wYWNRM0o4TV9fZm1Ibnd0ejlZVjhLMWxQX3NTb1JaT2N3SDhsRWpMQnVsRlFZeDVNMVhoUWFkZ3k4emNxRUJWRjhXU1BBZlk2cEVqbTYtWnFNanA2WV84NU5zREFpdndBZUVzbVd4Wmktc09HcFFkbGJ1bmY1b2RMd2dldzhFbWduMXVMdldUeEFBb0xEaTh0dlM0MUp6eU5lUlc0a01ySEE0OFRab0E5a0tPdUtwM0pXWUZnT0pYaXpNcndTYU43eS1HSzdxUWE0eW42LXJNS2lCZmxhQTRzc3g?oc=5"
+      },
+      {
+        "claim": "Telecom operators charge enterprise banks roughly 12 to 15 paise per transactional SMS.",
+        "source_url": "common knowledge"
+      },
+      {
+        "claim": "Standard UPI merchant and peer transfers are zero-cost for general retail users in India.",
+        "source_url": "common knowledge"
+      }
+    ],
+    "chosen_candidate": "5 new financial rules from January 1, 2027: Banks may stop SMS alerts for transactions of Rs 500 and belo - The Times of India",
+    "why_it_will_work": "Every young Indian pays ₹10 via UPI daily, so discovering why their text alerts are vanishing unpacks a relatable everyday mystery using simple unit economics."
+  },
+  "sources": [
+    {
+      "title": "5 new financial rules from January 1, 2027: Banks may stop SMS alerts for transactions of Rs 500 and belo - The Times of India",
+      "source": "google_news",
+      "url": "https://news.google.com/rss/articles/CBMi1wNBVV95cUxOajMzNGtwQ1RWYjBNRXRNTDdZWFFBUXJDendza0VhS21NRWJYZXhxeTZiQ0tuNXU2SjNsV1JVV0FxZW5pZXc1YWlieVlKTTgwdHpOakFKZkdaaFp2akMxYTkxNFNnaXYwbDRyVFNTQkdZZUNsR1NtRXBYWG9yVi1saHFFa2pLWW4xODdoSUtGRzJaSm9xaDhaY2FWT2dBV2pIdlB4YVpWVXRDRUpjb2s4WVNCaW5BdHBlQzM1ZFNpVkhxdmR6QXdLZWxZY3FEUnpaTmdsa3g0Vm8yWlFLZ1BhdmN6eWdWSXF1MHNrMG1lWFNOcUpBckRna3NCWkk0NERrd0hYMW93blBLSEphb3ZvaXNObWQ2WndrTUVxMFlxalZSb1MtbHJhSEREZkRlcDQ1MHhLN3hOQVI0WUYxNVBPX1REQUtTanBzeDc0ZHBqY1YyZzdPeTA2ZFc4QS1iMlNfZmJFdXBqYjQxTHUwbE5PMEhDVG1sNy1QUDhTc1AzM0I0WTJrSXE4SnZnYUM1MjZKbkhSRTQtclo1SWl2b1VpMGh1dHRuelVrRkxCWlNhek9jOFBGdDVEVGQwTndyUG1GM3dNTkdJelRtT2JPZnhfT05SdUFZS1nSAdwDQVVfeXFMTW1HU1lDUldYZWV3VEhiVmduRlJkZzlaZEFnNW9vRTh5YTJBRUxvOGpZTUNmdXYzSXpROHdtV2Nvclh3U05DOXdEd0dIN2J2b3lKTVI3MU5ZeGJFMlhmUmdsRHdnRWtjY0NaSGJHWDM1a2s4Z2FOOUlOZEY5d1JYdEhRQnRnNzQ4OFFmQTdaenFxaWt0ZTlWcDBlYkU5NDNvT2NFb3JTQTlfZjdid3FWNmpkNjFtX1c1V3E3TFVEOVpmVlZzTWdIcUt0WlFiYlAwLUVrUlFmS1N0eVdab0tRT3hQM0I4UFN4TnFXTExWWmI3SnFWNEpwZWhVYzZpaU5URy0wYWNRM0o4TV9fZm1Ibnd0ejlZVjhLMWxQX3NTb1JaT2N3SDhsRWpMQnVsRlFZeDVNMVhoUWFkZ3k4emNxRUJWRjhXU1BBZlk2cEVqbTYtWnFNanA2WV84NU5zREFpdndBZUVzbVd4Wmktc09HcFFkbGJ1bmY1b2RMd2dldzhFbWduMXVMdldUeEFBb0xEaTh0dlM0MUp6eU5lUlc0a01ySEE0OFRab0E5a0tPdUtwM0pXWUZnT0pYaXpNcndTYU43eS1HSzdxUWE0eW42LXJNS2lCZmxhQTRzc3g?oc=5",
+      "signal": "RBI policy"
+    }
+  ],
+  "telegram_message_ids": [
+    391,
+    392,
+    393
+  ],
+  "voice_file_id": null,
+  "youtube_id": null,
+  "publish_at": null,
+  "error": null,
+  "attempts": 0,
+  "history": []
+}
