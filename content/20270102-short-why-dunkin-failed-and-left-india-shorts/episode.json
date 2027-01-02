@@ -1,0 +1,116 @@
+{
+  "id": "20270102-short-why-dunkin-failed-and-left-india-shorts",
+  "ref": "S0102",
+  "kind": "short",
+  "status": "scripted",
+  "created_at": "2027-01-02T13:18:49+05:30",
+  "script": {
+    "title": "Why Dunkin' Failed and Left India #shorts",
+    "hook_text": "Dunkin' Shuts Down in India",
+    "segments": [
+      {
+        "text": "After fifteen years, Dunkin' quietly shut down every single store in India.",
+        "broll": "donuts on display rack close up",
+        "broll_alt": [
+          "empty retail store front shutter",
+          "fast food counter empty"
+        ]
+      },
+      {
+        "text": "Domino’s parent company Jubilant FoodWorks officially let their fifteen-year franchise agreement expire on December 31st.",
+        "broll": "signing business contract document close up",
+        "broll_alt": [
+          "corporate boardroom table aerial",
+          "hands writing pen legal document"
+        ]
+      },
+      {
+        "text": "The business simply couldn't survive, posting an annual loss of over nineteen crore rupees.",
+        "broll": "hands counting rupee notes close up",
+        "broll_alt": [
+          "calculator on office desk slow motion",
+          "financial papers loss report"
+        ],
+        "callout": "₹19 CR LOSS"
+      },
+      {
+        "text": "In America, Dunkin’ wins on cheap morning habits: a quick coffee and glazed donut on your daily commute.",
+        "broll": "commuter drinking takeaway coffee morning",
+        "broll_alt": [
+          "busy city sidewalk morning timelapse",
+          "holding paper coffee cup walking"
+        ]
+      },
+      {
+        "text": "But in India, nobody eats donuts for nashta when piping hot samosas and chai cost just twenty rupees.",
+        "broll": "indian street food samosa frying oil",
+        "broll_alt": [
+          "pouring hot cutting chai glass",
+          "morning street food vendor steam"
+        ],
+        "callout": "₹20 SAMOSA"
+      },
+      {
+        "text": "To Indian consumers, a donut was an occasional hundred-rupee dessert, completely wiping out daily repeat visits.",
+        "broll": "bakery glass display cakes desserts",
+        "broll_alt": [
+          "eating pastry cafe table close up",
+          "fancy bakery counter desserts"
+        ],
+        "callout": "₹100 DESSERT"
+      },
+      {
+        "text": "Without daily volume, high mall rents ate up every rupee, making an American breakfast empire impossible to run.",
+        "broll": "empty shopping mall corridor wide",
+        "broll_alt": [
+          "shopping mall escalator aerial view",
+          "retail store glass facade mall"
+        ]
+      }
+    ],
+    "loop_line": "You cannot build a daily habit when your food is treated like an expensive weekend treat, which explains why...",
+    "description": "Dunkin' has officially exited India after Jubilant FoodWorks let its 15-year franchise agreement lapse. Here is the business breakdown of why American breakfast failed against Indian food habits. Not financial advice.\n\n#DunkinIndia #BusinessCaseStudy #PaisaDecoded",
+    "tags": [
+      "Dunkin Donuts India",
+      "Jubilant Foodworks",
+      "Dunkin India exit",
+      "why Dunkin failed India",
+      "Indian business breakdown",
+      "QSR business model",
+      "fast food economics",
+      "startup lessons India",
+      "business case study"
+    ],
+    "facts_to_verify": [
+      {
+        "claim": "Jubilant FoodWorks 15-year franchise agreement for Dunkin' expired on December 31, 2026",
+        "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPallsQ25YcDNBcXZYU08tZG9McE9DSDFwckRSVTN0YWVSc1pfRlUzRnY5c3lKUXczV1IyYlZ0MUdabjJ5dUxGaUIzTTlxZmZHeWozTDI2XzVDaExrTEY3SVlFUW13Y0ZoQVRJdTZyNjdwV21zdG9ldUJkMWV3ck9Ob012NWxPcjBFeWFoSV8yUVpua3RXVFFzZEpVNkJSYmFJMUxXLWY4N1hWZnM?oc=5"
+      },
+      {
+        "claim": "Dunkin' India operations reported a loss of Rs 19.12 crore",
+        "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUTZSNGZOT1ZDLVozMnNLQldmN2ltUlVQSHBDOG1Fc3BkVFRJOVliQTRLMU9VWkxRNkR3dm9FTE1QMlBrMHFtRnFUcDBIN0xTTUt2QVduOHotWkNkOHdIUnNTR2pERDJVVWNGOUkwYjJIcDkwUF9xRUJTQWl1U0lFdldrclJ2U2Z1NkhmVW9nSWFLUFdBdm5reklnSm9XWFk?oc=5"
+      }
+    ],
+    "chosen_candidate": "Jubilant FoodWorks Closes All Dunkin Stores In India As Rights Expire Dec 31 2026 - Sahi",
+    "why_it_will_work": "Every Indian knows Dunkin' and Domino's, making the sudden complete shutdown of an iconic global brand a massive curiosity gap that decodes consumer food psychology and real estate economics."
+  },
+  "sources": [
+    {
+      "title": "Jubilant FoodWorks Closes All Dunkin Stores In India As Rights Expire Dec 31 2026 - Sahi",
+      "source": "google_news",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPallsQ25YcDNBcXZYU08tZG9McE9DSDFwckRSVTN0YWVSc1pfRlUzRnY5c3lKUXczV1IyYlZ0MUdabjJ5dUxGaUIzTTlxZmZHeWozTDI2XzVDaExrTEY3SVlFUW13Y0ZoQVRJdTZyNjdwV21zdG9ldUJkMWV3ck9Ob012NWxPcjBFeWFoSV8yUVpua3RXVFFzZEpVNkJSYmFJMUxXLWY4N1hWZnM?oc=5",
+      "signal": "Indian company revenue loss"
+    }
+  ],
+  "telegram_message_ids": [
+    395,
+    396,
+    397
+  ],
+  "voice_file_id": null,
+  "youtube_id": null,
+  "publish_at": null,
+  "error": null,
+  "attempts": 0,
+  "history": []
+}
